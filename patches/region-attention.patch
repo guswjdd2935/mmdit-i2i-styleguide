@@ -1,0 +1,15 @@
+diff --git a/utils/attn_processors.py b/utils/attn_processors.py
+index 811d402..cdcf6a4 100644
+--- a/utils/attn_processors.py
++++ b/utils/attn_processors.py
+@@ -119,7 +119,9 @@ class P2P_JointAttnProcessor:
+         key = key.reshape(batch_size * attn.heads, -1, head_dim)
+         value = value.reshape(batch_size * attn.heads, -1, head_dim)
+ 
+-        if self.use_sdpa:
++        if not self.use_sdpa and hasattr(self.controller, "region_attention"):
++            hidden_states = self.controller.region_attention(query, key, value, self.place_in_transformer, attn.scale)
++        elif self.use_sdpa:
+             # Projection replacement mode: controller modifies q, k, v in-place
+             self.controller(query, key, value, self.place_in_transformer)
+             query = query.reshape(batch_size, attn.heads, -1, head_dim)
