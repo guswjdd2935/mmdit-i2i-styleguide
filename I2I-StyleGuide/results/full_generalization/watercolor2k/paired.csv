@@ -1,0 +1,7 @@
+style,method,baseline,n,style_score_diff,dino_error_diff,style_wins,dino_wins,both_wins
+watercolor2k,Fusion A,Prefix Only,45,-28.790648552312383,-7.075708293914795,0,44,0
+watercolor2k,Fusion A,QiKi 0.4,45,-25.947905018130765,0.1536253425810072,1,27,0
+watercolor2k,Fusion B,Prefix Only,45,-6.4369149332648785,-6.47262106206682,5,45,5
+watercolor2k,Fusion B,QiKi 0.4,45,-3.5941713990832604,0.7567125744289822,14,10,3
+watercolor2k,Fusion C,Prefix Only,45,-0.21108809551509689,-4.710914373397827,25,43,24
+watercolor2k,Fusion C,QiKi 0.4,45,2.631655438666521,2.518419263097975,30,2,2

@@ -1,0 +1,5 @@
+true_class,ukiyo_e,pointillism,art_nouveau,romanticism
+ukiyo_e,7,1,0,0
+pointillism,0,7,1,0
+art_nouveau,0,1,7,0
+romanticism,0,0,0,8

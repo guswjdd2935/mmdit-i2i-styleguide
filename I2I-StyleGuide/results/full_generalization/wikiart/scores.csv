@@ -1,0 +1,1081 @@
+prompt_number,content,seed,style,method,style_score,dino_error,top_style,top_score,score_margin,decision
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,Original,61.45001506857146,0.0,ukiyo_e,61.45001506857146,42.07267030017038,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,Prefix Only,99.74228068791928,10.007790565490723,ukiyo_e,99.74228068791928,99.5757078919376,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,QiKi 0.4,63.368790751392645,2.9573001861572266,ukiyo_e,63.368790751392645,39.67503468996847,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,Fusion A,69.61938672083146,2.2338719367980957,ukiyo_e,69.61938672083146,58.037009903715585,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,Fusion B,88.85494371306751,2.6704235076904297,ukiyo_e,88.85494371306751,82.53410133079996,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,ukiyo_e,Fusion C,99.37188498441809,3.921627998352051,ukiyo_e,99.37188498441809,99.05283890891086,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,Original,11.185348195268288,0.0,ukiyo_e,61.45001506857146,42.07267030017038,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,Prefix Only,30.245471354387014,4.275321960449219,ukiyo_e,47.16604396020897,16.920572605821953,abstain
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,QiKi 0.4,15.252266346945476,1.6726711988449097,ukiyo_e,56.23735327169322,34.56771956650775,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,Fusion A,11.230187351207062,1.3082027435302734,ukiyo_e,65.60354497950027,49.145084779301584,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,Fusion B,17.51412879386663,1.634331226348877,ukiyo_e,54.80436632346037,33.821977118199484,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,pointillism,Fusion C,41.75330678808774,3.146946907043457,ukiyo_e,42.43940257797731,0.6860957898895736,abstain
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,Original,19.377344768401088,0.0,ukiyo_e,61.45001506857146,42.07267030017038,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,Prefix Only,23.2133654383516,11.482710838317871,ukiyo_e,50.55241088103176,27.33904544268016,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,QiKi 0.4,18.904904068613497,1.325058102607727,ukiyo_e,62.884860920260145,43.97995685164665,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,Fusion A,16.592281612397613,1.3673765659332275,ukiyo_e,63.275916259352286,46.68363464695467,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,Fusion B,33.28035418800431,2.773362159729004,ukiyo_e,39.2196038833353,5.939249695330995,abstain
+1,A cat sitting on a windowsill next to a potted plant,42,art_nouveau,Fusion C,38.061334433477136,3.4394285678863525,art_nouveau,38.061334433477136,6.531817531815398,abstain
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,Original,7.987291967759165,0.0,ukiyo_e,61.45001506857146,42.07267030017038,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,Prefix Only,15.004543233027157,4.653753757476807,ukiyo_e,70.26524394932603,55.260700716298885,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,QiKi 0.4,7.1872296652875995,0.6175916194915771,ukiyo_e,62.221992345058155,41.66714427006957,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,Fusion A,9.869795192962325,1.3724116086959839,ukiyo_e,59.366071649137176,43.650057860162185,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,Fusion B,10.934888985422306,1.4918278455734253,ukiyo_e,62.71699837719048,49.185347208839914,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,42,romanticism,Fusion C,9.205264517844402,1.6096522808074951,ukiyo_e,68.21902531476609,53.382846424755016,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,Original,74.6361282240984,0.0,ukiyo_e,74.6361282240984,59.0525025466929,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,Prefix Only,99.87601428474802,7.304041862487793,ukiyo_e,99.87601428474802,99.81009483109278,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,QiKi 0.4,99.46746388082626,4.1805419921875,ukiyo_e,99.46746388082626,99.06013976714303,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,Fusion A,56.880304608236585,3.3780276775360107,ukiyo_e,56.880304608236585,35.93715424652664,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,Fusion B,97.50056475318239,6.282026290893555,ukiyo_e,97.50056475318239,96.36563143620978,ukiyo_e
+2,A dog standing beside an open gate,42,ukiyo_e,Fusion C,99.89633050406954,5.902899742126465,ukiyo_e,99.89633050406954,99.83574511159517,ukiyo_e
+2,A dog standing beside an open gate,42,pointillism,Original,4.479020539355076,0.0,ukiyo_e,74.6361282240984,59.0525025466929,ukiyo_e
+2,A dog standing beside an open gate,42,pointillism,Prefix Only,79.42644693909433,5.456860542297363,pointillism,79.42644693909433,68.48772820183213,pointillism
+2,A dog standing beside an open gate,42,pointillism,QiKi 0.4,15.721129286389832,3.23567271232605,art_nouveau,45.1064772968699,14.037650373579002,abstain
+2,A dog standing beside an open gate,42,pointillism,Fusion A,15.840264499626175,4.312584400177002,ukiyo_e,45.931253771119984,11.23364646675234,abstain
+2,A dog standing beside an open gate,42,pointillism,Fusion B,22.412980379073897,4.887537956237793,romanticism,34.0562443541759,6.381649997591427,abstain
+2,A dog standing beside an open gate,42,pointillism,Fusion C,69.49494549687492,5.845920562744141,pointillism,69.49494549687492,54.87550779489955,pointillism
+2,A dog standing beside an open gate,42,art_nouveau,Original,5.3012255591410264,0.0,ukiyo_e,74.6361282240984,59.0525025466929,ukiyo_e
+2,A dog standing beside an open gate,42,art_nouveau,Prefix Only,15.069910064331868,9.34286117553711,ukiyo_e,55.914290992311635,40.84438092797976,ukiyo_e
+2,A dog standing beside an open gate,42,art_nouveau,QiKi 0.4,19.912155389788396,3.20572566986084,ukiyo_e,45.71851903460051,20.730877723530693,abstain
+2,A dog standing beside an open gate,42,art_nouveau,Fusion A,24.008630998370215,4.450503349304199,ukiyo_e,59.86197101854861,35.85334002017839,ukiyo_e
+2,A dog standing beside an open gate,42,art_nouveau,Fusion B,46.87126056200231,6.968932628631592,art_nouveau,46.87126056200231,22.40236540916435,abstain
+2,A dog standing beside an open gate,42,art_nouveau,Fusion C,31.844382416308108,6.437122821807861,ukiyo_e,34.506457386290926,2.6620749699828195,abstain
+2,A dog standing beside an open gate,42,romanticism,Original,15.583625677405506,0.0,ukiyo_e,74.6361282240984,59.0525025466929,ukiyo_e
+2,A dog standing beside an open gate,42,romanticism,Prefix Only,74.69242983842108,6.900464057922363,romanticism,74.69242983842108,59.635053133369894,romanticism
+2,A dog standing beside an open gate,42,romanticism,QiKi 0.4,33.601810237233686,1.7477201223373413,ukiyo_e,44.73608518678696,11.134274949553275,abstain
+2,A dog standing beside an open gate,42,romanticism,Fusion A,30.23350126810146,2.882962942123413,ukiyo_e,38.35405885411553,8.12055758601407,abstain
+2,A dog standing beside an open gate,42,romanticism,Fusion B,87.36075641165924,4.841733932495117,romanticism,87.36075641165924,79.39196169903902,romanticism
+2,A dog standing beside an open gate,42,romanticism,Fusion C,97.24153759487074,5.638491153717041,romanticism,97.24153759487074,95.42442660818887,romanticism
+3,A bird perched on a branch above a pond,42,ukiyo_e,Original,15.695923384254055,0.0,romanticism,73.73953249459449,58.043609110340434,romanticism
+3,A bird perched on a branch above a pond,42,ukiyo_e,Prefix Only,99.86592548161892,10.151689529418945,ukiyo_e,99.86592548161892,99.79250691116836,ukiyo_e
+3,A bird perched on a branch above a pond,42,ukiyo_e,QiKi 0.4,99.79137062856755,6.396582126617432,ukiyo_e,99.79137062856755,99.68103480913337,ukiyo_e
+3,A bird perched on a branch above a pond,42,ukiyo_e,Fusion A,8.241201710809586,5.383787631988525,romanticism,83.32656048301675,75.08535877220716,romanticism
+3,A bird perched on a branch above a pond,42,ukiyo_e,Fusion B,99.45134014408896,10.251082420349121,ukiyo_e,99.45134014408896,99.12624508682701,ukiyo_e
+3,A bird perched on a branch above a pond,42,ukiyo_e,Fusion C,99.87260090356824,9.992663383483887,ukiyo_e,99.87260090356824,99.81529138244369,ukiyo_e
+3,A bird perched on a branch above a pond,42,pointillism,Original,5.316158877995146,0.0,romanticism,73.73953249459449,58.043609110340434,romanticism
+3,A bird perched on a branch above a pond,42,pointillism,Prefix Only,32.23170642272552,12.833373069763184,ukiyo_e,41.70228183227612,9.470575409550596,abstain
+3,A bird perched on a branch above a pond,42,pointillism,QiKi 0.4,55.74446601695152,4.496026992797852,pointillism,55.74446601695152,32.69226579284701,pointillism
+3,A bird perched on a branch above a pond,42,pointillism,Fusion A,8.38263338904593,3.4832000732421875,romanticism,86.01693956556194,77.634306176516,romanticism
+3,A bird perched on a branch above a pond,42,pointillism,Fusion B,65.34231325991911,9.171130180358887,pointillism,65.34231325991911,45.46721281049912,pointillism
+3,A bird perched on a branch above a pond,42,pointillism,Fusion C,92.1009043105957,13.671052932739258,pointillism,92.1009043105957,88.3951386601551,pointillism
+3,A bird perched on a branch above a pond,42,art_nouveau,Original,5.248385243156312,0.0,romanticism,73.73953249459449,58.043609110340434,romanticism
+3,A bird perched on a branch above a pond,42,art_nouveau,Prefix Only,36.74033791130063,12.342912673950195,ukiyo_e,49.20658514050647,12.466247229205841,abstain
+3,A bird perched on a branch above a pond,42,art_nouveau,QiKi 0.4,10.515027737246802,4.675417423248291,ukiyo_e,64.41162435357471,42.538718435883396,ukiyo_e
+3,A bird perched on a branch above a pond,42,art_nouveau,Fusion A,2.3911522115621446,4.070456504821777,romanticism,89.24580357859591,83.9409475141349,romanticism
+3,A bird perched on a branch above a pond,42,art_nouveau,Fusion B,16.494848117765724,5.860528469085693,romanticism,48.29357885770227,27.066777553936216,abstain
+3,A bird perched on a branch above a pond,42,art_nouveau,Fusion C,10.071650635905517,9.301112174987793,romanticism,66.30898660382026,48.39271406659182,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,Original,73.73953249459449,0.0,romanticism,73.73953249459449,58.043609110340434,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,Prefix Only,91.87203289989382,9.778426170349121,romanticism,91.87203289989382,87.07089333462416,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,QiKi 0.4,87.84082125262721,4.117806434631348,romanticism,87.84082125262721,82.41449226454307,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,Fusion A,78.44766933036293,5.0966901779174805,romanticism,78.44766933036293,67.09049050253921,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,Fusion B,94.01462451886462,7.282499313354492,romanticism,94.01462451886462,90.75440795535644,romanticism
+3,A bird perched on a branch above a pond,42,romanticism,Fusion C,94.07307667587766,7.201576232910156,romanticism,94.07307667587766,90.90132275789654,romanticism
+4,A bicycle leaning against a brick wall,42,ukiyo_e,Original,33.53187790604219,0.0,ukiyo_e,33.53187790604219,0.21498255229301932,abstain
+4,A bicycle leaning against a brick wall,42,ukiyo_e,Prefix Only,79.04188013855192,12.101719856262207,ukiyo_e,79.04188013855192,68.7513630377609,ukiyo_e
+4,A bicycle leaning against a brick wall,42,ukiyo_e,QiKi 0.4,32.06233792689812,2.485877752304077,pointillism,36.367914851967285,4.305576925069171,abstain
+4,A bicycle leaning against a brick wall,42,ukiyo_e,Fusion A,44.29231123557897,1.2456358671188354,ukiyo_e,44.29231123557897,17.479876273175176,abstain
+4,A bicycle leaning against a brick wall,42,ukiyo_e,Fusion B,42.84925000783227,2.0053904056549072,ukiyo_e,42.84925000783227,12.882312191087475,abstain
+4,A bicycle leaning against a brick wall,42,ukiyo_e,Fusion C,43.37925542387258,1.9960482120513916,ukiyo_e,43.37925542387258,17.49713884779161,abstain
+4,A bicycle leaning against a brick wall,42,pointillism,Original,19.756192043410636,0.0,ukiyo_e,33.53187790604219,0.21498255229301932,abstain
+4,A bicycle leaning against a brick wall,42,pointillism,Prefix Only,68.36459601770761,3.2119126319885254,pointillism,68.36459601770761,53.15141324913284,pointillism
+4,A bicycle leaning against a brick wall,42,pointillism,QiKi 0.4,56.59269663983585,2.08663272857666,pointillism,56.59269663983585,30.88382217146287,pointillism
+4,A bicycle leaning against a brick wall,42,pointillism,Fusion A,32.154267191560336,0.987490713596344,ukiyo_e,46.03494943472673,13.880682243166392,abstain
+4,A bicycle leaning against a brick wall,42,pointillism,Fusion B,32.14155958449915,1.7971802949905396,ukiyo_e,39.92218392709934,7.780624342600195,abstain
+4,A bicycle leaning against a brick wall,42,pointillism,Fusion C,65.43845607481184,2.076740264892578,pointillism,65.43845607481184,46.68554184384249,pointillism
+4,A bicycle leaning against a brick wall,42,art_nouveau,Original,33.31689535374917,0.0,ukiyo_e,33.53187790604219,0.21498255229301932,abstain
+4,A bicycle leaning against a brick wall,42,art_nouveau,Prefix Only,31.51339752296382,5.215154647827148,pointillism,32.88968711175332,1.3762895887894977,abstain
+4,A bicycle leaning against a brick wall,42,art_nouveau,QiKi 0.4,37.5392869802065,3.171110153198242,art_nouveau,37.5392869802065,9.52836735037641,abstain
+4,A bicycle leaning against a brick wall,42,art_nouveau,Fusion A,23.756361844345196,1.7184233665466309,ukiyo_e,44.505515742060794,19.19475333625772,abstain
+4,A bicycle leaning against a brick wall,42,art_nouveau,Fusion B,30.872860793302433,1.915366768836975,ukiyo_e,35.006185356886384,4.133324563583951,abstain
+4,A bicycle leaning against a brick wall,42,art_nouveau,Fusion C,28.780867222664725,1.8258777856826782,pointillism,33.758235814338555,1.3513130519576977,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,Original,13.395034696798003,0.0,ukiyo_e,33.53187790604219,0.21498255229301932,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,Prefix Only,5.611858596469183,6.336647987365723,art_nouveau,36.24730476928663,5.066664932325865,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,QiKi 0.4,7.660755258267928,1.177870750427246,ukiyo_e,35.93851055543483,7.320767859671889,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,Fusion A,6.720069835102514,1.7250220775604248,ukiyo_e,49.17858868856887,22.100948045075054,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,Fusion B,5.286295376221053,2.1840600967407227,ukiyo_e,46.89787861948439,13.704146824623153,abstain
+4,A bicycle leaning against a brick wall,42,romanticism,Fusion C,4.068140450799458,3.177616834640503,pointillism,42.80436105837056,2.9901522694831817,abstain
+5,A car parked beside a low stone wall,42,ukiyo_e,Original,25.28925533119043,0.0,pointillism,55.864878619799896,30.575623288609467,pointillism
+5,A car parked beside a low stone wall,42,ukiyo_e,Prefix Only,89.29601546871872,7.03132963180542,ukiyo_e,89.29601546871872,81.38437826489063,ukiyo_e
+5,A car parked beside a low stone wall,42,ukiyo_e,QiKi 0.4,78.01246899519745,3.9021358489990234,ukiyo_e,78.01246899519745,67.60809386298783,ukiyo_e
+5,A car parked beside a low stone wall,42,ukiyo_e,Fusion A,78.10913777728629,5.872924327850342,ukiyo_e,78.10913777728629,66.3436866112191,ukiyo_e
+5,A car parked beside a low stone wall,42,ukiyo_e,Fusion B,96.28943574636574,6.2387824058532715,ukiyo_e,96.28943574636574,94.1843496282077,ukiyo_e
+5,A car parked beside a low stone wall,42,ukiyo_e,Fusion C,96.29990020968533,6.030819416046143,ukiyo_e,96.29990020968533,94.37471343614875,ukiyo_e
+5,A car parked beside a low stone wall,42,pointillism,Original,55.864878619799896,0.0,pointillism,55.864878619799896,30.575623288609467,pointillism
+5,A car parked beside a low stone wall,42,pointillism,Prefix Only,39.062094442042934,4.328171730041504,ukiyo_e,57.71353587471456,18.65144143267163,ukiyo_e
+5,A car parked beside a low stone wall,42,pointillism,QiKi 0.4,74.11536376518296,0.9597206711769104,pointillism,74.11536376518296,55.431167962376236,pointillism
+5,A car parked beside a low stone wall,42,pointillism,Fusion A,77.6764079490852,6.081936359405518,pointillism,77.6764079490852,65.84865729942648,pointillism
+5,A car parked beside a low stone wall,42,pointillism,Fusion B,79.70844749298257,5.351687431335449,pointillism,79.70844749298257,63.78540761684079,pointillism
+5,A car parked beside a low stone wall,42,pointillism,Fusion C,71.96480982942674,3.0079452991485596,pointillism,71.96480982942674,48.709677950283705,pointillism
+5,A car parked beside a low stone wall,42,art_nouveau,Original,0.9788179406398627,0.0,pointillism,55.864878619799896,30.575623288609467,pointillism
+5,A car parked beside a low stone wall,42,art_nouveau,Prefix Only,38.47683511827446,6.697391510009766,art_nouveau,38.47683511827446,12.184352058917398,abstain
+5,A car parked beside a low stone wall,42,art_nouveau,QiKi 0.4,1.3231745316029848,0.5365394353866577,pointillism,45.523790023442515,18.755935744960745,abstain
+5,A car parked beside a low stone wall,42,art_nouveau,Fusion A,2.149965778776753,6.1844258308410645,pointillism,67.91508721535934,47.9793740183839,pointillism
+5,A car parked beside a low stone wall,42,art_nouveau,Fusion B,0.5874860656402159,3.2661948204040527,pointillism,46.48547650612427,19.707598445645424,abstain
+5,A car parked beside a low stone wall,42,art_nouveau,Fusion C,62.41200450812663,4.284210681915283,art_nouveau,62.41200450812663,48.50810489436588,art_nouveau
+5,A car parked beside a low stone wall,42,romanticism,Original,17.867048108369815,0.0,pointillism,55.864878619799896,30.575623288609467,pointillism
+5,A car parked beside a low stone wall,42,romanticism,Prefix Only,50.8597951216386,3.4516401290893555,romanticism,50.8597951216386,18.789682453127327,romanticism
+5,A car parked beside a low stone wall,42,romanticism,QiKi 0.4,25.537883103335673,0.6187129020690918,pointillism,44.046337365045176,15.635632381738157,abstain
+5,A car parked beside a low stone wall,42,romanticism,Fusion A,8.333814995989417,4.937962532043457,pointillism,76.19871313627404,64.00108129719197,pointillism
+5,A car parked beside a low stone wall,42,romanticism,Fusion B,12.918869804240298,5.58782434463501,pointillism,72.69297673905722,59.77410693481692,pointillism
+5,A car parked beside a low stone wall,42,romanticism,Fusion C,24.730930988067403,5.313465118408203,pointillism,57.682695805362115,32.951764817294716,pointillism
+6,A person standing on a footbridge over a stream,42,ukiyo_e,Original,27.124650103840814,0.0,romanticism,35.31283236201629,1.0380055430921686,abstain
+6,A person standing on a footbridge over a stream,42,ukiyo_e,Prefix Only,99.82159418957393,8.431334495544434,ukiyo_e,99.82159418957393,99.66694541958768,ukiyo_e
+6,A person standing on a footbridge over a stream,42,ukiyo_e,QiKi 0.4,98.62426113456844,4.278550148010254,ukiyo_e,98.62426113456844,97.45720275418451,ukiyo_e
+6,A person standing on a footbridge over a stream,42,ukiyo_e,Fusion A,18.825310381369153,3.0897367000579834,pointillism,58.970675443752405,39.32225142675016,pointillism
+6,A person standing on a footbridge over a stream,42,ukiyo_e,Fusion B,96.06311547403251,4.215895175933838,ukiyo_e,96.06311547403251,93.70839310651523,ukiyo_e
+6,A person standing on a footbridge over a stream,42,ukiyo_e,Fusion C,99.6341090174652,5.473255157470703,ukiyo_e,99.6341090174652,99.3321447435797,ukiyo_e
+6,A person standing on a footbridge over a stream,42,pointillism,Original,34.27482681892412,0.0,romanticism,35.31283236201629,1.0380055430921686,abstain
+6,A person standing on a footbridge over a stream,42,pointillism,Prefix Only,49.97102747321778,7.575857639312744,pointillism,49.97102747321778,16.64782711941772,abstain
+6,A person standing on a footbridge over a stream,42,pointillism,QiKi 0.4,68.30427278238325,2.4173989295959473,pointillism,68.30427278238325,54.99783795427382,pointillism
+6,A person standing on a footbridge over a stream,42,pointillism,Fusion A,32.39619275212308,1.921466588973999,ukiyo_e,32.4209591464024,0.024766394279329695,abstain
+6,A person standing on a footbridge over a stream,42,pointillism,Fusion B,64.52971973850768,3.063310384750366,pointillism,64.52971973850768,47.32132732506625,pointillism
+6,A person standing on a footbridge over a stream,42,pointillism,Fusion C,72.04616086127494,3.6963887214660645,pointillism,72.04616086127494,56.63316187272026,pointillism
+6,A person standing on a footbridge over a stream,42,art_nouveau,Original,3.287690715218778,0.0,romanticism,35.31283236201629,1.0380055430921686,abstain
+6,A person standing on a footbridge over a stream,42,art_nouveau,Prefix Only,66.28882063292934,8.138348579406738,art_nouveau,66.28882063292934,34.95963819444473,art_nouveau
+6,A person standing on a footbridge over a stream,42,art_nouveau,QiKi 0.4,10.321636775688143,2.892267942428589,romanticism,53.68862206167099,23.27401467491131,romanticism
+6,A person standing on a footbridge over a stream,42,art_nouveau,Fusion A,5.665813494306843,2.04449462890625,pointillism,48.07640427430318,21.04461394469761,abstain
+6,A person standing on a footbridge over a stream,42,art_nouveau,Fusion B,4.1945258785454556,2.926374673843384,pointillism,40.697065077770006,3.5643113399791924,abstain
+6,A person standing on a footbridge over a stream,42,art_nouveau,Fusion C,17.19986389464037,4.070366382598877,ukiyo_e,43.294636136189666,20.35689942191178,abstain
+6,A person standing on a footbridge over a stream,42,romanticism,Original,35.31283236201629,0.0,romanticism,35.31283236201629,1.0380055430921686,abstain
+6,A person standing on a footbridge over a stream,42,romanticism,Prefix Only,29.778519612136243,6.895413875579834,art_nouveau,39.166540649639394,9.388021037503153,abstain
+6,A person standing on a footbridge over a stream,42,romanticism,QiKi 0.4,95.8212700934933,2.3238017559051514,romanticism,95.8212700934933,94.07832460925985,romanticism
+6,A person standing on a footbridge over a stream,42,romanticism,Fusion A,32.86623523602769,1.9316083192825317,pointillism,39.21471662478987,6.3484813887621785,abstain
+6,A person standing on a footbridge over a stream,42,romanticism,Fusion B,18.286709502636246,1.6719378232955933,pointillism,31.621890424748322,5.117822848489056,abstain
+6,A person standing on a footbridge over a stream,42,romanticism,Fusion C,84.96316191903584,3.008519411087036,romanticism,84.96316191903584,78.95302038000908,romanticism
+7,A cat resting on a chair beside a table,42,ukiyo_e,Original,46.18015600203182,0.0,ukiyo_e,46.18015600203182,19.454703004146452,abstain
+7,A cat resting on a chair beside a table,42,ukiyo_e,Prefix Only,97.51227613923592,10.521601676940918,ukiyo_e,97.51227613923592,95.58921753783883,ukiyo_e
+7,A cat resting on a chair beside a table,42,ukiyo_e,QiKi 0.4,68.30335692893374,4.749743938446045,ukiyo_e,68.30335692893374,47.81707758838333,ukiyo_e
+7,A cat resting on a chair beside a table,42,ukiyo_e,Fusion A,56.98686529449294,2.8184478282928467,ukiyo_e,56.98686529449294,37.72248137864264,ukiyo_e
+7,A cat resting on a chair beside a table,42,ukiyo_e,Fusion B,83.28002150835403,4.485847473144531,ukiyo_e,83.28002150835403,71.18118077297947,ukiyo_e
+7,A cat resting on a chair beside a table,42,ukiyo_e,Fusion C,97.72830265250883,6.485486030578613,ukiyo_e,97.72830265250883,96.25481485531128,ukiyo_e
+7,A cat resting on a chair beside a table,42,pointillism,Original,9.069704554692663,0.0,ukiyo_e,46.18015600203182,19.454703004146452,abstain
+7,A cat resting on a chair beside a table,42,pointillism,Prefix Only,26.685158620998095,6.287659645080566,art_nouveau,47.23253023929536,20.547371618297262,abstain
+7,A cat resting on a chair beside a table,42,pointillism,QiKi 0.4,5.3912926986800125,2.662890911102295,ukiyo_e,48.793456089591714,21.24699897114911,abstain
+7,A cat resting on a chair beside a table,42,pointillism,Fusion A,9.624944977474732,2.4777119159698486,ukiyo_e,43.222779557173475,17.85796885390524,abstain
+7,A cat resting on a chair beside a table,42,pointillism,Fusion B,10.30796600657399,2.9084911346435547,art_nouveau,44.270193085027834,20.13447070212175,abstain
+7,A cat resting on a chair beside a table,42,pointillism,Fusion C,22.52352732492373,5.486685276031494,art_nouveau,35.71119066365982,1.719828838854781,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,Original,18.024686445390138,0.0,ukiyo_e,46.18015600203182,19.454703004146452,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,Prefix Only,44.81428834512709,7.966014862060547,art_nouveau,44.81428834512709,6.030612074774089,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,QiKi 0.4,48.06794657554903,2.0003011226654053,art_nouveau,48.06794657554903,21.014675503461472,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,Fusion A,19.619757307305203,1.954835295677185,ukiyo_e,45.550360110560675,20.649196272642268,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,Fusion B,25.479748929025053,4.029104709625244,romanticism,42.77676946214869,15.464005832002597,abstain
+7,A cat resting on a chair beside a table,42,art_nouveau,Fusion C,32.8831891048848,5.752844333648682,ukiyo_e,49.953031511944864,17.069842407060065,abstain
+7,A cat resting on a chair beside a table,42,romanticism,Original,26.725452997885373,0.0,ukiyo_e,46.18015600203182,19.454703004146452,abstain
+7,A cat resting on a chair beside a table,42,romanticism,Prefix Only,89.78614433526796,6.153021335601807,romanticism,89.78614433526796,84.33094665118149,romanticism
+7,A cat resting on a chair beside a table,42,romanticism,QiKi 0.4,32.23493878102017,1.3031132221221924,ukiyo_e,35.579751173244404,3.3448123922242337,abstain
+7,A cat resting on a chair beside a table,42,romanticism,Fusion A,35.32785948236989,1.6545805931091309,ukiyo_e,39.66555915105445,4.3376996686845635,abstain
+7,A cat resting on a chair beside a table,42,romanticism,Fusion B,36.32470831724217,3.481837749481201,romanticism,36.32470831724217,6.536649159172797,abstain
+7,A cat resting on a chair beside a table,42,romanticism,Fusion C,55.70305922236582,4.769911766052246,romanticism,55.70305922236582,32.292502133645414,romanticism
+8,A dog walking along a path through a garden,42,ukiyo_e,Original,49.868947886809835,0.0,ukiyo_e,49.868947886809835,15.948654724396539,abstain
+8,A dog walking along a path through a garden,42,ukiyo_e,Prefix Only,99.91087769950039,8.107504844665527,ukiyo_e,99.91087769950039,99.87203779453476,ukiyo_e
+8,A dog walking along a path through a garden,42,ukiyo_e,QiKi 0.4,99.6885884968474,4.524072647094727,ukiyo_e,99.6885884968474,99.516954379514,ukiyo_e
+8,A dog walking along a path through a garden,42,ukiyo_e,Fusion A,31.552352983861564,2.659219264984131,pointillism,32.66716002894903,1.1148070450874625,abstain
+8,A dog walking along a path through a garden,42,ukiyo_e,Fusion B,96.93263990722396,3.961743116378784,ukiyo_e,96.93263990722396,95.49332183757775,ukiyo_e
+8,A dog walking along a path through a garden,42,ukiyo_e,Fusion C,99.66332540160825,4.003631114959717,ukiyo_e,99.66332540160825,99.50065546932362,ukiyo_e
+8,A dog walking along a path through a garden,42,pointillism,Original,8.87517770602211,0.0,ukiyo_e,49.868947886809835,15.948654724396539,abstain
+8,A dog walking along a path through a garden,42,pointillism,Prefix Only,70.91641166855074,4.752668380737305,pointillism,70.91641166855074,54.19695439269022,pointillism
+8,A dog walking along a path through a garden,42,pointillism,QiKi 0.4,51.802609232332145,2.118103265762329,pointillism,51.802609232332145,17.194580201177708,pointillism
+8,A dog walking along a path through a garden,42,pointillism,Fusion A,32.31904440270807,2.637871265411377,pointillism,32.31904440270807,0.6595519615263168,abstain
+8,A dog walking along a path through a garden,42,pointillism,Fusion B,87.21937458090342,3.278912305831909,pointillism,87.21937458090342,81.38908557358705,pointillism
+8,A dog walking along a path through a garden,42,pointillism,Fusion C,86.12617018662209,3.461355447769165,pointillism,86.12617018662209,78.35938930464532,pointillism
+8,A dog walking along a path through a garden,42,art_nouveau,Original,7.335581244754764,0.0,ukiyo_e,49.868947886809835,15.948654724396539,abstain
+8,A dog walking along a path through a garden,42,art_nouveau,Prefix Only,38.75094181308119,6.8632707595825195,ukiyo_e,47.07248396457058,8.321542151489385,abstain
+8,A dog walking along a path through a garden,42,art_nouveau,QiKi 0.4,31.275860887364487,2.8058829307556152,ukiyo_e,35.38436059163214,4.108499704267649,abstain
+8,A dog walking along a path through a garden,42,art_nouveau,Fusion A,7.324397521912722,2.864870548248291,ukiyo_e,48.48405001338639,25.36482167413876,abstain
+8,A dog walking along a path through a garden,42,art_nouveau,Fusion B,8.23066081950232,3.939992904663086,ukiyo_e,45.240196035609614,18.021063119113634,abstain
+8,A dog walking along a path through a garden,42,art_nouveau,Fusion C,29.2564965988363,4.809385299682617,romanticism,32.00805719408758,2.751560595251279,abstain
+8,A dog walking along a path through a garden,42,romanticism,Original,33.920293162413294,0.0,ukiyo_e,49.868947886809835,15.948654724396539,abstain
+8,A dog walking along a path through a garden,42,romanticism,Prefix Only,24.200540988329603,4.339171886444092,ukiyo_e,33.05809644536079,5.472619272918711,abstain
+8,A dog walking along a path through a garden,42,romanticism,QiKi 0.4,43.82924898532758,1.248727798461914,romanticism,43.82924898532758,1.0343348753493853,abstain
+8,A dog walking along a path through a garden,42,romanticism,Fusion A,25.924271171217068,1.954572081565857,ukiyo_e,59.191723478296566,33.267452307079495,ukiyo_e
+8,A dog walking along a path through a garden,42,romanticism,Fusion B,46.35710936907236,3.302565574645996,romanticism,46.35710936907236,20.882124175467716,abstain
+8,A dog walking along a path through a garden,42,romanticism,Fusion C,78.08236673082739,4.443888187408447,romanticism,78.08236673082739,66.87880425011251,romanticism
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,Original,33.014786880765854,0.0,romanticism,36.263695320099245,3.2489084393333867,abstain
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,Prefix Only,99.78729541677673,18.50727653503418,ukiyo_e,99.78729541677673,99.63449169057587,ukiyo_e
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,QiKi 0.4,99.69406648018911,6.582790374755859,ukiyo_e,99.69406648018911,99.57009376110575,ukiyo_e
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,Fusion A,30.87795482472057,0.9275416135787964,romanticism,36.476314765080524,5.598359940359954,abstain
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,Fusion B,76.05726600653551,4.019772529602051,ukiyo_e,76.05726600653551,62.53245842118537,ukiyo_e
+9,A bird standing on a rock at the water’s edge,42,ukiyo_e,Fusion C,99.78183451661623,12.47868824005127,ukiyo_e,99.78183451661623,99.69064740237064,ukiyo_e
+9,A bird standing on a rock at the water’s edge,42,pointillism,Original,20.692332817841063,0.0,romanticism,36.263695320099245,3.2489084393333867,abstain
+9,A bird standing on a rock at the water’s edge,42,pointillism,Prefix Only,29.28255291193245,17.077913284301758,romanticism,53.378043463016276,24.09549055108383,romanticism
+9,A bird standing on a rock at the water’s edge,42,pointillism,QiKi 0.4,94.65989967056187,1.9500646591186523,pointillism,94.65989967056187,92.43858100282552,pointillism
+9,A bird standing on a rock at the water’s edge,42,pointillism,Fusion A,24.515339905337285,1.417901635169983,romanticism,31.105542548523363,5.211840397222334,abstain
+9,A bird standing on a rock at the water’s edge,42,pointillism,Fusion B,42.195422565542515,1.3197205066680908,pointillism,42.195422565542515,16.091237305471402,abstain
+9,A bird standing on a rock at the water’s edge,42,pointillism,Fusion C,78.23841064191714,1.7443621158599854,pointillism,78.23841064191714,65.7373315939486,pointillism
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,Original,10.029184981293835,0.0,romanticism,36.263695320099245,3.2489084393333867,abstain
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,Prefix Only,28.141788514034083,17.8797607421875,ukiyo_e,55.68414372922178,27.542355215187698,ukiyo_e
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,QiKi 0.4,5.288197679623886,2.4035351276397705,romanticism,49.3812753666558,14.58913806652829,abstain
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,Fusion A,14.137708246621939,1.057863712310791,romanticism,35.11642191345136,3.8258593548164024,abstain
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,Fusion B,16.870647694285164,1.9300718307495117,romanticism,31.762366762231544,1.8537860581821275,abstain
+9,A bird standing on a rock at the water’s edge,42,art_nouveau,Fusion C,8.12428870995008,3.5400736331939697,romanticism,47.28078609161015,15.446533010613667,abstain
+9,A bird standing on a rock at the water’s edge,42,romanticism,Original,36.263695320099245,0.0,romanticism,36.263695320099245,3.2489084393333867,abstain
+9,A bird standing on a rock at the water’s edge,42,romanticism,Prefix Only,68.97536843593981,15.500818252563477,romanticism,68.97536843593981,43.104166411141485,romanticism
+9,A bird standing on a rock at the water’s edge,42,romanticism,QiKi 0.4,54.40731930039059,1.0836352109909058,romanticism,54.40731930039059,24.54331599491813,romanticism
+9,A bird standing on a rock at the water’s edge,42,romanticism,Fusion A,28.058022362510098,0.6037238240242004,ukiyo_e,30.588259144316538,2.5302367818064386,abstain
+9,A bird standing on a rock at the water’s edge,42,romanticism,Fusion B,43.91397094452632,1.4565279483795166,romanticism,43.91397094452632,7.1806751598718135,abstain
+9,A bird standing on a rock at the water’s edge,42,romanticism,Fusion C,37.744645139157285,2.5298540592193604,ukiyo_e,48.14588121672953,10.401236077572246,abstain
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,Original,38.57697671596449,0.0,ukiyo_e,38.57697671596449,7.517472019007099,abstain
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,Prefix Only,84.9168759033467,9.49471664428711,ukiyo_e,84.9168759033467,75.0956762355556,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,QiKi 0.4,54.997490477200586,2.2627203464508057,ukiyo_e,54.997490477200586,25.037995427291516,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,Fusion A,51.11837482287528,2.2137277126312256,ukiyo_e,51.11837482287528,27.161123965699662,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,Fusion B,37.71836795323974,3.001993417739868,ukiyo_e,37.71836795323974,6.086614673326279,abstain
+10,A bicycle standing beside a wooden fence,42,ukiyo_e,Fusion C,44.10985267367391,2.8710241317749023,ukiyo_e,44.10985267367391,9.65705775492896,abstain
+10,A bicycle standing beside a wooden fence,42,pointillism,Original,8.762760003978068,0.0,ukiyo_e,38.57697671596449,7.517472019007099,abstain
+10,A bicycle standing beside a wooden fence,42,pointillism,Prefix Only,33.62291171137802,9.54466438293457,art_nouveau,35.06711314998226,1.4442014386042423,abstain
+10,A bicycle standing beside a wooden fence,42,pointillism,QiKi 0.4,20.59468849283847,2.2810871601104736,ukiyo_e,41.53898791253055,7.839440579977031,abstain
+10,A bicycle standing beside a wooden fence,42,pointillism,Fusion A,24.32427604122077,2.7273690700531006,ukiyo_e,44.39255694343754,18.801290577402103,abstain
+10,A bicycle standing beside a wooden fence,42,pointillism,Fusion B,11.273002949311941,2.6703317165374756,ukiyo_e,60.63963027841073,38.52155715645131,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,pointillism,Fusion C,17.283672099973472,2.9643046855926514,ukiyo_e,65.55442321297508,48.27075111300161,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,art_nouveau,Original,31.05950469695739,0.0,ukiyo_e,38.57697671596449,7.517472019007099,abstain
+10,A bicycle standing beside a wooden fence,42,art_nouveau,Prefix Only,21.38076634273767,11.234424591064453,ukiyo_e,66.70033468434906,45.319568341611394,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,art_nouveau,QiKi 0.4,40.47568508278508,1.3914639949798584,art_nouveau,40.47568508278508,0.710055203857235,abstain
+10,A bicycle standing beside a wooden fence,42,art_nouveau,Fusion A,28.480764667386254,2.6630923748016357,ukiyo_e,33.330236434278085,4.849471766891833,abstain
+10,A bicycle standing beside a wooden fence,42,art_nouveau,Fusion B,28.303704298502947,3.098604202270508,ukiyo_e,39.08079473418592,10.777090435682979,abstain
+10,A bicycle standing beside a wooden fence,42,art_nouveau,Fusion C,14.32035826097595,2.7565205097198486,ukiyo_e,70.6205666703782,56.300208409402245,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,romanticism,Original,21.60075858310006,0.0,ukiyo_e,38.57697671596449,7.517472019007099,abstain
+10,A bicycle standing beside a wooden fence,42,romanticism,Prefix Only,6.5583627619025,5.4866557121276855,ukiyo_e,59.90196301492894,34.050965754419494,ukiyo_e
+10,A bicycle standing beside a wooden fence,42,romanticism,QiKi 0.4,7.884872448505005,1.2609364986419678,art_nouveau,56.08946440768181,32.11555986318844,art_nouveau
+10,A bicycle standing beside a wooden fence,42,romanticism,Fusion A,33.08158737557029,2.2596628665924072,romanticism,33.08158737557029,7.226956796960737,abstain
+10,A bicycle standing beside a wooden fence,42,romanticism,Fusion B,15.934881215546124,2.948253870010376,ukiyo_e,30.493362486899194,0.2793075642583909,abstain
+10,A bicycle standing beside a wooden fence,42,romanticism,Fusion C,7.811946286783177,3.2294259071350098,art_nouveau,49.12105972017595,20.570945359528732,abstain
+11,A car stopped at a crossroads in a village,42,ukiyo_e,Original,11.116096334251752,0.0,pointillism,61.60981816485642,45.8574229403206,pointillism
+11,A car stopped at a crossroads in a village,42,ukiyo_e,Prefix Only,99.44258481197092,7.256799697875977,ukiyo_e,99.44258481197092,99.12178702842759,ukiyo_e
+11,A car stopped at a crossroads in a village,42,ukiyo_e,QiKi 0.4,99.48552347793434,5.831775188446045,ukiyo_e,99.48552347793434,99.1677457843893,ukiyo_e
+11,A car stopped at a crossroads in a village,42,ukiyo_e,Fusion A,16.89892289901797,5.44394063949585,pointillism,61.24870311622242,44.34978021720446,pointillism
+11,A car stopped at a crossroads in a village,42,ukiyo_e,Fusion B,89.59521067930932,6.301608562469482,ukiyo_e,89.59521067930932,82.74903370851223,ukiyo_e
+11,A car stopped at a crossroads in a village,42,ukiyo_e,Fusion C,99.57808554257007,7.024741172790527,ukiyo_e,99.57808554257007,99.35650482478842,ukiyo_e
+11,A car stopped at a crossroads in a village,42,pointillism,Original,61.60981816485642,0.0,pointillism,61.60981816485642,45.8574229403206,pointillism
+11,A car stopped at a crossroads in a village,42,pointillism,Prefix Only,92.75860808893519,6.291095733642578,pointillism,92.75860808893519,87.26162106678241,pointillism
+11,A car stopped at a crossroads in a village,42,pointillism,QiKi 0.4,63.98637268671962,1.6346173286437988,pointillism,63.98637268671962,38.340240698276176,pointillism
+11,A car stopped at a crossroads in a village,42,pointillism,Fusion A,46.76661451785213,3.5120065212249756,pointillism,46.76661451785213,9.698532481884941,abstain
+11,A car stopped at a crossroads in a village,42,pointillism,Fusion B,31.814524375077834,4.889350891113281,art_nouveau,43.04754096894646,11.233016593868623,abstain
+11,A car stopped at a crossroads in a village,42,pointillism,Fusion C,56.79209566834943,5.527298927307129,pointillism,56.79209566834943,20.401682561011786,pointillism
+11,A car stopped at a crossroads in a village,42,art_nouveau,Original,11.521690276356017,0.0,pointillism,61.60981816485642,45.8574229403206,pointillism
+11,A car stopped at a crossroads in a village,42,art_nouveau,Prefix Only,74.79534584674052,8.296927452087402,art_nouveau,74.79534584674052,63.355338250195395,art_nouveau
+11,A car stopped at a crossroads in a village,42,art_nouveau,QiKi 0.4,59.58669593825759,1.914919137954712,art_nouveau,59.58669593825759,30.889442630826654,art_nouveau
+11,A car stopped at a crossroads in a village,42,art_nouveau,Fusion A,42.703162805465624,3.876760482788086,pointillism,43.258217229982385,0.5550544245167599,abstain
+11,A car stopped at a crossroads in a village,42,art_nouveau,Fusion B,63.55997794513327,4.317440986633301,art_nouveau,63.55997794513327,35.41298796931069,art_nouveau
+11,A car stopped at a crossroads in a village,42,art_nouveau,Fusion C,57.6396152282102,5.155984401702881,art_nouveau,57.6396152282102,24.33888217117944,art_nouveau
+11,A car stopped at a crossroads in a village,42,romanticism,Original,15.752395224535823,0.0,pointillism,61.60981816485642,45.8574229403206,pointillism
+11,A car stopped at a crossroads in a village,42,romanticism,Prefix Only,29.215371707845016,5.565516948699951,art_nouveau,58.688819137671,29.47344742982598,art_nouveau
+11,A car stopped at a crossroads in a village,42,romanticism,QiKi 0.4,9.530238654466286,2.119863986968994,art_nouveau,63.90509273252224,41.15799146999123,art_nouveau
+11,A car stopped at a crossroads in a village,42,romanticism,Fusion A,15.157360249636213,3.6101796627044678,pointillism,46.84043927353782,13.467892177024988,abstain
+11,A car stopped at a crossroads in a village,42,romanticism,Fusion B,32.9425054889393,3.9593803882598877,art_nouveau,39.18525563915907,6.242750150219773,abstain
+11,A car stopped at a crossroads in a village,42,romanticism,Fusion C,37.00971582836014,4.53284215927124,art_nouveau,47.692859541657064,10.683143713296921,abstain
+12,A person carrying a basket along a riverside path,42,ukiyo_e,Original,26.96703962431817,0.0,pointillism,29.77076249284657,1.5665915419368515,abstain
+12,A person carrying a basket along a riverside path,42,ukiyo_e,Prefix Only,99.83215868157129,6.171181678771973,ukiyo_e,99.83215868157129,99.69626108113336,ukiyo_e
+12,A person carrying a basket along a riverside path,42,ukiyo_e,QiKi 0.4,92.87359104664152,3.767571210861206,ukiyo_e,92.87359104664152,86.11752670031784,ukiyo_e
+12,A person carrying a basket along a riverside path,42,ukiyo_e,Fusion A,20.96919972082941,2.4345338344573975,art_nouveau,65.12657613783428,44.15737641700487,art_nouveau
+12,A person carrying a basket along a riverside path,42,ukiyo_e,Fusion B,60.71721762900055,3.234081745147705,ukiyo_e,60.71721762900055,27.080945646904603,ukiyo_e
+12,A person carrying a basket along a riverside path,42,ukiyo_e,Fusion C,95.54806244951372,3.9609622955322266,ukiyo_e,95.54806244951372,91.4325362193915,ukiyo_e
+12,A person carrying a basket along a riverside path,42,pointillism,Original,29.77076249284657,0.0,pointillism,29.77076249284657,1.5665915419368515,abstain
+12,A person carrying a basket along a riverside path,42,pointillism,Prefix Only,42.25564973507676,3.600468873977661,pointillism,42.25564973507676,14.76499809533709,abstain
+12,A person carrying a basket along a riverside path,42,pointillism,QiKi 0.4,36.303777806249435,1.857351303100586,art_nouveau,54.917265325927445,18.613487519678014,art_nouveau
+12,A person carrying a basket along a riverside path,42,pointillism,Fusion A,13.203113639237749,1.4396556615829468,art_nouveau,51.415655657947745,24.35732282585728,art_nouveau
+12,A person carrying a basket along a riverside path,42,pointillism,Fusion B,9.507351287896231,2.509425640106201,art_nouveau,82.52972279790932,73.02237151001309,art_nouveau
+12,A person carrying a basket along a riverside path,42,pointillism,Fusion C,28.36981368844096,2.68331241607666,art_nouveau,63.87798889808841,35.508175209647455,art_nouveau
+12,A person carrying a basket along a riverside path,42,art_nouveau,Original,28.204170950909717,0.0,pointillism,29.77076249284657,1.5665915419368515,abstain
+12,A person carrying a basket along a riverside path,42,art_nouveau,Prefix Only,65.29168731412011,3.906039237976074,art_nouveau,65.29168731412011,41.692543211122384,art_nouveau
+12,A person carrying a basket along a riverside path,42,art_nouveau,QiKi 0.4,82.90707630367802,1.7946999073028564,art_nouveau,82.90707630367802,71.2172563175002,art_nouveau
+12,A person carrying a basket along a riverside path,42,art_nouveau,Fusion A,66.06215938595308,1.7368791103363037,art_nouveau,66.06215938595308,46.96351853555757,art_nouveau
+12,A person carrying a basket along a riverside path,42,art_nouveau,Fusion B,61.63719821374286,2.6798949241638184,art_nouveau,61.63719821374286,43.83382720317136,art_nouveau
+12,A person carrying a basket along a riverside path,42,art_nouveau,Fusion C,83.65325706532865,3.4899380207061768,art_nouveau,83.65325706532865,77.30368734479028,art_nouveau
+12,A person carrying a basket along a riverside path,42,romanticism,Original,15.058026931925554,0.0,pointillism,29.77076249284657,1.5665915419368515,abstain
+12,A person carrying a basket along a riverside path,42,romanticism,Prefix Only,59.17511077666822,4.3838887214660645,romanticism,59.17511077666822,25.85311512031564,romanticism
+12,A person carrying a basket along a riverside path,42,romanticism,QiKi 0.4,76.38667939029203,1.7686573266983032,romanticism,76.38667939029203,57.91055327141228,romanticism
+12,A person carrying a basket along a riverside path,42,romanticism,Fusion A,6.886499804474338,1.310652494430542,art_nouveau,56.38464076081517,25.129950089562712,art_nouveau
+12,A person carrying a basket along a riverside path,42,romanticism,Fusion B,65.51829748320674,2.2474465370178223,romanticism,65.51829748320674,37.785962115797766,romanticism
+12,A person carrying a basket along a riverside path,42,romanticism,Fusion C,84.58660383224601,2.923255443572998,romanticism,84.58660383224601,71.88780731653107,romanticism
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,Original,58.15006099255684,0.0,ukiyo_e,58.15006099255684,32.43852601934787,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,Prefix Only,84.7960944410828,10.11937141418457,ukiyo_e,84.7960944410828,71.70620957065283,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,QiKi 0.4,49.52566322988186,1.7455610036849976,ukiyo_e,49.52566322988186,8.788427365628742,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,Fusion A,56.73066751130859,1.4492909908294678,ukiyo_e,56.73066751130859,34.027364154634654,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,Fusion B,75.16838858758504,2.494629144668579,ukiyo_e,75.16838858758504,57.663994215799484,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,ukiyo_e,Fusion C,74.45305583606088,2.973099708557129,ukiyo_e,74.45305583606088,52.75417496622463,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,Original,2.4026021722244004,0.0,ukiyo_e,58.15006099255684,32.43852601934787,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,Prefix Only,4.90308993619582,10.056562423706055,ukiyo_e,60.869898701761,39.37083045384849,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,QiKi 0.4,4.920347987280216,1.6427016258239746,ukiyo_e,48.401193210277164,18.802392353173797,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,Fusion A,3.012755646914883,0.8361533284187317,ukiyo_e,67.0060081056228,49.84134657448391,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,Fusion B,7.549965925465073,1.4180657863616943,ukiyo_e,57.65795971393782,37.77254786036826,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,pointillism,Fusion C,3.7048811726337934,2.307041883468628,ukiyo_e,55.35880736104806,22.65315541191553,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,Original,13.735801862009778,0.0,ukiyo_e,58.15006099255684,32.43852601934787,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,Prefix Only,62.96622344227889,9.590801239013672,art_nouveau,62.96622344227889,31.264315494069493,art_nouveau
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,QiKi 0.4,32.47347544761861,1.209751009941101,ukiyo_e,34.00193566993801,1.5284602223193944,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,Fusion A,17.42796670968358,1.4699006080627441,ukiyo_e,57.25552947680712,35.31054709420659,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,Fusion B,17.432070892303717,1.8859943151474,ukiyo_e,66.3813559785504,48.94928508624668,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,art_nouveau,Fusion C,45.27031360843229,2.9387662410736084,art_nouveau,45.27031360843229,4.129448102662215,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,Original,25.71153497320897,0.0,ukiyo_e,58.15006099255684,32.43852601934787,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,Prefix Only,8.774523060982526,12.08663558959961,ukiyo_e,78.26615100226806,66.56953396565196,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,QiKi 0.4,26.974503042945997,0.902953028678894,ukiyo_e,50.62615703903786,23.65165399609186,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,Fusion A,26.021954619812597,1.3950448036193848,ukiyo_e,47.944284816279406,21.92233019646681,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,Fusion B,18.777884150736448,1.8701838254928589,ukiyo_e,62.640460243169294,43.862576092432846,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,42,romanticism,Fusion C,30.15628335382462,2.6472902297973633,ukiyo_e,45.85763334789,15.701349994065378,abstain
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,Original,53.656884825623266,0.0,ukiyo_e,53.656884825623266,34.92669467322662,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,Prefix Only,79.22930257069129,7.634414196014404,ukiyo_e,79.22930257069129,64.51071521212694,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,QiKi 0.4,83.18103278021017,2.2085180282592773,ukiyo_e,83.18103278021017,74.93241779156286,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,Fusion A,68.67016893567857,1.2658355236053467,ukiyo_e,68.67016893567857,56.12122650913305,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,Fusion B,60.72017497798061,1.5850385427474976,ukiyo_e,60.72017497798061,39.653193555983854,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,ukiyo_e,Fusion C,69.35999168152772,3.0900306701660156,ukiyo_e,69.35999168152772,50.60720201023852,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,Original,18.73019015239664,0.0,ukiyo_e,53.656884825623266,34.92669467322662,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,Prefix Only,65.0234822126589,4.019749641418457,pointillism,65.0234822126589,49.07692537119351,pointillism
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,QiKi 0.4,41.177589521061,1.152967095375061,ukiyo_e,47.51888166353568,6.34129214247468,abstain
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,Fusion A,25.374602059782585,0.49227917194366455,ukiyo_e,53.20825911337397,27.83365705359138,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,Fusion B,36.80989525332612,1.0688140392303467,ukiyo_e,53.27201389306039,16.462118639734268,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,pointillism,Fusion C,56.493569842455805,1.6929335594177246,pointillism,56.493569842455805,24.927429666153678,pointillism
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,Original,13.425034280254492,0.0,ukiyo_e,53.656884825623266,34.92669467322662,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,Prefix Only,37.106594121957684,5.601013660430908,ukiyo_e,44.133496800991075,7.026902679033392,abstain
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,QiKi 0.4,14.401583337254353,1.447060227394104,ukiyo_e,64.41466703418828,47.90861984606316,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,Fusion A,11.565678586872219,1.0715060234069824,ukiyo_e,70.32095446536125,58.75527587848903,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,Fusion B,8.76643853435175,1.970190167427063,ukiyo_e,44.258042305969994,1.4603190338685346,abstain
+14,A person pushing a bicycle along a tree-lined road,42,art_nouveau,Fusion C,16.230555885393866,2.378377676010132,pointillism,46.708900098779786,10.942006171240287,abstain
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,Original,14.187890741725608,0.0,ukiyo_e,53.656884825623266,34.92669467322662,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,Prefix Only,16.8245521728875,4.826418399810791,ukiyo_e,42.916805694230106,21.08494002986039,abstain
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,QiKi 0.4,17.064254028215224,0.7957801222801208,ukiyo_e,60.871143159432286,43.806889131217055,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,Fusion A,11.231944120774513,0.7062233686447144,ukiyo_e,68.97377319053591,57.741829069761394,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,Fusion B,9.607836337535701,1.0681180953979492,ukiyo_e,67.43769688065416,52.80300882855069,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,42,romanticism,Fusion C,16.737480536130217,2.162027359008789,ukiyo_e,36.106111134432176,3.0781901692414184,abstain
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,Original,58.449949296873115,0.0,ukiyo_e,58.449949296873115,34.15121875166235,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,Prefix Only,97.9348018666472,10.175509452819824,ukiyo_e,97.9348018666472,96.77332750898974,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,QiKi 0.4,72.52485884910124,4.4433722496032715,ukiyo_e,72.52485884910124,46.508164214882676,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,Fusion A,75.26480142841218,3.049551248550415,ukiyo_e,75.26480142841218,63.6694396391225,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,Fusion B,92.39680770040498,5.916629314422607,ukiyo_e,92.39680770040498,85.86051419459476,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,ukiyo_e,Fusion C,99.55653768942067,7.0234479904174805,ukiyo_e,99.55653768942067,99.33180703775604,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,Original,8.750464329488132,0.0,ukiyo_e,58.449949296873115,34.15121875166235,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,Prefix Only,92.01192641691415,11.220932006835938,pointillism,92.01192641691415,88.51510743047383,pointillism
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,QiKi 0.4,50.313421704206675,1.4613813161849976,pointillism,50.313421704206675,25.68027468110494,pointillism
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,Fusion A,15.79060521589343,2.2721192836761475,ukiyo_e,65.74690400370703,49.9562987878136,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,Fusion B,26.261642101294857,2.4271388053894043,ukiyo_e,56.53714432638812,30.275502225093266,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,pointillism,Fusion C,19.54443846087758,2.6802399158477783,ukiyo_e,56.07534099005704,36.530902529179464,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,Original,24.298730545210763,0.0,ukiyo_e,58.449949296873115,34.15121875166235,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,Prefix Only,84.27730385608729,9.576396942138672,art_nouveau,84.27730385608729,71.98331394159116,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,QiKi 0.4,62.99278470201618,2.3239662647247314,art_nouveau,62.99278470201618,44.51271885222242,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,Fusion A,10.931645021527412,3.0251259803771973,ukiyo_e,56.539683248352056,40.247055957506795,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,Fusion B,23.633280251977798,3.0612969398498535,ukiyo_e,61.1492375637495,37.51595731177171,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,art_nouveau,Fusion C,22.57506480406589,6.474015235900879,ukiyo_e,48.33994012471818,25.76487532065229,abstain
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,Original,8.50085582842798,0.0,ukiyo_e,58.449949296873115,34.15121875166235,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,Prefix Only,33.29003593774965,8.946741104125977,ukiyo_e,51.27512998953354,17.98509405178389,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,QiKi 0.4,8.029375412442434,1.2240991592407227,art_nouveau,54.14541463940375,25.485739022640463,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,Fusion A,5.008346185028869,2.3561489582061768,ukiyo_e,69.52366779886763,52.11424145559265,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,Fusion B,20.484494040974287,2.5532913208007812,ukiyo_e,52.64192121417835,32.15742717320407,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,42,romanticism,Fusion C,13.101465752546304,3.0727884769439697,art_nouveau,48.91659972691531,21.657987953934633,abstain
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,Original,62.459685368196105,0.0,ukiyo_e,62.459685368196105,47.71302288582429,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,Prefix Only,98.20779689161942,8.64750862121582,ukiyo_e,98.20779689161942,97.04581728576078,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,QiKi 0.4,89.96470576142401,3.608527660369873,ukiyo_e,89.96470576142401,84.99118208764628,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,Fusion A,51.9107823383108,7.9169392585754395,ukiyo_e,51.9107823383108,34.07231670474952,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,Fusion B,99.32325640322543,8.465859413146973,ukiyo_e,99.32325640322543,99.05364985047048,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,ukiyo_e,Fusion C,99.81986977086815,7.261964797973633,ukiyo_e,99.81986977086815,99.73688375890315,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,Original,9.064507386934501,0.0,ukiyo_e,62.459685368196105,47.71302288582429,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,Prefix Only,19.90182810019005,8.217963218688965,ukiyo_e,72.98625875671652,53.08443065652648,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,QiKi 0.4,9.52191550139954,1.7129074335098267,ukiyo_e,61.009458483410874,41.36674130625458,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,Fusion A,11.093701400993746,7.661806106567383,ukiyo_e,55.07556717580172,34.23523460567978,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,Fusion B,9.483355756652513,4.38403844833374,ukiyo_e,59.08667551557401,39.36685661356049,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,pointillism,Fusion C,16.803588436294252,4.0086894035339355,ukiyo_e,59.87362190542738,43.07003346913312,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,Original,14.746662482371816,0.0,ukiyo_e,62.459685368196105,47.71302288582429,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,Prefix Only,36.67961089079835,8.427461624145508,ukiyo_e,42.23654300677468,5.556932115976326,abstain
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,QiKi 0.4,17.834876619721324,1.788494348526001,ukiyo_e,63.29472744093214,45.459850821210814,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,Fusion A,15.488924272891724,7.315941333770752,ukiyo_e,52.55509213627783,33.92077748338566,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,Fusion B,11.728081360618186,8.647270202636719,ukiyo_e,59.709413300846805,37.48026460876679,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,art_nouveau,Fusion C,10.335834006585598,8.221342086791992,ukiyo_e,63.708876411946626,44.07662321094231,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,Original,13.72914476249758,0.0,ukiyo_e,62.459685368196105,47.71302288582429,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,Prefix Only,11.01443059065871,9.778953552246094,ukiyo_e,76.07895638626923,65.06452579561052,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,QiKi 0.4,8.241689021191565,1.1670345067977905,ukiyo_e,66.80924100412649,50.8843290245106,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,Fusion A,16.89014114928361,7.187618255615234,ukiyo_e,67.30826186722247,50.418120717938855,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,Fusion B,15.331278599647305,7.255383491516113,ukiyo_e,62.32816829265167,46.99688969300436,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,123,romanticism,Fusion C,20.488175689507802,8.106568336486816,ukiyo_e,60.997895394841315,40.50971970533352,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,Original,61.8370720192949,0.0,ukiyo_e,61.8370720192949,34.14646895736055,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,Prefix Only,99.74967192399184,11.488173484802246,ukiyo_e,99.74967192399184,99.55665803200353,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,QiKi 0.4,97.3782300800429,2.928731679916382,ukiyo_e,97.3782300800429,95.38425662193106,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,Fusion A,58.41373518985904,3.0724411010742188,ukiyo_e,58.41373518985904,42.24096691528519,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,Fusion B,75.14838240384127,3.167616844177246,ukiyo_e,75.14838240384127,64.85483396347274,ukiyo_e
+2,A dog standing beside an open gate,123,ukiyo_e,Fusion C,92.54018517616296,3.6009750366210938,ukiyo_e,92.54018517616296,88.73310316474222,ukiyo_e
+2,A dog standing beside an open gate,123,pointillism,Original,4.127312561036142,0.0,ukiyo_e,61.8370720192949,34.14646895736055,ukiyo_e
+2,A dog standing beside an open gate,123,pointillism,Prefix Only,45.43925295979483,13.997763633728027,pointillism,45.43925295979483,17.527029568314013,abstain
+2,A dog standing beside an open gate,123,pointillism,QiKi 0.4,42.41995219080821,2.3842058181762695,pointillism,42.41995219080821,12.04715176296598,abstain
+2,A dog standing beside an open gate,123,pointillism,Fusion A,8.62775162783851,2.820809841156006,ukiyo_e,54.79233557181633,25.55450595520274,ukiyo_e
+2,A dog standing beside an open gate,123,pointillism,Fusion B,43.78876116010563,3.5368010997772217,pointillism,43.78876116010563,10.806801153046013,abstain
+2,A dog standing beside an open gate,123,pointillism,Fusion C,62.839513734094076,4.0765275955200195,pointillism,62.839513734094076,44.02302423269682,pointillism
+2,A dog standing beside an open gate,123,art_nouveau,Original,6.345012357734599,0.0,ukiyo_e,61.8370720192949,34.14646895736055,ukiyo_e
+2,A dog standing beside an open gate,123,art_nouveau,Prefix Only,28.33707961201751,10.281004905700684,ukiyo_e,53.283472323238726,24.94639271122121,ukiyo_e
+2,A dog standing beside an open gate,123,art_nouveau,QiKi 0.4,9.674976501997355,2.8893203735351562,ukiyo_e,58.78527813863299,32.85468543744221,ukiyo_e
+2,A dog standing beside an open gate,123,art_nouveau,Fusion A,8.489973315995124,2.9264063835144043,ukiyo_e,48.60366378845777,17.96906504305974,abstain
+2,A dog standing beside an open gate,123,art_nouveau,Fusion B,23.839658989088143,4.129873752593994,ukiyo_e,54.044357389498145,30.204698400410003,ukiyo_e
+2,A dog standing beside an open gate,123,art_nouveau,Fusion C,36.29182355485583,5.517082214355469,ukiyo_e,45.37194086686884,9.080117312013003,abstain
+2,A dog standing beside an open gate,123,romanticism,Original,27.690603061934354,0.0,ukiyo_e,61.8370720192949,34.14646895736055,ukiyo_e
+2,A dog standing beside an open gate,123,romanticism,Prefix Only,97.34849118078185,9.713051795959473,romanticism,97.34849118078185,96.02618251954624,romanticism
+2,A dog standing beside an open gate,123,romanticism,QiKi 0.4,32.39807888742568,1.7253577709197998,ukiyo_e,55.753920607288684,23.355841719863008,ukiyo_e
+2,A dog standing beside an open gate,123,romanticism,Fusion A,26.31819080163608,2.515915870666504,ukiyo_e,62.0541497018859,35.73595890024981,ukiyo_e
+2,A dog standing beside an open gate,123,romanticism,Fusion B,26.12776076102224,3.128519296646118,ukiyo_e,57.57820181106218,31.45044105003994,ukiyo_e
+2,A dog standing beside an open gate,123,romanticism,Fusion C,83.17475097437367,4.17816686630249,romanticism,83.17475097437367,75.03032406007841,romanticism
+3,A bird perched on a branch above a pond,123,ukiyo_e,Original,57.64781477461223,0.0,ukiyo_e,57.64781477461223,29.140858376555318,ukiyo_e
+3,A bird perched on a branch above a pond,123,ukiyo_e,Prefix Only,99.9013222113331,10.266976356506348,ukiyo_e,99.9013222113331,99.85411243228684,ukiyo_e
+3,A bird perched on a branch above a pond,123,ukiyo_e,QiKi 0.4,99.75532646475446,6.219621181488037,ukiyo_e,99.75532646475446,99.61186503424081,ukiyo_e
+3,A bird perched on a branch above a pond,123,ukiyo_e,Fusion A,49.31492882657655,3.9891395568847656,ukiyo_e,49.31492882657655,20.209951644696915,abstain
+3,A bird perched on a branch above a pond,123,ukiyo_e,Fusion B,87.2307683167618,6.605422496795654,ukiyo_e,87.2307683167618,82.39986878897952,ukiyo_e
+3,A bird perched on a branch above a pond,123,ukiyo_e,Fusion C,99.87399332022345,10.436786651611328,ukiyo_e,99.87399332022345,99.80603728713055,ukiyo_e
+3,A bird perched on a branch above a pond,123,pointillism,Original,11.214331377879427,0.0,ukiyo_e,57.64781477461223,29.140858376555318,ukiyo_e
+3,A bird perched on a branch above a pond,123,pointillism,Prefix Only,44.106320686386674,10.324469566345215,pointillism,44.106320686386674,10.887699221595964,abstain
+3,A bird perched on a branch above a pond,123,pointillism,QiKi 0.4,53.628901804044816,4.651893615722656,pointillism,53.628901804044816,22.043800268066523,pointillism
+3,A bird perched on a branch above a pond,123,pointillism,Fusion A,33.39201458682266,3.4799435138702393,romanticism,45.93669799581284,12.544683408990181,abstain
+3,A bird perched on a branch above a pond,123,pointillism,Fusion B,52.06354121924869,4.619820594787598,pointillism,52.06354121924869,20.313409479309463,pointillism
+3,A bird perched on a branch above a pond,123,pointillism,Fusion C,77.53437714813717,4.866912841796875,pointillism,77.53437714813717,61.750912500251374,pointillism
+3,A bird perched on a branch above a pond,123,art_nouveau,Original,2.6308974494514334,0.0,ukiyo_e,57.64781477461223,29.140858376555318,ukiyo_e
+3,A bird perched on a branch above a pond,123,art_nouveau,Prefix Only,27.320898557001332,10.389388084411621,ukiyo_e,55.5757658830342,28.25486732603287,ukiyo_e
+3,A bird perched on a branch above a pond,123,art_nouveau,QiKi 0.4,4.475743201545581,5.481012344360352,ukiyo_e,91.66715459822355,87.19141139667796,ukiyo_e
+3,A bird perched on a branch above a pond,123,art_nouveau,Fusion A,4.2717712368902285,3.7604000568389893,ukiyo_e,53.20965627350526,24.768981432685305,ukiyo_e
+3,A bird perched on a branch above a pond,123,art_nouveau,Fusion B,8.109250130373706,6.209868431091309,ukiyo_e,44.83303287478076,10.038056437533916,abstain
+3,A bird perched on a branch above a pond,123,art_nouveau,Fusion C,2.6508380215978393,10.167007446289062,romanticism,57.90627632165278,21.73519831764682,romanticism
+3,A bird perched on a branch above a pond,123,romanticism,Original,28.50695639805691,0.0,ukiyo_e,57.64781477461223,29.140858376555318,ukiyo_e
+3,A bird perched on a branch above a pond,123,romanticism,Prefix Only,74.65686045055317,11.237604141235352,romanticism,74.65686045055317,58.36167674355494,romanticism
+3,A bird perched on a branch above a pond,123,romanticism,QiKi 0.4,24.006885062475092,4.636651515960693,ukiyo_e,59.789144816132165,35.78225975365707,ukiyo_e
+3,A bird perched on a branch above a pond,123,romanticism,Fusion A,49.31685162896728,3.277315855026245,romanticism,49.31685162896728,16.807322399564573,abstain
+3,A bird perched on a branch above a pond,123,romanticism,Fusion B,40.07095425103816,3.31650710105896,romanticism,40.07095425103816,2.740908352208532,abstain
+3,A bird perched on a branch above a pond,123,romanticism,Fusion C,96.66756338460894,10.950700759887695,romanticism,96.66756338460894,95.03752385889767,romanticism
+4,A bicycle leaning against a brick wall,123,ukiyo_e,Original,15.43311503156765,0.0,art_nouveau,37.46291094086848,5.058798623880273,abstain
+4,A bicycle leaning against a brick wall,123,ukiyo_e,Prefix Only,31.354273265086363,5.126560688018799,ukiyo_e,31.354273265086363,0.7717387699988587,abstain
+4,A bicycle leaning against a brick wall,123,ukiyo_e,QiKi 0.4,37.81439172386268,2.48588228225708,ukiyo_e,37.81439172386268,9.391150194957554,abstain
+4,A bicycle leaning against a brick wall,123,ukiyo_e,Fusion A,28.079411998687892,1.298869252204895,ukiyo_e,28.079411998687892,0.5868768544360969,abstain
+4,A bicycle leaning against a brick wall,123,ukiyo_e,Fusion B,24.60175615216095,2.333780288696289,art_nouveau,37.75291580323466,13.151159651073707,abstain
+4,A bicycle leaning against a brick wall,123,ukiyo_e,Fusion C,36.334399475413406,3.4227750301361084,ukiyo_e,36.334399475413406,8.321529936748107,abstain
+4,A bicycle leaning against a brick wall,123,pointillism,Original,14.699861710575663,0.0,art_nouveau,37.46291094086848,5.058798623880273,abstain
+4,A bicycle leaning against a brick wall,123,pointillism,Prefix Only,57.89685645317457,4.474361896514893,pointillism,57.89685645317457,39.1129426064112,pointillism
+4,A bicycle leaning against a brick wall,123,pointillism,QiKi 0.4,74.8839626615931,2.308481454849243,pointillism,74.8839626615931,62.00970962267274,pointillism
+4,A bicycle leaning against a brick wall,123,pointillism,Fusion A,37.17447831753044,1.8342636823654175,pointillism,37.17447831753044,8.852293569562486,abstain
+4,A bicycle leaning against a brick wall,123,pointillism,Fusion B,49.96287451283593,2.5943214893341064,pointillism,49.96287451283593,26.74941388189432,abstain
+4,A bicycle leaning against a brick wall,123,pointillism,Fusion C,70.09437108665438,3.057447671890259,pointillism,70.09437108665438,53.97127484770279,pointillism
+4,A bicycle leaning against a brick wall,123,art_nouveau,Original,37.46291094086848,0.0,art_nouveau,37.46291094086848,5.058798623880273,abstain
+4,A bicycle leaning against a brick wall,123,art_nouveau,Prefix Only,52.821223161793775,3.6616370677948,art_nouveau,52.821223161793775,31.897715344094514,art_nouveau
+4,A bicycle leaning against a brick wall,123,art_nouveau,QiKi 0.4,39.00672373746147,1.055160403251648,art_nouveau,39.00672373746147,14.303282063470471,abstain
+4,A bicycle leaning against a brick wall,123,art_nouveau,Fusion A,33.017954945991775,1.6783483028411865,art_nouveau,33.017954945991775,4.9327398029146154,abstain
+4,A bicycle leaning against a brick wall,123,art_nouveau,Fusion B,31.385546610570085,1.926282286643982,pointillism,36.93818728083495,5.552640670264869,abstain
+4,A bicycle leaning against a brick wall,123,art_nouveau,Fusion C,23.766481766897698,3.2656545639038086,pointillism,45.25371498514588,21.487233218248182,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,Original,32.40411231698821,0.0,art_nouveau,37.46291094086848,5.058798623880273,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,Prefix Only,8.25575843660623,5.834107398986816,ukiyo_e,32.9916647851688,1.2949122418542847,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,QiKi 0.4,11.295400154803575,2.009399890899658,art_nouveau,38.32878990256536,8.871339315218913,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,Fusion A,15.09048204729187,1.6496671438217163,art_nouveau,39.831569669673314,15.212492927935136,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,Fusion B,19.53669128015525,1.9891328811645508,art_nouveau,40.6314389308818,19.099795071808007,abstain
+4,A bicycle leaning against a brick wall,123,romanticism,Fusion C,15.485718539879405,1.9625691175460815,art_nouveau,43.8605772840664,22.580392112477817,abstain
+5,A car parked beside a low stone wall,123,ukiyo_e,Original,52.321986752768325,0.0,ukiyo_e,52.321986752768325,26.740210799851777,ukiyo_e
+5,A car parked beside a low stone wall,123,ukiyo_e,Prefix Only,99.65965367397746,13.032017707824707,ukiyo_e,99.65965367397746,99.44567527356268,ukiyo_e
+5,A car parked beside a low stone wall,123,ukiyo_e,QiKi 0.4,93.30035649277562,2.3087267875671387,ukiyo_e,93.30035649277562,89.30510775477181,ukiyo_e
+5,A car parked beside a low stone wall,123,ukiyo_e,Fusion A,55.86621358744378,4.25400972366333,ukiyo_e,55.86621358744378,29.249088785389883,ukiyo_e
+5,A car parked beside a low stone wall,123,ukiyo_e,Fusion B,86.7339492338763,4.792473793029785,ukiyo_e,86.7339492338763,80.27052652877606,ukiyo_e
+5,A car parked beside a low stone wall,123,ukiyo_e,Fusion C,97.53122574699147,5.257513523101807,ukiyo_e,97.53122574699147,96.2533881342334,ukiyo_e
+5,A car parked beside a low stone wall,123,pointillism,Original,25.581775952916548,0.0,ukiyo_e,52.321986752768325,26.740210799851777,ukiyo_e
+5,A car parked beside a low stone wall,123,pointillism,Prefix Only,94.24642211572699,7.475852966308594,pointillism,94.24642211572699,91.65137417696184,pointillism
+5,A car parked beside a low stone wall,123,pointillism,QiKi 0.4,52.17347294808777,1.172129511833191,pointillism,52.17347294808777,20.0921354567103,pointillism
+5,A car parked beside a low stone wall,123,pointillism,Fusion A,42.229257258420446,2.604423761367798,pointillism,42.229257258420446,7.693259749707476,abstain
+5,A car parked beside a low stone wall,123,pointillism,Fusion B,55.88279505742072,2.6617751121520996,pointillism,55.88279505742072,24.15125029073043,pointillism
+5,A car parked beside a low stone wall,123,pointillism,Fusion C,90.0652491858376,2.4147837162017822,pointillism,90.0652491858376,82.37280467953347,pointillism
+5,A car parked beside a low stone wall,123,art_nouveau,Original,0.9742858997027555,0.0,ukiyo_e,52.321986752768325,26.740210799851777,ukiyo_e
+5,A car parked beside a low stone wall,123,art_nouveau,Prefix Only,40.933000738188014,6.69389009475708,art_nouveau,40.933000738188014,15.473989835809649,abstain
+5,A car parked beside a low stone wall,123,art_nouveau,QiKi 0.4,28.897657634964,0.8701781630516052,ukiyo_e,33.64805104368867,4.7503934087246735,abstain
+5,A car parked beside a low stone wall,123,art_nouveau,Fusion A,5.106209263811823,3.0286879539489746,pointillism,49.173796276126176,20.389611681607413,abstain
+5,A car parked beside a low stone wall,123,art_nouveau,Fusion B,12.275806139617451,2.883021116256714,pointillism,33.68632635583173,1.4557124135453348,abstain
+5,A car parked beside a low stone wall,123,art_nouveau,Fusion C,38.51907713225579,3.272148609161377,art_nouveau,38.51907713225579,6.957009690748689,abstain
+5,A car parked beside a low stone wall,123,romanticism,Original,21.12195139461237,0.0,ukiyo_e,52.321986752768325,26.740210799851777,ukiyo_e
+5,A car parked beside a low stone wall,123,romanticism,Prefix Only,16.813036483735946,6.384668350219727,ukiyo_e,37.878841785085186,8.011613504691217,abstain
+5,A car parked beside a low stone wall,123,romanticism,QiKi 0.4,21.21834509583207,0.3233693540096283,ukiyo_e,54.46169512776249,31.82228805746434,ukiyo_e
+5,A car parked beside a low stone wall,123,romanticism,Fusion A,21.63334371745672,2.4898369312286377,ukiyo_e,48.69048058935756,20.761548437903254,abstain
+5,A car parked beside a low stone wall,123,romanticism,Fusion B,12.272818153186924,2.9333996772766113,pointillism,45.8102657693225,6.537623199289594,abstain
+5,A car parked beside a low stone wall,123,romanticism,Fusion C,20.912747997601556,3.0671048164367676,pointillism,39.087865938967695,6.100050829587028,abstain
+6,A person standing on a footbridge over a stream,123,ukiyo_e,Original,21.637992792579634,0.0,pointillism,37.551365032808434,6.276216100808013,abstain
+6,A person standing on a footbridge over a stream,123,ukiyo_e,Prefix Only,99.84424249021745,8.417118072509766,ukiyo_e,99.84424249021745,99.71606088538275,ukiyo_e
+6,A person standing on a footbridge over a stream,123,ukiyo_e,QiKi 0.4,99.57010426323839,5.197080135345459,ukiyo_e,99.57010426323839,99.25630126687052,ukiyo_e
+6,A person standing on a footbridge over a stream,123,ukiyo_e,Fusion A,44.39306428483059,2.7007174491882324,ukiyo_e,44.39306428483059,8.27096467385457,abstain
+6,A person standing on a footbridge over a stream,123,ukiyo_e,Fusion B,98.88961379476729,3.395348072052002,ukiyo_e,98.88961379476729,98.29765203579439,ukiyo_e
+6,A person standing on a footbridge over a stream,123,ukiyo_e,Fusion C,98.55946569792437,5.047586441040039,ukiyo_e,98.55946569792437,97.41217966950617,ukiyo_e
+6,A person standing on a footbridge over a stream,123,pointillism,Original,37.551365032808434,0.0,pointillism,37.551365032808434,6.276216100808013,abstain
+6,A person standing on a footbridge over a stream,123,pointillism,Prefix Only,66.6662497357559,3.793159008026123,pointillism,66.6662497357559,45.493545740232356,pointillism
+6,A person standing on a footbridge over a stream,123,pointillism,QiKi 0.4,84.97563948274181,2.6483750343322754,pointillism,84.97563948274181,76.95784029312117,pointillism
+6,A person standing on a footbridge over a stream,123,pointillism,Fusion A,27.359007926491262,1.8085500001907349,romanticism,41.759333149110006,14.400325222618743,abstain
+6,A person standing on a footbridge over a stream,123,pointillism,Fusion B,32.510746778783016,2.579901933670044,romanticism,32.517471806191594,0.006725027408577278,abstain
+6,A person standing on a footbridge over a stream,123,pointillism,Fusion C,50.54080805056845,3.238509178161621,pointillism,50.54080805056845,19.32145037598466,pointillism
+6,A person standing on a footbridge over a stream,123,art_nouveau,Original,9.535493242611516,0.0,pointillism,37.551365032808434,6.276216100808013,abstain
+6,A person standing on a footbridge over a stream,123,art_nouveau,Prefix Only,82.39674658208858,7.294981002807617,art_nouveau,82.39674658208858,67.64210470527054,art_nouveau
+6,A person standing on a footbridge over a stream,123,art_nouveau,QiKi 0.4,15.886019807080782,2.1974899768829346,romanticism,37.54331909978112,8.666206018794165,abstain
+6,A person standing on a footbridge over a stream,123,art_nouveau,Fusion A,6.3301258932124655,1.9342998266220093,ukiyo_e,41.58310346191041,15.4733908928466,abstain
+6,A person standing on a footbridge over a stream,123,art_nouveau,Fusion B,7.081283318746988,2.19077467918396,ukiyo_e,37.775024390293005,3.238501659914111,abstain
+6,A person standing on a footbridge over a stream,123,art_nouveau,Fusion C,30.25743622968638,2.8359017372131348,ukiyo_e,34.57644831285685,4.31901208317047,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,Original,31.27514893200042,0.0,pointillism,37.551365032808434,6.276216100808013,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,Prefix Only,41.20364995870405,4.391504764556885,romanticism,41.20364995870405,13.245489132486965,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,QiKi 0.4,35.11283842665664,2.157158851623535,romanticism,35.11283842665664,3.1225678564056505,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,Fusion A,30.78235484669613,1.3095709085464478,ukiyo_e,37.053076046679095,6.270721199982965,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,Fusion B,41.62037919466615,2.1708755493164062,romanticism,41.62037919466615,5.838583973785122,abstain
+6,A person standing on a footbridge over a stream,123,romanticism,Fusion C,52.951594271818834,3.455251455307007,romanticism,52.951594271818834,28.83198691560269,romanticism
+7,A cat resting on a chair beside a table,123,ukiyo_e,Original,47.00503204929501,0.0,ukiyo_e,47.00503204929501,18.430529982341966,abstain
+7,A cat resting on a chair beside a table,123,ukiyo_e,Prefix Only,99.84051250544313,8.848038673400879,ukiyo_e,99.84051250544313,99.74372533487085,ukiyo_e
+7,A cat resting on a chair beside a table,123,ukiyo_e,QiKi 0.4,35.27813995485392,5.408088684082031,ukiyo_e,35.27813995485392,5.733827119321533,abstain
+7,A cat resting on a chair beside a table,123,ukiyo_e,Fusion A,28.306176096190043,4.428586006164551,art_nouveau,31.600529326929923,3.294353230739877,abstain
+7,A cat resting on a chair beside a table,123,ukiyo_e,Fusion B,47.01755881013755,4.374431133270264,ukiyo_e,47.01755881013755,25.409065837452648,abstain
+7,A cat resting on a chair beside a table,123,ukiyo_e,Fusion C,99.58394196325227,6.372150897979736,ukiyo_e,99.58394196325227,99.36728575544355,ukiyo_e
+7,A cat resting on a chair beside a table,123,pointillism,Original,5.873668136891797,0.0,ukiyo_e,47.00503204929501,18.430529982341966,abstain
+7,A cat resting on a chair beside a table,123,pointillism,Prefix Only,62.137655425646585,4.741703033447266,pointillism,62.137655425646585,46.297923599453796,pointillism
+7,A cat resting on a chair beside a table,123,pointillism,QiKi 0.4,21.119236523924364,3.4851081371307373,ukiyo_e,40.45530719548439,17.335438140668252,abstain
+7,A cat resting on a chair beside a table,123,pointillism,Fusion A,28.827742550736534,4.169369220733643,pointillism,28.827742550736534,2.6877243326208724,abstain
+7,A cat resting on a chair beside a table,123,pointillism,Fusion B,32.32955938971566,5.228030681610107,pointillism,32.32955938971566,2.4166837050741794,abstain
+7,A cat resting on a chair beside a table,123,pointillism,Fusion C,91.15480899965533,6.80021333694458,pointillism,91.15480899965533,86.99730871253436,pointillism
+7,A cat resting on a chair beside a table,123,art_nouveau,Original,18.546797746860157,0.0,ukiyo_e,47.00503204929501,18.430529982341966,abstain
+7,A cat resting on a chair beside a table,123,art_nouveau,Prefix Only,72.77636439478374,8.16789722442627,art_nouveau,72.77636439478374,49.53644848503824,art_nouveau
+7,A cat resting on a chair beside a table,123,art_nouveau,QiKi 0.4,27.45823332120645,4.059349060058594,ukiyo_e,31.652976257096064,0.5470178278267901,abstain
+7,A cat resting on a chair beside a table,123,art_nouveau,Fusion A,43.63632836028064,4.219105243682861,art_nouveau,43.63632836028064,19.548072191051652,abstain
+7,A cat resting on a chair beside a table,123,art_nouveau,Fusion B,38.064336495775464,5.912726879119873,romanticism,41.943519322354916,3.8791828265794526,abstain
+7,A cat resting on a chair beside a table,123,art_nouveau,Fusion C,43.848813282635525,5.107950210571289,art_nouveau,43.848813282635525,21.762194685327476,abstain
+7,A cat resting on a chair beside a table,123,romanticism,Original,28.574502066953045,0.0,ukiyo_e,47.00503204929501,18.430529982341966,abstain
+7,A cat resting on a chair beside a table,123,romanticism,Prefix Only,75.40258879779131,6.819782257080078,romanticism,75.40258879779131,63.991294850748105,romanticism
+7,A cat resting on a chair beside a table,123,romanticism,QiKi 0.4,27.625656690070304,2.156816244125366,ukiyo_e,38.288792594378,10.622917429638774,abstain
+7,A cat resting on a chair beside a table,123,romanticism,Fusion A,32.12134187222641,3.8765265941619873,romanticism,32.12134187222641,1.6086335455745393,abstain
+7,A cat resting on a chair beside a table,123,romanticism,Fusion B,58.411933510138404,3.826895236968994,romanticism,58.411933510138404,27.961409709082062,romanticism
+7,A cat resting on a chair beside a table,123,romanticism,Fusion C,66.91900221328318,4.686881065368652,romanticism,66.91900221328318,47.4596869759593,romanticism
+8,A dog walking along a path through a garden,123,ukiyo_e,Original,49.56257144259716,0.0,ukiyo_e,49.56257144259716,24.617909285803364,abstain
+8,A dog walking along a path through a garden,123,ukiyo_e,Prefix Only,99.88539492554828,10.008806228637695,ukiyo_e,99.88539492554828,99.80160821645343,ukiyo_e
+8,A dog walking along a path through a garden,123,ukiyo_e,QiKi 0.4,99.90907785127024,4.940255641937256,ukiyo_e,99.90907785127024,99.85980430911225,ukiyo_e
+8,A dog walking along a path through a garden,123,ukiyo_e,Fusion A,63.37005591431615,2.971219539642334,ukiyo_e,63.37005591431615,48.90862801543305,ukiyo_e
+8,A dog walking along a path through a garden,123,ukiyo_e,Fusion B,99.48688462093955,5.393777847290039,ukiyo_e,99.48688462093955,99.17465212272715,ukiyo_e
+8,A dog walking along a path through a garden,123,ukiyo_e,Fusion C,99.91420279895786,6.50631856918335,ukiyo_e,99.91420279895786,99.87919623745863,ukiyo_e
+8,A dog walking along a path through a garden,123,pointillism,Original,18.97310738186709,0.0,ukiyo_e,49.56257144259716,24.617909285803364,abstain
+8,A dog walking along a path through a garden,123,pointillism,Prefix Only,42.34945166009816,5.833514213562012,pointillism,42.34945166009816,10.13042619633544,abstain
+8,A dog walking along a path through a garden,123,pointillism,QiKi 0.4,51.832357708355545,2.7437920570373535,pointillism,51.832357708355545,27.759189149782525,pointillism
+8,A dog walking along a path through a garden,123,pointillism,Fusion A,24.192439501732835,1.970310926437378,romanticism,31.92772823393103,2.0116333352549978,abstain
+8,A dog walking along a path through a garden,123,pointillism,Fusion B,58.908427402669176,3.0390865802764893,pointillism,58.908427402669176,37.15034732574305,pointillism
+8,A dog walking along a path through a garden,123,pointillism,Fusion C,69.55648313617957,3.9501938819885254,pointillism,69.55648313617957,51.71305433106559,pointillism
+8,A dog walking along a path through a garden,123,art_nouveau,Original,6.519659018741936,0.0,ukiyo_e,49.56257144259716,24.617909285803364,abstain
+8,A dog walking along a path through a garden,123,art_nouveau,Prefix Only,52.610901595378934,10.121227264404297,art_nouveau,52.610901595378934,9.616773176910659,abstain
+8,A dog walking along a path through a garden,123,art_nouveau,QiKi 0.4,15.841315286348676,2.8053698539733887,ukiyo_e,47.15184392082262,18.060335773246646,abstain
+8,A dog walking along a path through a garden,123,art_nouveau,Fusion A,6.356068679395534,1.5353864431381226,ukiyo_e,65.38877246022236,42.0008895296717,ukiyo_e
+8,A dog walking along a path through a garden,123,art_nouveau,Fusion B,26.803053330516153,3.5584044456481934,ukiyo_e,44.60188631175694,17.798832981240793,abstain
+8,A dog walking along a path through a garden,123,art_nouveau,Fusion C,31.72272616300181,4.472380638122559,ukiyo_e,50.73011713596506,19.00739097296325,ukiyo_e
+8,A dog walking along a path through a garden,123,romanticism,Original,24.9446621567938,0.0,ukiyo_e,49.56257144259716,24.617909285803364,abstain
+8,A dog walking along a path through a garden,123,romanticism,Prefix Only,68.59466288941618,6.4789934158325195,romanticism,68.59466288941618,53.79363415636805,romanticism
+8,A dog walking along a path through a garden,123,romanticism,QiKi 0.4,37.92647958660999,1.0246024131774902,ukiyo_e,39.14900465395953,1.2225250673495391,abstain
+8,A dog walking along a path through a garden,123,romanticism,Fusion A,27.869196851935868,1.2510955333709717,ukiyo_e,49.37633296751413,21.507136115578263,abstain
+8,A dog walking along a path through a garden,123,romanticism,Fusion B,29.6608360225744,1.6371945142745972,ukiyo_e,53.02721962605973,23.366383603485332,ukiyo_e
+8,A dog walking along a path through a garden,123,romanticism,Fusion C,48.19237741399388,3.934130907058716,romanticism,48.19237741399388,12.439843472615081,abstain
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,Original,18.855593986717295,0.0,romanticism,70.15315074533487,51.29755675861758,romanticism
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,Prefix Only,99.84060903808184,13.352852821350098,ukiyo_e,99.84060903808184,99.76840745395258,ukiyo_e
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,QiKi 0.4,97.22215957417276,4.818767547607422,ukiyo_e,97.22215957417276,95.29514967548633,ukiyo_e
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,Fusion A,29.839814785409715,2.994311809539795,romanticism,57.43897732683466,27.59916254142495,romanticism
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,Fusion B,66.23804713634745,4.594510555267334,ukiyo_e,66.23804713634745,45.877777749026166,ukiyo_e
+9,A bird standing on a rock at the water’s edge,123,ukiyo_e,Fusion C,99.8347318670049,8.271590232849121,ukiyo_e,99.8347318670049,99.7471939891528,ukiyo_e
+9,A bird standing on a rock at the water’s edge,123,pointillism,Original,8.368421373711978,0.0,romanticism,70.15315074533487,51.29755675861758,romanticism
+9,A bird standing on a rock at the water’s edge,123,pointillism,Prefix Only,54.12732672537336,12.551980972290039,pointillism,54.12732672537336,26.021921528386965,pointillism
+9,A bird standing on a rock at the water’s edge,123,pointillism,QiKi 0.4,15.513671895440062,2.1380138397216797,ukiyo_e,41.56730301930764,9.234681715358912,abstain
+9,A bird standing on a rock at the water’s edge,123,pointillism,Fusion A,11.032731013974175,1.1097254753112793,romanticism,66.16042688272628,49.85306127464471,romanticism
+9,A bird standing on a rock at the water’s edge,123,pointillism,Fusion B,26.92101220732671,2.5707955360412598,romanticism,39.37497208280116,12.167670255854922,abstain
+9,A bird standing on a rock at the water’s edge,123,pointillism,Fusion C,53.6805736044884,1.9794890880584717,pointillism,53.6805736044884,26.734651440261274,pointillism
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,Original,2.6228338942358644,0.0,romanticism,70.15315074533487,51.29755675861758,romanticism
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,Prefix Only,42.0329024349982,16.792997360229492,ukiyo_e,46.8110832010143,4.778180766016099,abstain
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,QiKi 0.4,2.9316736493318016,3.293290615081787,romanticism,68.86905557929526,50.35862534982757,romanticism
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,Fusion A,4.810627998226432,1.7958626747131348,romanticism,55.41759255982911,26.48616659080653,romanticism
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,Fusion B,6.916069401519932,4.006185531616211,romanticism,49.63737799526892,27.120701241128486,abstain
+9,A bird standing on a rock at the water’s edge,123,art_nouveau,Fusion C,2.846939054284264,7.563797950744629,romanticism,58.31129692407775,25.944112128571884,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,Original,70.15315074533487,0.0,romanticism,70.15315074533487,51.29755675861758,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,Prefix Only,61.40654544588129,13.375398635864258,romanticism,61.40654544588129,33.39584522152131,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,QiKi 0.4,63.60954869380024,0.7427438497543335,romanticism,63.60954869380024,37.56679170258512,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,Fusion A,57.35528349724627,1.3236783742904663,romanticism,57.35528349724627,28.57025875505066,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,Fusion B,60.119487033787244,1.4430373907089233,romanticism,60.119487033787244,32.27059383334815,romanticism
+9,A bird standing on a rock at the water’s edge,123,romanticism,Fusion C,96.76681954710466,5.307166576385498,romanticism,96.76681954710466,95.18862171384015,romanticism
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,Original,50.519258325686735,0.0,ukiyo_e,50.519258325686735,25.872601820250203,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,Prefix Only,99.42729089438757,9.837251663208008,ukiyo_e,99.42729089438757,99.11365478958821,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,QiKi 0.4,33.88509456834042,3.1420297622680664,art_nouveau,46.48380612189501,12.598711553554587,abstain
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,Fusion A,52.23786508859527,2.479816436767578,ukiyo_e,52.23786508859527,28.755283114972308,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,Fusion B,42.25102161951873,2.5778181552886963,ukiyo_e,42.25102161951873,15.357985699643534,abstain
+10,A bicycle standing beside a wooden fence,123,ukiyo_e,Fusion C,65.86062331234292,3.6203174591064453,ukiyo_e,65.86062331234292,41.741533590211674,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,pointillism,Original,24.646656505436532,0.0,ukiyo_e,50.519258325686735,25.872601820250203,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,pointillism,Prefix Only,14.794050823191965,8.409223556518555,art_nouveau,52.00068722722755,19.488560035302182,art_nouveau
+10,A bicycle standing beside a wooden fence,123,pointillism,QiKi 0.4,23.973668040238838,3.0199739933013916,ukiyo_e,49.41783640993954,25.35449872513257,abstain
+10,A bicycle standing beside a wooden fence,123,pointillism,Fusion A,24.685744667024938,2.4283227920532227,ukiyo_e,61.04618030410857,36.36043563708363,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,pointillism,Fusion B,18.349042456411645,2.812534809112549,ukiyo_e,67.43838211480252,49.08933965839088,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,pointillism,Fusion C,17.476266144287905,3.754730224609375,ukiyo_e,64.12582192420358,46.649555779915666,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,art_nouveau,Original,18.26650022973179,0.0,ukiyo_e,50.519258325686735,25.872601820250203,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,art_nouveau,Prefix Only,28.354270631046386,9.2039794921875,ukiyo_e,54.672787184860894,26.318516553814508,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,art_nouveau,QiKi 0.4,58.28378693597709,3.119351625442505,art_nouveau,58.28378693597709,27.00114286290729,art_nouveau
+10,A bicycle standing beside a wooden fence,123,art_nouveau,Fusion A,17.331893629962998,2.0875589847564697,ukiyo_e,54.027192610399524,29.581237561831703,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,art_nouveau,Fusion B,24.62405373225173,2.9277145862579346,ukiyo_e,54.370732196176185,29.746678463924457,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,art_nouveau,Fusion C,16.529339738803348,3.2346785068511963,ukiyo_e,69.77100077608118,53.24166103727783,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,romanticism,Original,6.56758493914495,0.0,ukiyo_e,50.519258325686735,25.872601820250203,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,romanticism,Prefix Only,4.971575008802543,7.207839012145996,ukiyo_e,58.17946446998682,28.145861601788376,ukiyo_e
+10,A bicycle standing beside a wooden fence,123,romanticism,QiKi 0.4,8.247655708578792,2.885406494140625,ukiyo_e,49.79019281743798,27.349147835228905,abstain
+10,A bicycle standing beside a wooden fence,123,romanticism,Fusion A,6.92321401674965,1.7849212884902954,art_nouveau,37.78278919622572,1.0785893877650998,abstain
+10,A bicycle standing beside a wooden fence,123,romanticism,Fusion B,10.795646428387016,1.861472249031067,art_nouveau,46.7780354040284,16.038884039861788,abstain
+10,A bicycle standing beside a wooden fence,123,romanticism,Fusion C,8.896912521006243,2.6200599670410156,art_nouveau,43.45732864628703,6.527198817627255,abstain
+11,A car stopped at a crossroads in a village,123,ukiyo_e,Original,21.61825970551878,0.0,pointillism,47.06100253315734,25.442742827638565,abstain
+11,A car stopped at a crossroads in a village,123,ukiyo_e,Prefix Only,99.74199912197106,6.984148979187012,ukiyo_e,99.74199912197106,99.61564088741802,ukiyo_e
+11,A car stopped at a crossroads in a village,123,ukiyo_e,QiKi 0.4,97.66474690777875,4.170738697052002,ukiyo_e,97.66474690777875,95.72151483125083,ukiyo_e
+11,A car stopped at a crossroads in a village,123,ukiyo_e,Fusion A,7.385026997254443,4.107936859130859,pointillism,49.726823296522284,11.922376595246508,abstain
+11,A car stopped at a crossroads in a village,123,ukiyo_e,Fusion B,97.22199444854365,5.026430130004883,ukiyo_e,97.22199444854365,95.61803765550046,ukiyo_e
+11,A car stopped at a crossroads in a village,123,ukiyo_e,Fusion C,99.49578259173948,5.46662712097168,ukiyo_e,99.49578259173948,99.17543144365278,ukiyo_e
+11,A car stopped at a crossroads in a village,123,pointillism,Original,47.06100253315734,0.0,pointillism,47.06100253315734,25.442742827638565,abstain
+11,A car stopped at a crossroads in a village,123,pointillism,Prefix Only,80.62786920147053,6.056963920593262,pointillism,80.62786920147053,62.96305694011568,pointillism
+11,A car stopped at a crossroads in a village,123,pointillism,QiKi 0.4,57.36963950608518,2.6632771492004395,pointillism,57.36963950608518,23.55455787596622,pointillism
+11,A car stopped at a crossroads in a village,123,pointillism,Fusion A,60.41846877732512,3.357203960418701,pointillism,60.41846877732512,33.46747686901248,pointillism
+11,A car stopped at a crossroads in a village,123,pointillism,Fusion B,85.18484812008941,4.066684722900391,pointillism,85.18484812008941,79.36887518163309,pointillism
+11,A car stopped at a crossroads in a village,123,pointillism,Fusion C,58.00418993056242,6.227975845336914,pointillism,58.00418993056242,36.92086227139584,pointillism
+11,A car stopped at a crossroads in a village,123,art_nouveau,Original,12.651204773622137,0.0,pointillism,47.06100253315734,25.442742827638565,abstain
+11,A car stopped at a crossroads in a village,123,art_nouveau,Prefix Only,68.50964599805543,9.283025741577148,art_nouveau,68.50964599805543,55.58066239835663,art_nouveau
+11,A car stopped at a crossroads in a village,123,art_nouveau,QiKi 0.4,67.17683945283376,2.7579805850982666,art_nouveau,67.17683945283376,41.896963691576566,art_nouveau
+11,A car stopped at a crossroads in a village,123,art_nouveau,Fusion A,29.456577466679096,3.576706647872925,pointillism,57.645729895553366,28.18915242887427,pointillism
+11,A car stopped at a crossroads in a village,123,art_nouveau,Fusion B,17.401996995129803,4.866900444030762,pointillism,76.83340715797783,59.43141016284803,pointillism
+11,A car stopped at a crossroads in a village,123,art_nouveau,Fusion C,25.99780835130403,5.265466690063477,pointillism,64.79859218051533,38.800783829211305,pointillism
+11,A car stopped at a crossroads in a village,123,romanticism,Original,18.66953298770175,0.0,pointillism,47.06100253315734,25.442742827638565,abstain
+11,A car stopped at a crossroads in a village,123,romanticism,Prefix Only,12.933589513466837,6.917009353637695,art_nouveau,60.22805982008034,46.371956593710564,art_nouveau
+11,A car stopped at a crossroads in a village,123,romanticism,QiKi 0.4,15.98079990351408,1.4526573419570923,pointillism,46.3174081444318,26.82900026010828,abstain
+11,A car stopped at a crossroads in a village,123,romanticism,Fusion A,11.908425529409994,2.96091628074646,pointillism,55.519537996282,32.03876192848172,pointillism
+11,A car stopped at a crossroads in a village,123,romanticism,Fusion B,20.518475770438776,5.587987422943115,pointillism,41.56121930612823,11.192293968258154,abstain
+11,A car stopped at a crossroads in a village,123,romanticism,Fusion C,23.311412279867003,6.387127876281738,art_nouveau,51.40091205716155,28.089499777294545,art_nouveau
+12,A person carrying a basket along a riverside path,123,ukiyo_e,Original,22.47629547172666,0.0,art_nouveau,40.49970927361525,18.02341380188859,abstain
+12,A person carrying a basket along a riverside path,123,ukiyo_e,Prefix Only,99.66497916046664,8.208972930908203,ukiyo_e,99.66497916046664,99.42199669353977,ukiyo_e
+12,A person carrying a basket along a riverside path,123,ukiyo_e,QiKi 0.4,99.28417896662934,3.145005464553833,ukiyo_e,99.28417896662934,98.7113307533578,ukiyo_e
+12,A person carrying a basket along a riverside path,123,ukiyo_e,Fusion A,72.19772720851822,2.3015642166137695,ukiyo_e,72.19772720851822,52.51793949878112,ukiyo_e
+12,A person carrying a basket along a riverside path,123,ukiyo_e,Fusion B,91.37409705160564,3.2951724529266357,ukiyo_e,91.37409705160564,83.87538873883457,ukiyo_e
+12,A person carrying a basket along a riverside path,123,ukiyo_e,Fusion C,98.93678497003826,5.237429141998291,ukiyo_e,98.93678497003826,98.13068980464989,ukiyo_e
+12,A person carrying a basket along a riverside path,123,pointillism,Original,21.002209130244918,0.0,art_nouveau,40.49970927361525,18.02341380188859,abstain
+12,A person carrying a basket along a riverside path,123,pointillism,Prefix Only,71.27249461304689,4.6266303062438965,pointillism,71.27249461304689,57.400198162788605,pointillism
+12,A person carrying a basket along a riverside path,123,pointillism,QiKi 0.4,12.286064682093677,1.3546466827392578,art_nouveau,47.8630071012798,11.39103812857411,abstain
+12,A person carrying a basket along a riverside path,123,pointillism,Fusion A,9.780794820968891,2.5361239910125732,ukiyo_e,41.610719944905306,1.2470455260510382,abstain
+12,A person carrying a basket along a riverside path,123,pointillism,Fusion B,18.112900818455273,2.873328924179077,romanticism,37.49429325268181,11.756862439789378,abstain
+12,A person carrying a basket along a riverside path,123,pointillism,Fusion C,43.18496024021943,3.0241141319274902,pointillism,43.18496024021943,8.386486169033475,abstain
+12,A person carrying a basket along a riverside path,123,art_nouveau,Original,40.49970927361525,0.0,art_nouveau,40.49970927361525,18.02341380188859,abstain
+12,A person carrying a basket along a riverside path,123,art_nouveau,Prefix Only,62.13731141213532,7.770062446594238,art_nouveau,62.13731141213532,31.915040864428647,art_nouveau
+12,A person carrying a basket along a riverside path,123,art_nouveau,QiKi 0.4,35.15715079709387,1.6535550355911255,romanticism,58.54829436832132,23.391143571227445,romanticism
+12,A person carrying a basket along a riverside path,123,art_nouveau,Fusion A,28.476698793058898,2.5897417068481445,ukiyo_e,49.39282002199769,20.916121228938795,abstain
+12,A person carrying a basket along a riverside path,123,art_nouveau,Fusion B,67.33192449254514,2.9555766582489014,art_nouveau,67.33192449254514,47.59863404471082,art_nouveau
+12,A person carrying a basket along a riverside path,123,art_nouveau,Fusion C,50.77011734855764,2.7734193801879883,art_nouveau,50.77011734855764,15.66670323238975,art_nouveau
+12,A person carrying a basket along a riverside path,123,romanticism,Original,16.021786124413172,0.0,art_nouveau,40.49970927361525,18.02341380188859,abstain
+12,A person carrying a basket along a riverside path,123,romanticism,Prefix Only,71.45782888173137,3.887101173400879,romanticism,71.45782888173137,47.73954282996316,romanticism
+12,A person carrying a basket along a riverside path,123,romanticism,QiKi 0.4,58.48747715480302,1.6171214580535889,romanticism,58.48747715480302,22.01582619241751,romanticism
+12,A person carrying a basket along a riverside path,123,romanticism,Fusion A,12.946669667481933,1.6954551935195923,art_nouveau,38.246087528758366,0.659719031239081,abstain
+12,A person carrying a basket along a riverside path,123,romanticism,Fusion B,75.59719514710592,2.0868074893951416,romanticism,75.59719514710592,56.4571275752618,romanticism
+12,A person carrying a basket along a riverside path,123,romanticism,Fusion C,80.94731355889688,2.4153144359588623,romanticism,80.94731355889688,64.83738368533112,romanticism
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,Original,64.29243551459552,0.0,ukiyo_e,64.29243551459552,40.758042131829775,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,Prefix Only,99.82281565791713,7.0135908126831055,ukiyo_e,99.82281565791713,99.6792921598386,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,QiKi 0.4,99.35238441242036,2.627242088317871,ukiyo_e,99.35238441242036,98.8395820512722,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,Fusion A,56.30736872172465,1.633239507675171,ukiyo_e,56.30736872172465,25.487844351474827,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,Fusion B,74.14420654571204,2.708008289337158,ukiyo_e,74.14420654571204,52.82947829551842,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,ukiyo_e,Fusion C,92.61177417679875,2.200082302093506,ukiyo_e,92.61177417679875,86.31810592312797,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,Original,3.8633662994393836,0.0,ukiyo_e,64.29243551459552,40.758042131829775,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,Prefix Only,3.0969336086644352,6.341028213500977,ukiyo_e,58.7995018034672,29.033259074851603,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,QiKi 0.4,4.317535784175943,1.7172552347183228,ukiyo_e,65.17070811236026,38.65965181587185,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,Fusion A,3.4095972228031144,1.3180996179580688,ukiyo_e,65.84726484975471,45.98112237755442,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,Fusion B,3.726132211998976,2.041236639022827,ukiyo_e,57.53181105351142,26.33592921671626,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,pointillism,Fusion C,2.649763434426531,2.5124056339263916,ukiyo_e,56.6318532932912,25.01453289606411,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,Original,23.53439338276575,0.0,ukiyo_e,64.29243551459552,40.758042131829775,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,Prefix Only,34.466251140261434,3.913964033126831,ukiyo_e,53.72035874540967,19.254107605148235,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,QiKi 0.4,31.553514130983,1.6828428506851196,ukiyo_e,57.150800595214925,25.59728646423192,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,Fusion A,35.110616945396,1.522135853767395,ukiyo_e,51.60400730787937,16.493390362483375,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,Fusion B,32.53894703835051,2.2502481937408447,ukiyo_e,55.56386485742325,23.024917819072744,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,art_nouveau,Fusion C,46.886362173739,2.139786720275879,art_nouveau,46.886362173739,10.312699349112615,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,Original,8.309804803199345,0.0,ukiyo_e,64.29243551459552,40.758042131829775,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,Prefix Only,45.66757462974469,5.687145233154297,romanticism,45.66757462974469,20.39329527495031,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,QiKi 0.4,20.77658506287465,1.5785716772079468,ukiyo_e,43.231144568336816,10.155976986375737,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,Fusion A,16.278578129973916,1.900010585784912,ukiyo_e,46.85376240274213,13.861414632949337,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,Fusion B,15.611104142515323,2.2871501445770264,ukiyo_e,42.56360852879877,5.4443421882507,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,123,romanticism,Fusion C,38.99430188152857,2.4159882068634033,romanticism,38.99430188152857,4.612471256722523,abstain
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,Original,66.98665549062717,0.0,ukiyo_e,66.98665549062717,54.170434496619805,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,Prefix Only,92.07772294060975,8.640908241271973,ukiyo_e,92.07772294060975,85.67749086804689,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,QiKi 0.4,43.184163545695824,2.9282031059265137,ukiyo_e,43.184163545695824,2.4185870852826916,abstain
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,Fusion A,51.585080935834796,1.7606656551361084,ukiyo_e,51.585080935834796,33.01012271330943,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,Fusion B,60.5132917204407,4.0237884521484375,ukiyo_e,60.5132917204407,37.823256934168015,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,ukiyo_e,Fusion C,87.59026743304061,4.717299461364746,ukiyo_e,87.59026743304061,78.41838909034865,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,Original,12.816220994007383,0.0,ukiyo_e,66.98665549062717,54.170434496619805,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,Prefix Only,80.49533049062435,6.181567668914795,pointillism,80.49533049062435,71.0064834902072,pointillism
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,QiKi 0.4,58.864786170932504,2.5403318405151367,pointillism,58.864786170932504,39.63746928128565,pointillism
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,Fusion A,25.898512832610933,1.2593837976455688,ukiyo_e,49.328400526604746,23.429887693993813,abstain
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,Fusion B,59.70934305361991,1.9679893255233765,pointillism,59.70934305361991,33.78859763888036,pointillism
+14,A person pushing a bicycle along a tree-lined road,123,pointillism,Fusion C,75.01508154508004,3.4715592861175537,pointillism,75.01508154508004,59.187972491021824,pointillism
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,Original,7.805484804565841,0.0,ukiyo_e,66.98665549062717,54.170434496619805,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,Prefix Only,34.53443283375766,7.869978904724121,ukiyo_e,45.51301412276684,10.978581289009181,abstain
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,QiKi 0.4,33.171641966574875,2.5375633239746094,pointillism,40.76391225089351,7.592270284318636,abstain
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,Fusion A,17.716068672658313,1.3097995519638062,ukiyo_e,45.991851594772555,25.287846466932866,abstain
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,Fusion B,16.024084542120686,2.6557650566101074,ukiyo_e,52.27666513643501,30.216743337153208,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,art_nouveau,Fusion C,11.056985139678412,3.682481050491333,pointillism,43.79968687100985,3.9625871513527535,abstain
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,Original,12.3916387107996,0.0,ukiyo_e,66.98665549062717,54.170434496619805,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,Prefix Only,26.47206690714586,2.7904107570648193,ukiyo_e,55.606198551474506,29.134131644328647,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,QiKi 0.4,17.292026556906215,0.7308827042579651,ukiyo_e,60.64793727122751,43.3559107143213,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,Fusion A,14.204981940692955,0.8017626404762268,ukiyo_e,60.98308812993238,46.77810618923943,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,Fusion B,15.900285735966094,0.6307322382926941,ukiyo_e,60.34475620517431,44.44447046920822,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,123,romanticism,Fusion C,17.7863947090123,1.2825835943222046,ukiyo_e,58.16329160086989,40.3768968918576,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,Original,49.60344218233632,0.0,ukiyo_e,49.60344218233632,20.931630507517745,abstain
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,Prefix Only,99.86107742599854,10.906432151794434,ukiyo_e,99.86107742599854,99.77993478724117,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,QiKi 0.4,95.97758506888383,2.325387477874756,ukiyo_e,95.97758506888383,93.20350241899517,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,Fusion A,82.8810283110066,2.445051908493042,ukiyo_e,82.8810283110066,75.92921948929254,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,Fusion B,99.76065912098811,3.485424041748047,ukiyo_e,99.76065912098811,99.63918877121887,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,ukiyo_e,Fusion C,99.47855038659193,5.0476765632629395,ukiyo_e,99.47855038659193,99.13831987938586,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,Original,5.248862708387365,0.0,ukiyo_e,49.60344218233632,20.931630507517745,abstain
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,Prefix Only,47.604083857568334,8.507872581481934,pointillism,47.604083857568334,23.747132899891895,abstain
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,QiKi 0.4,8.49370424019094,1.7434090375900269,ukiyo_e,57.63244377500914,39.77786402559342,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,Fusion A,6.462938037453999,2.5157487392425537,ukiyo_e,65.65031466124984,46.58543155700221,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,Fusion B,59.9604733816789,2.0982086658477783,pointillism,59.9604733816789,45.676844696280526,pointillism
+15,A person sitting on a bench with a dog lying beside it,123,pointillism,Fusion C,10.37399988722742,6.411214351654053,art_nouveau,52.59783406642842,27.151631594858554,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,Original,16.47588343445774,0.0,ukiyo_e,49.60344218233632,20.931630507517745,abstain
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,Prefix Only,91.14324981611341,10.93883228302002,art_nouveau,91.14324981611341,84.2181320318384,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,QiKi 0.4,25.423294280915243,2.054257869720459,ukiyo_e,63.4385247838027,38.015230502887455,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,Fusion A,10.924776605860353,2.8253331184387207,ukiyo_e,47.511898988398926,10.515800493888399,abstain
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,Fusion B,31.621853124913486,2.8502469062805176,art_nouveau,31.621853124913486,0.9985910218550609,abstain
+15,A person sitting on a bench with a dog lying beside it,123,art_nouveau,Fusion C,32.476080125012246,7.536135673522949,ukiyo_e,35.8206061189904,3.3445259939781478,abstain
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,Original,28.671811674818574,0.0,ukiyo_e,49.60344218233632,20.931630507517745,abstain
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,Prefix Only,17.986104126805245,8.730515480041504,ukiyo_e,61.005486587263455,43.01938246045821,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,QiKi 0.4,21.469740071171493,0.5904112458229065,ukiyo_e,55.43766125160544,33.96792118043395,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,Fusion A,29.627122159888675,1.4386323690414429,ukiyo_e,52.98489877391054,23.357776614021862,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,Fusion B,27.327694870048347,1.7256075143814087,ukiyo_e,55.85673016322035,28.529035293172,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,123,romanticism,Fusion C,40.80087251447059,2.827548027038574,ukiyo_e,42.99442157906406,2.1935490645934697,abstain
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,Original,83.55086248112296,0.0,ukiyo_e,83.55086248112296,76.74016399666415,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,Prefix Only,98.10892235302859,6.6165313720703125,ukiyo_e,98.10892235302859,96.81096188742455,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,QiKi 0.4,85.92868470595081,2.0179250240325928,ukiyo_e,85.92868470595081,79.34246450792398,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,Fusion A,84.4397507674151,2.607710123062134,ukiyo_e,84.4397507674151,77.86785097487635,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,Fusion B,84.25728022355474,3.1070163249969482,ukiyo_e,84.25728022355474,76.06044637906962,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,ukiyo_e,Fusion C,98.69459743373609,3.199699878692627,ukiyo_e,98.69459743373609,98.04362885015384,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,Original,3.2834242873584927,0.0,ukiyo_e,83.55086248112296,76.74016399666415,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,Prefix Only,45.97329123154157,4.739184856414795,pointillism,45.97329123154157,7.051629327598335,abstain
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,QiKi 0.4,10.468957332836844,1.2644675970077515,ukiyo_e,71.22140651847661,57.95335967217553,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,Fusion A,6.679864462650195,1.9249167442321777,ukiyo_e,79.88877153027683,69.60753334739435,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,Fusion B,18.062856083207915,2.502272605895996,ukiyo_e,70.8467056956772,52.78384961246929,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,pointillism,Fusion C,25.201409283190156,2.441235303878784,ukiyo_e,60.79239630445954,35.590987021269385,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,Original,6.355014747059746,0.0,ukiyo_e,83.55086248112296,76.74016399666415,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,Prefix Only,13.885896211943493,5.22627067565918,ukiyo_e,54.72311840420685,26.91233217714548,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,QiKi 0.4,8.121999969027371,1.3416180610656738,ukiyo_e,79.7095437283116,71.58754375928423,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,Fusion A,3.540294803288144,2.5568904876708984,ukiyo_e,75.30452470941935,60.71644010712387,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,Fusion B,4.557828085093805,3.0953266620635986,ukiyo_e,81.69404488135324,72.23288432202384,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,art_nouveau,Fusion C,5.282610676254603,3.759601354598999,ukiyo_e,74.18039238195617,59.19026181985676,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,Original,6.810698484458806,0.0,ukiyo_e,83.55086248112296,76.74016399666415,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,Prefix Only,8.079571836824117,4.900078296661377,ukiyo_e,82.18957807621126,74.11000623938713,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,QiKi 0.4,7.341695006167595,0.4203941226005554,ukiyo_e,83.58777422398028,76.24607921781268,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,Fusion A,12.149519696805346,1.4312708377838135,ukiyo_e,77.45450648567305,65.30498678886771,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,Fusion B,9.82483013345433,1.9192860126495361,ukiyo_e,83.41437218427016,73.58954205081584,ukiyo_e
+1,A cat sitting on a windowsill next to a potted plant,777,romanticism,Fusion C,9.877929259977476,2.7262370586395264,ukiyo_e,81.91475420362573,72.03682494364826,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,Original,59.08884005932747,0.0,ukiyo_e,59.08884005932747,40.18935278337325,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,Prefix Only,99.91892749920545,8.313186645507812,ukiyo_e,99.91892749920545,99.88098056784223,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,QiKi 0.4,99.93273955886232,3.7728261947631836,ukiyo_e,99.93273955886232,99.89622639166184,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,Fusion A,69.402128573808,2.4563467502593994,ukiyo_e,69.402128573808,56.991303638773495,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,Fusion B,87.48000379878056,3.767765998840332,ukiyo_e,87.48000379878056,80.29350716191514,ukiyo_e
+2,A dog standing beside an open gate,777,ukiyo_e,Fusion C,99.81056546053615,6.474040508270264,ukiyo_e,99.81056546053615,99.67790376469323,ukiyo_e
+2,A dog standing beside an open gate,777,pointillism,Original,9.75228429692038,0.0,ukiyo_e,59.08884005932747,40.18935278337325,ukiyo_e
+2,A dog standing beside an open gate,777,pointillism,Prefix Only,62.46549122853916,4.481110572814941,pointillism,62.46549122853916,42.76096964532782,pointillism
+2,A dog standing beside an open gate,777,pointillism,QiKi 0.4,81.36092057939233,1.9750293493270874,pointillism,81.36092057939233,74.25872968401931,pointillism
+2,A dog standing beside an open gate,777,pointillism,Fusion A,38.23249024496987,2.0555946826934814,pointillism,38.23249024496987,6.058329983148925,abstain
+2,A dog standing beside an open gate,777,pointillism,Fusion B,94.65527105943073,2.985243082046509,pointillism,94.65527105943073,91.47268901114988,pointillism
+2,A dog standing beside an open gate,777,pointillism,Fusion C,92.76362145506198,2.867952585220337,pointillism,92.76362145506198,87.53582531822927,pointillism
+2,A dog standing beside an open gate,777,art_nouveau,Original,12.259388367797944,0.0,ukiyo_e,59.08884005932747,40.18935278337325,ukiyo_e
+2,A dog standing beside an open gate,777,art_nouveau,Prefix Only,52.57015805278347,6.1164140701293945,art_nouveau,52.57015805278347,26.120876623358107,art_nouveau
+2,A dog standing beside an open gate,777,art_nouveau,QiKi 0.4,21.041910851295338,1.6337467432022095,romanticism,39.25442831088801,7.385637716345234,abstain
+2,A dog standing beside an open gate,777,art_nouveau,Fusion A,4.382988125718433,2.2129478454589844,ukiyo_e,57.90332279108827,29.532922291195717,ukiyo_e
+2,A dog standing beside an open gate,777,art_nouveau,Fusion B,26.13663978058886,3.190319538116455,romanticism,36.92229367094074,7.377827031140205,abstain
+2,A dog standing beside an open gate,777,art_nouveau,Fusion C,15.053571043457781,4.901127338409424,ukiyo_e,56.24567235311771,31.17506041243759,ukiyo_e
+2,A dog standing beside an open gate,777,romanticism,Original,18.899487275954208,0.0,ukiyo_e,59.08884005932747,40.18935278337325,ukiyo_e
+2,A dog standing beside an open gate,777,romanticism,Prefix Only,66.58477490839259,6.1748366355896,romanticism,66.58477490839259,48.437962431417624,romanticism
+2,A dog standing beside an open gate,777,romanticism,QiKi 0.4,31.921797850766957,1.2781492471694946,ukiyo_e,49.20150638415145,17.27970853338449,abstain
+2,A dog standing beside an open gate,777,romanticism,Fusion A,28.884573930932845,1.9575685262680054,ukiyo_e,55.43440063985948,26.549826708926638,ukiyo_e
+2,A dog standing beside an open gate,777,romanticism,Fusion B,69.35145051721875,2.4719529151916504,romanticism,69.35145051721875,52.13135111258682,romanticism
+2,A dog standing beside an open gate,777,romanticism,Fusion C,91.44427164447352,3.54307222366333,romanticism,91.44427164447352,87.94584262226888,romanticism
+3,A bird perched on a branch above a pond,777,ukiyo_e,Original,43.81799686075386,0.0,romanticism,46.24291078324225,2.4249139224883978,abstain
+3,A bird perched on a branch above a pond,777,ukiyo_e,Prefix Only,99.86651465910255,12.354570388793945,ukiyo_e,99.86651465910255,99.78840964162391,ukiyo_e
+3,A bird perched on a branch above a pond,777,ukiyo_e,QiKi 0.4,99.76455690906917,6.3244829177856445,ukiyo_e,99.76455690906917,99.61334768636604,ukiyo_e
+3,A bird perched on a branch above a pond,777,ukiyo_e,Fusion A,30.406581029499304,4.1154303550720215,romanticism,62.485237497052715,32.078656467553415,romanticism
+3,A bird perched on a branch above a pond,777,ukiyo_e,Fusion B,99.50733594151559,6.041683673858643,ukiyo_e,99.50733594151559,99.24690044039247,ukiyo_e
+3,A bird perched on a branch above a pond,777,ukiyo_e,Fusion C,99.80839915361301,6.874441146850586,ukiyo_e,99.80839915361301,99.68649370975167,ukiyo_e
+3,A bird perched on a branch above a pond,777,pointillism,Original,6.299581022763986,0.0,romanticism,46.24291078324225,2.4249139224883978,abstain
+3,A bird perched on a branch above a pond,777,pointillism,Prefix Only,31.19058775023424,9.034744262695312,ukiyo_e,41.40711845329664,10.216530703062404,abstain
+3,A bird perched on a branch above a pond,777,pointillism,QiKi 0.4,11.259156575040427,4.035250186920166,ukiyo_e,73.5405041196995,60.743441182079664,ukiyo_e
+3,A bird perched on a branch above a pond,777,pointillism,Fusion A,29.52270388616307,3.8381052017211914,romanticism,36.967004302296125,7.4443004161330535,abstain
+3,A bird perched on a branch above a pond,777,pointillism,Fusion B,62.997979066186474,6.524734020233154,pointillism,62.997979066186474,46.02553395166785,pointillism
+3,A bird perched on a branch above a pond,777,pointillism,Fusion C,70.09366427586743,7.84664249420166,pointillism,70.09366427586743,52.80224865939913,pointillism
+3,A bird perched on a branch above a pond,777,art_nouveau,Original,3.6395113332398976,0.0,romanticism,46.24291078324225,2.4249139224883978,abstain
+3,A bird perched on a branch above a pond,777,art_nouveau,Prefix Only,24.7100061102354,11.06125545501709,ukiyo_e,54.923357294136,30.213351183900595,ukiyo_e
+3,A bird perched on a branch above a pond,777,art_nouveau,QiKi 0.4,5.952110420762787,5.011502265930176,ukiyo_e,64.09564147585051,37.01657398810285,ukiyo_e
+3,A bird perched on a branch above a pond,777,art_nouveau,Fusion A,2.638352713523042,4.039175033569336,ukiyo_e,43.66174794088924,11.913356499704225,abstain
+3,A bird perched on a branch above a pond,777,art_nouveau,Fusion B,5.747106485122286,6.1596903800964355,ukiyo_e,69.51006980952027,49.45268349992994,ukiyo_e
+3,A bird perched on a branch above a pond,777,art_nouveau,Fusion C,6.774837566626878,7.273524284362793,ukiyo_e,68.92588182446076,48.11111177804496,ukiyo_e
+3,A bird perched on a branch above a pond,777,romanticism,Original,46.24291078324225,0.0,romanticism,46.24291078324225,2.4249139224883978,abstain
+3,A bird perched on a branch above a pond,777,romanticism,Prefix Only,91.36758520546535,8.86205768585205,romanticism,91.36758520546535,84.94268162537823,romanticism
+3,A bird perched on a branch above a pond,777,romanticism,QiKi 0.4,30.335327392118543,2.294471025466919,ukiyo_e,62.109758414948615,31.77443102283007,ukiyo_e
+3,A bird perched on a branch above a pond,777,romanticism,Fusion A,49.585803046223106,3.2864608764648438,romanticism,49.585803046223106,17.013209672909685,abstain
+3,A bird perched on a branch above a pond,777,romanticism,Fusion B,59.87503964016781,5.315547943115234,romanticism,59.87503964016781,34.20237837460293,romanticism
+3,A bird perched on a branch above a pond,777,romanticism,Fusion C,85.60236503229125,7.195141315460205,romanticism,85.60236503229125,75.74354394618872,romanticism
+4,A bicycle leaning against a brick wall,777,ukiyo_e,Original,30.997278080714675,0.0,pointillism,32.16124287241928,1.1639647917046025,abstain
+4,A bicycle leaning against a brick wall,777,ukiyo_e,Prefix Only,9.073715328790795,6.983581066131592,art_nouveau,61.205218721642616,46.314222659823145,art_nouveau
+4,A bicycle leaning against a brick wall,777,ukiyo_e,QiKi 0.4,17.545927985131062,3.393026828765869,art_nouveau,35.69185577505236,0.6484923088129813,abstain
+4,A bicycle leaning against a brick wall,777,ukiyo_e,Fusion A,31.195094851885415,3.4526281356811523,art_nouveau,31.827805042182717,0.6327101902973031,abstain
+4,A bicycle leaning against a brick wall,777,ukiyo_e,Fusion B,32.81905049085005,3.493569850921631,art_nouveau,34.80712962938219,1.988079138532134,abstain
+4,A bicycle leaning against a brick wall,777,ukiyo_e,Fusion C,26.990839901709485,4.361546516418457,art_nouveau,42.77736773649007,15.786527834780589,abstain
+4,A bicycle leaning against a brick wall,777,pointillism,Original,32.16124287241928,0.0,pointillism,32.16124287241928,1.1639647917046025,abstain
+4,A bicycle leaning against a brick wall,777,pointillism,Prefix Only,53.93111346328116,9.213960647583008,pointillism,53.93111346328116,27.02817240374693,pointillism
+4,A bicycle leaning against a brick wall,777,pointillism,QiKi 0.4,71.9209534279738,2.510056495666504,pointillism,71.9209534279738,54.66375068738415,pointillism
+4,A bicycle leaning against a brick wall,777,pointillism,Fusion A,29.425837612003917,3.3340983390808105,art_nouveau,33.56425289199305,4.1384152799891325,abstain
+4,A bicycle leaning against a brick wall,777,pointillism,Fusion B,38.219468844591326,3.9980576038360596,pointillism,38.219468844591326,6.505903190959556,abstain
+4,A bicycle leaning against a brick wall,777,pointillism,Fusion C,46.184552139835105,5.64905309677124,pointillism,46.184552139835105,14.416705873141932,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,Original,23.862454362921884,0.0,pointillism,32.16124287241928,1.1639647917046025,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,Prefix Only,44.80109372344494,10.75341510772705,art_nouveau,44.80109372344494,8.695880838997288,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,QiKi 0.4,38.71908615537418,1.9195749759674072,art_nouveau,38.71908615537418,4.718182646737562,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,Fusion A,22.463805712046366,2.446436643600464,ukiyo_e,39.93109350869885,10.82976749142065,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,Fusion B,28.59401743602026,3.216856002807617,ukiyo_e,30.69629676041888,2.10227932439862,abstain
+4,A bicycle leaning against a brick wall,777,art_nouveau,Fusion C,56.5497989667054,3.6484315395355225,art_nouveau,56.5497989667054,39.54446181594871,art_nouveau
+4,A bicycle leaning against a brick wall,777,romanticism,Original,12.979024683944168,0.0,pointillism,32.16124287241928,1.1639647917046025,abstain
+4,A bicycle leaning against a brick wall,777,romanticism,Prefix Only,7.469058945286436,13.234498977661133,art_nouveau,35.11302835417347,0.889071680351583,abstain
+4,A bicycle leaning against a brick wall,777,romanticism,QiKi 0.4,10.108909559862498,2.1443307399749756,ukiyo_e,41.85300097235828,13.092424230121146,abstain
+4,A bicycle leaning against a brick wall,777,romanticism,Fusion A,7.512986728847185,2.523042917251587,ukiyo_e,36.702161715375574,1.220139628554534,abstain
+4,A bicycle leaning against a brick wall,777,romanticism,Fusion B,8.332084845776178,3.157475471496582,ukiyo_e,37.528772012207305,7.883538054700629,abstain
+4,A bicycle leaning against a brick wall,777,romanticism,Fusion C,11.50882290328062,3.248020648956299,ukiyo_e,33.958724589093606,1.9795909147215907,abstain
+5,A car parked beside a low stone wall,777,ukiyo_e,Original,40.91244377290714,0.0,romanticism,43.36414546325336,2.4517016903462197,abstain
+5,A car parked beside a low stone wall,777,ukiyo_e,Prefix Only,93.26073982610758,4.300239086151123,ukiyo_e,93.26073982610758,88.67220924037309,ukiyo_e
+5,A car parked beside a low stone wall,777,ukiyo_e,QiKi 0.4,37.793097088784464,1.972141146659851,ukiyo_e,37.793097088784464,5.890722584473873,abstain
+5,A car parked beside a low stone wall,777,ukiyo_e,Fusion A,56.35405160651064,3.5733673572540283,ukiyo_e,56.35405160651064,35.33923140324779,ukiyo_e
+5,A car parked beside a low stone wall,777,ukiyo_e,Fusion B,29.944483179103415,3.30570125579834,pointillism,34.74822546050941,4.8037422814059925,abstain
+5,A car parked beside a low stone wall,777,ukiyo_e,Fusion C,75.35190517543143,4.994157314300537,ukiyo_e,75.35190517543143,63.22093955083232,ukiyo_e
+5,A car parked beside a low stone wall,777,pointillism,Original,12.926483467760995,0.0,romanticism,43.36414546325336,2.4517016903462197,abstain
+5,A car parked beside a low stone wall,777,pointillism,Prefix Only,83.97775013315982,4.278755187988281,pointillism,83.97775013315982,76.38360825548156,pointillism
+5,A car parked beside a low stone wall,777,pointillism,QiKi 0.4,51.93509646160279,1.1353578567504883,pointillism,51.93509646160279,18.818869771455354,pointillism
+5,A car parked beside a low stone wall,777,pointillism,Fusion A,20.101321253868043,4.331873893737793,ukiyo_e,57.120208792988336,37.01888753912029,ukiyo_e
+5,A car parked beside a low stone wall,777,pointillism,Fusion B,25.995381578613717,4.822430610656738,ukiyo_e,48.21432384477388,22.218942266160163,abstain
+5,A car parked beside a low stone wall,777,pointillism,Fusion C,29.012605326916997,5.898346424102783,ukiyo_e,50.43424239275337,21.421637065836375,ukiyo_e
+5,A car parked beside a low stone wall,777,art_nouveau,Original,2.7969272960785068,0.0,romanticism,43.36414546325336,2.4517016903462197,abstain
+5,A car parked beside a low stone wall,777,art_nouveau,Prefix Only,50.29350337817743,3.515352725982666,art_nouveau,50.29350337817743,20.98664913445664,art_nouveau
+5,A car parked beside a low stone wall,777,art_nouveau,QiKi 0.4,18.803403727803303,1.3037216663360596,ukiyo_e,40.76390371925191,18.971089822563165,abstain
+5,A car parked beside a low stone wall,777,art_nouveau,Fusion A,17.38115502310261,3.6191561222076416,ukiyo_e,40.59116654404257,17.473444872950257,abstain
+5,A car parked beside a low stone wall,777,art_nouveau,Fusion B,23.850636321361886,2.0515217781066895,ukiyo_e,31.76303389846335,4.840158776253695,abstain
+5,A car parked beside a low stone wall,777,art_nouveau,Fusion C,30.372472250350953,2.3459270000457764,art_nouveau,30.372472250350953,2.1657862848054377,abstain
+5,A car parked beside a low stone wall,777,romanticism,Original,43.36414546325336,0.0,romanticism,43.36414546325336,2.4517016903462197,abstain
+5,A car parked beside a low stone wall,777,romanticism,Prefix Only,20.346545547917014,9.178874969482422,ukiyo_e,58.072033968108435,37.725488420191425,ukiyo_e
+5,A car parked beside a low stone wall,777,romanticism,QiKi 0.4,22.78346130554951,0.625383734703064,ukiyo_e,41.99039001563598,18.50314830546697,abstain
+5,A car parked beside a low stone wall,777,romanticism,Fusion A,25.455086142691364,2.833977222442627,ukiyo_e,38.96565765580395,13.510571513112591,abstain
+5,A car parked beside a low stone wall,777,romanticism,Fusion B,18.206417536930104,3.1160922050476074,ukiyo_e,33.398802154474225,7.256958282700693,abstain
+5,A car parked beside a low stone wall,777,romanticism,Fusion C,18.760073652112837,3.192948579788208,ukiyo_e,31.673607757478013,3.915225068598438,abstain
+6,A person standing on a footbridge over a stream,777,ukiyo_e,Original,34.12111448356112,0.0,ukiyo_e,34.12111448356112,0.17412940189585613,abstain
+6,A person standing on a footbridge over a stream,777,ukiyo_e,Prefix Only,99.20708712929431,9.669438362121582,ukiyo_e,99.20708712929431,98.57821328445556,ukiyo_e
+6,A person standing on a footbridge over a stream,777,ukiyo_e,QiKi 0.4,94.55375808334672,3.871671438217163,ukiyo_e,94.55375808334672,89.83359066690043,ukiyo_e
+6,A person standing on a footbridge over a stream,777,ukiyo_e,Fusion A,31.14424890418192,2.395029306411743,ukiyo_e,31.14424890418192,4.369970313166105,abstain
+6,A person standing on a footbridge over a stream,777,ukiyo_e,Fusion B,87.07605224462563,3.2932844161987305,ukiyo_e,87.07605224462563,77.36326688134892,ukiyo_e
+6,A person standing on a footbridge over a stream,777,ukiyo_e,Fusion C,99.56522368488787,7.418765068054199,ukiyo_e,99.56522368488787,99.27279643263486,ukiyo_e
+6,A person standing on a footbridge over a stream,777,pointillism,Original,21.088430994695287,0.0,ukiyo_e,34.12111448356112,0.17412940189585613,abstain
+6,A person standing on a footbridge over a stream,777,pointillism,Prefix Only,47.94817059724831,9.186081886291504,pointillism,47.94817059724831,13.74958034344722,abstain
+6,A person standing on a footbridge over a stream,777,pointillism,QiKi 0.4,39.138220423638394,2.613064765930176,ukiyo_e,46.14784793672222,7.009627513083832,abstain
+6,A person standing on a footbridge over a stream,777,pointillism,Fusion A,27.50164559405601,1.7360974550247192,ukiyo_e,37.90168155776164,10.400035963705628,abstain
+6,A person standing on a footbridge over a stream,777,pointillism,Fusion B,26.083498979766745,2.0407509803771973,ukiyo_e,41.07950855527602,14.996009575509278,abstain
+6,A person standing on a footbridge over a stream,777,pointillism,Fusion C,44.58095695150354,3.089226484298706,pointillism,44.58095695150354,14.374871889832269,abstain
+6,A person standing on a footbridge over a stream,777,art_nouveau,Original,10.843469440078323,0.0,ukiyo_e,34.12111448356112,0.17412940189585613,abstain
+6,A person standing on a footbridge over a stream,777,art_nouveau,Prefix Only,64.40403825652712,11.20419692993164,art_nouveau,64.40403825652712,33.295928208258765,art_nouveau
+6,A person standing on a footbridge over a stream,777,art_nouveau,QiKi 0.4,17.29624727981719,1.9408636093139648,romanticism,36.35204770622554,9.381053862224581,abstain
+6,A person standing on a footbridge over a stream,777,art_nouveau,Fusion A,15.25986728564965,1.7252382040023804,pointillism,34.64791750003941,1.515997472510594,abstain
+6,A person standing on a footbridge over a stream,777,art_nouveau,Fusion B,15.346198507004225,2.1106834411621094,ukiyo_e,46.49932515047197,27.39964572844401,abstain
+6,A person standing on a footbridge over a stream,777,art_nouveau,Fusion C,39.490597129409124,3.1205272674560547,art_nouveau,39.490597129409124,6.32525632453072,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,Original,33.94698508166527,0.0,ukiyo_e,34.12111448356112,0.17412940189585613,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,Prefix Only,31.133270486643017,10.220333099365234,ukiyo_e,37.33294212819201,6.199671641548993,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,QiKi 0.4,30.184351874911485,1.1022390127182007,ukiyo_e,45.42640098430117,15.242049109389683,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,Fusion A,18.878078721783613,0.9422340393066406,ukiyo_e,36.37341300129663,7.40137867287996,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,Fusion B,15.714985679582561,1.813909649848938,ukiyo_e,44.65130814513268,21.35053201139415,abstain
+6,A person standing on a footbridge over a stream,777,romanticism,Fusion C,60.19826388857782,3.1699209213256836,romanticism,60.19826388857782,40.976509565264365,romanticism
+7,A cat resting on a chair beside a table,777,ukiyo_e,Original,37.59723993583056,0.0,ukiyo_e,37.59723993583056,7.1457617184244535,abstain
+7,A cat resting on a chair beside a table,777,ukiyo_e,Prefix Only,99.52222102342272,9.220521926879883,ukiyo_e,99.52222102342272,99.2573248337855,ukiyo_e
+7,A cat resting on a chair beside a table,777,ukiyo_e,QiKi 0.4,66.17767298681957,4.547546863555908,ukiyo_e,66.17767298681957,47.243575247029035,ukiyo_e
+7,A cat resting on a chair beside a table,777,ukiyo_e,Fusion A,43.436363815484825,4.4691901206970215,ukiyo_e,43.436363815484825,22.032021853663114,abstain
+7,A cat resting on a chair beside a table,777,ukiyo_e,Fusion B,93.66433861918765,6.272739887237549,ukiyo_e,93.66433861918765,90.34547125230165,ukiyo_e
+7,A cat resting on a chair beside a table,777,ukiyo_e,Fusion C,90.09809712007895,6.561365604400635,ukiyo_e,90.09809712007895,82.93609634513787,ukiyo_e
+7,A cat resting on a chair beside a table,777,pointillism,Original,14.007058671210743,0.0,ukiyo_e,37.59723993583056,7.1457617184244535,abstain
+7,A cat resting on a chair beside a table,777,pointillism,Prefix Only,87.6835469556387,8.982842445373535,pointillism,87.6835469556387,81.4313322921516,pointillism
+7,A cat resting on a chair beside a table,777,pointillism,QiKi 0.4,20.263836618382026,2.9321281909942627,art_nouveau,33.530899496715506,9.901944124700698,abstain
+7,A cat resting on a chair beside a table,777,pointillism,Fusion A,5.216683893143487,5.445204734802246,romanticism,55.369489422584984,34.20612653625842,romanticism
+7,A cat resting on a chair beside a table,777,pointillism,Fusion B,13.959070603614448,5.285698890686035,romanticism,37.81499295287903,1.3407221805495029,abstain
+7,A cat resting on a chair beside a table,777,pointillism,Fusion C,68.70717095734233,7.967200756072998,pointillism,68.70717095734233,52.509210188443475,pointillism
+7,A cat resting on a chair beside a table,777,art_nouveau,Original,17.944223175552594,0.0,ukiyo_e,37.59723993583056,7.1457617184244535,abstain
+7,A cat resting on a chair beside a table,777,art_nouveau,Prefix Only,56.09727116934258,7.779908180236816,art_nouveau,56.09727116934258,26.795340644566746,art_nouveau
+7,A cat resting on a chair beside a table,777,art_nouveau,QiKi 0.4,49.546477122257805,4.857965469360352,art_nouveau,49.546477122257805,26.724142502164288,abstain
+7,A cat resting on a chair beside a table,777,art_nouveau,Fusion A,28.236695855171938,3.142106533050537,ukiyo_e,32.94695452175697,1.8741519515053096,abstain
+7,A cat resting on a chair beside a table,777,art_nouveau,Fusion B,13.52623006552585,5.1484222412109375,romanticism,41.88964232466805,10.267980417613309,abstain
+7,A cat resting on a chair beside a table,777,art_nouveau,Fusion C,38.42192928068574,7.876018524169922,art_nouveau,38.42192928068574,3.9227217682736795,abstain
+7,A cat resting on a chair beside a table,777,romanticism,Original,30.451478217406102,0.0,ukiyo_e,37.59723993583056,7.1457617184244535,abstain
+7,A cat resting on a chair beside a table,777,romanticism,Prefix Only,53.31202611468443,8.90705394744873,romanticism,53.31202611468443,23.36041053317599,romanticism
+7,A cat resting on a chair beside a table,777,romanticism,QiKi 0.4,35.983681662093026,2.379279851913452,romanticism,35.983681662093026,8.680979954711649,abstain
+7,A cat resting on a chair beside a table,777,romanticism,Fusion A,25.68240112851487,1.8473469018936157,art_nouveau,36.44641173049377,8.572703564876466,abstain
+7,A cat resting on a chair beside a table,777,romanticism,Fusion B,55.7013598524744,4.8683600425720215,romanticism,55.7013598524744,28.33693834851281,romanticism
+7,A cat resting on a chair beside a table,777,romanticism,Fusion C,77.41533895029187,6.7268242835998535,romanticism,77.41533895029187,62.66058063863038,romanticism
+8,A dog walking along a path through a garden,777,ukiyo_e,Original,46.3665970120781,0.0,ukiyo_e,46.3665970120781,20.81558713677619,abstain
+8,A dog walking along a path through a garden,777,ukiyo_e,Prefix Only,99.71778570043955,10.782423973083496,ukiyo_e,99.71778570043955,99.50487780257632,ukiyo_e
+8,A dog walking along a path through a garden,777,ukiyo_e,QiKi 0.4,98.26034228067392,4.5490312576293945,ukiyo_e,98.26034228067392,97.12763146831243,ukiyo_e
+8,A dog walking along a path through a garden,777,ukiyo_e,Fusion A,43.27138143788487,3.789229393005371,ukiyo_e,43.27138143788487,16.66700476573904,abstain
+8,A dog walking along a path through a garden,777,ukiyo_e,Fusion B,88.74241989020459,7.169712543487549,ukiyo_e,88.74241989020459,80.84987210434991,ukiyo_e
+8,A dog walking along a path through a garden,777,ukiyo_e,Fusion C,98.63278413514142,7.798372745513916,ukiyo_e,98.63278413514142,97.58266538659203,ukiyo_e
+8,A dog walking along a path through a garden,777,pointillism,Original,25.55100987530191,0.0,ukiyo_e,46.3665970120781,20.81558713677619,abstain
+8,A dog walking along a path through a garden,777,pointillism,Prefix Only,70.60866623596417,4.075226783752441,pointillism,70.60866623596417,49.75416233818476,pointillism
+8,A dog walking along a path through a garden,777,pointillism,QiKi 0.4,83.78044067040483,2.042448043823242,pointillism,83.78044067040483,76.60744100314352,pointillism
+8,A dog walking along a path through a garden,777,pointillism,Fusion A,26.207413163406528,2.667142629623413,ukiyo_e,36.09072391986663,4.174975605290165,abstain
+8,A dog walking along a path through a garden,777,pointillism,Fusion B,76.0655583818078,2.789848566055298,pointillism,76.0655583818078,62.52987384423603,pointillism
+8,A dog walking along a path through a garden,777,pointillism,Fusion C,78.76492742068532,4.694757461547852,pointillism,78.76492742068532,65.05457635239044,pointillism
+8,A dog walking along a path through a garden,777,art_nouveau,Original,8.172902768077565,0.0,ukiyo_e,46.3665970120781,20.81558713677619,abstain
+8,A dog walking along a path through a garden,777,art_nouveau,Prefix Only,33.09458408575461,9.275633811950684,ukiyo_e,46.02126698867337,12.92668290291875,abstain
+8,A dog walking along a path through a garden,777,art_nouveau,QiKi 0.4,4.5651297124804815,1.722233772277832,romanticism,61.25462874134654,40.41679224633089,romanticism
+8,A dog walking along a path through a garden,777,art_nouveau,Fusion A,8.606034802361448,2.467219114303589,ukiyo_e,52.151307268500204,26.21789090793385,ukiyo_e
+8,A dog walking along a path through a garden,777,art_nouveau,Fusion B,7.135755483416349,3.3309366703033447,romanticism,41.838215657260434,4.099304748691457,abstain
+8,A dog walking along a path through a garden,777,art_nouveau,Fusion C,34.13904382021976,4.895623207092285,ukiyo_e,41.064248221205126,6.925204400985363,abstain
+8,A dog walking along a path through a garden,777,romanticism,Original,19.909490344542423,0.0,ukiyo_e,46.3665970120781,20.81558713677619,abstain
+8,A dog walking along a path through a garden,777,romanticism,Prefix Only,52.75405688545567,5.957565784454346,romanticism,52.75405688545567,26.819460773200365,romanticism
+8,A dog walking along a path through a garden,777,romanticism,QiKi 0.4,26.01466314648145,0.7085076570510864,ukiyo_e,40.8545906152946,14.839927468813146,abstain
+8,A dog walking along a path through a garden,777,romanticism,Fusion A,22.24386610928448,1.5121484994888306,ukiyo_e,43.05436192507035,20.81049581578587,abstain
+8,A dog walking along a path through a garden,777,romanticism,Fusion B,44.616870214511096,2.7761991024017334,romanticism,44.616870214511096,5.684800765012183,abstain
+8,A dog walking along a path through a garden,777,romanticism,Fusion C,57.33917340519131,7.095451831817627,romanticism,57.33917340519131,33.357906811334416,romanticism
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,Original,18.40948097109939,0.0,romanticism,63.46786471542325,45.05838374432386,romanticism
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,Prefix Only,99.85053243378054,16.068370819091797,ukiyo_e,99.85053243378054,99.77390122413935,ukiyo_e
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,QiKi 0.4,96.25808420301706,2.6754963397979736,ukiyo_e,96.25808420301706,94.75965926298873,ukiyo_e
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,Fusion A,12.80316746200075,0.955814778804779,romanticism,78.40621843663725,65.60305097463649,romanticism
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,Fusion B,86.24968124818099,2.5032541751861572,ukiyo_e,86.24968124818099,81.1713620842772,ukiyo_e
+9,A bird standing on a rock at the water’s edge,777,ukiyo_e,Fusion C,99.71077459727337,6.155086517333984,ukiyo_e,99.71077459727337,99.57505895016129,ukiyo_e
+9,A bird standing on a rock at the water’s edge,777,pointillism,Original,12.857643844379318,0.0,romanticism,63.46786471542325,45.05838374432386,romanticism
+9,A bird standing on a rock at the water’s edge,777,pointillism,Prefix Only,68.76822724403718,15.359419822692871,pointillism,68.76822724403718,53.483808828160875,pointillism
+9,A bird standing on a rock at the water’s edge,777,pointillism,QiKi 0.4,62.113853345749035,2.552755355834961,pointillism,62.113853345749035,32.56366722164975,pointillism
+9,A bird standing on a rock at the water’s edge,777,pointillism,Fusion A,23.560545748602692,1.1979939937591553,romanticism,71.61210186073691,48.05155611213423,romanticism
+9,A bird standing on a rock at the water’s edge,777,pointillism,Fusion B,22.100294246296823,1.777545690536499,romanticism,64.98698249698633,42.88668825068951,romanticism
+9,A bird standing on a rock at the water’s edge,777,pointillism,Fusion C,40.56211388677464,2.01361346244812,romanticism,48.17721786151745,7.6151039747428095,abstain
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,Original,5.2650104690980415,0.0,romanticism,63.46786471542325,45.05838374432386,romanticism
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,Prefix Only,61.38225157958372,16.467370986938477,art_nouveau,61.38225157958372,28.654690609269352,art_nouveau
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,QiKi 0.4,4.0365328394541145,1.653110384941101,romanticism,74.22532853410128,60.300273748960166,romanticism
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,Fusion A,2.46063653271234,0.9311704039573669,romanticism,77.57226368543643,62.56546171772895,romanticism
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,Fusion B,1.2050777578628635,1.4719704389572144,romanticism,90.72972461754534,86.62862088155308,romanticism
+9,A bird standing on a rock at the water’s edge,777,art_nouveau,Fusion C,2.675579419924855,2.0630486011505127,romanticism,70.92237142402172,57.388401390373865,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,Original,63.46786471542325,0.0,romanticism,63.46786471542325,45.05838374432386,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,Prefix Only,61.55272352633197,16.799959182739258,romanticism,61.55272352633197,32.94213933216303,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,QiKi 0.4,71.36860491566162,0.895308256149292,romanticism,71.36860491566162,53.1006463044549,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,Fusion A,81.7017045948786,1.0164892673492432,romanticism,81.7017045948786,71.34789224127022,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,Fusion B,85.87551749877193,1.3230299949645996,romanticism,85.87551749877193,79.25938539064329,romanticism
+9,A bird standing on a rock at the water’s edge,777,romanticism,Fusion C,84.81598642112901,2.9514212608337402,romanticism,84.81598642112901,74.08325077181124,romanticism
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,Original,53.80857709337224,0.0,ukiyo_e,53.80857709337224,32.53439105735808,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,Prefix Only,49.61342009097072,6.0310235023498535,ukiyo_e,49.61342009097072,8.414238782683842,abstain
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,QiKi 0.4,42.08734252522174,2.4508368968963623,ukiyo_e,42.08734252522174,6.39600506184228,abstain
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,Fusion A,33.400859380956724,1.6543296575546265,pointillism,40.78949687160298,7.388637490646255,abstain
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,Fusion B,51.51906551161438,3.1259660720825195,ukiyo_e,51.51906551161438,29.539027856062443,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,ukiyo_e,Fusion C,64.84204506412055,3.537210464477539,ukiyo_e,64.84204506412055,41.113094662547226,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,pointillism,Original,15.842004271349614,0.0,ukiyo_e,53.80857709337224,32.53439105735808,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,pointillism,Prefix Only,47.08242848730782,8.52889633178711,pointillism,47.08242848730782,9.95416956796975,abstain
+10,A bicycle standing beside a wooden fence,777,pointillism,QiKi 0.4,24.02105120496545,1.917869210243225,ukiyo_e,47.89015583843928,22.748900652620378,abstain
+10,A bicycle standing beside a wooden fence,777,pointillism,Fusion A,20.006818179785785,1.3816527128219604,ukiyo_e,46.12656168948373,24.908572640172064,abstain
+10,A bicycle standing beside a wooden fence,777,pointillism,Fusion B,18.01774621696535,2.7078866958618164,ukiyo_e,55.291053453618574,34.351818826277295,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,pointillism,Fusion C,29.46016834970248,3.1601569652557373,ukiyo_e,43.209357299213366,13.749188949510888,abstain
+10,A bicycle standing beside a wooden fence,777,art_nouveau,Original,21.27418603601416,0.0,ukiyo_e,53.80857709337224,32.53439105735808,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,art_nouveau,Prefix Only,17.088571631840217,5.394997596740723,ukiyo_e,61.099974586954495,42.82532904672042,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,art_nouveau,QiKi 0.4,20.390210968078886,1.4593037366867065,ukiyo_e,44.4114490229734,17.738058085400716,abstain
+10,A bicycle standing beside a wooden fence,777,art_nouveau,Fusion A,15.892090245195217,1.1457315683364868,ukiyo_e,53.12895882332908,34.19116961383919,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,art_nouveau,Fusion B,17.240471210672442,2.051863193511963,ukiyo_e,52.98201305455573,35.305340856763635,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,art_nouveau,Fusion C,18.65738702846994,3.2679286003112793,ukiyo_e,45.55952208011185,18.476226960452045,abstain
+10,A bicycle standing beside a wooden fence,777,romanticism,Original,9.075232599263968,0.0,ukiyo_e,53.80857709337224,32.53439105735808,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,romanticism,Prefix Only,10.765555797971114,4.351902961730957,ukiyo_e,43.712422448877945,19.03132260239632,abstain
+10,A bicycle standing beside a wooden fence,777,romanticism,QiKi 0.4,10.208639281867766,1.0972076654434204,ukiyo_e,50.55233310561519,27.78559155565385,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,romanticism,Fusion A,15.545105499722167,1.5043764114379883,ukiyo_e,50.42052288312979,32.96115673182875,ukiyo_e
+10,A bicycle standing beside a wooden fence,777,romanticism,Fusion B,13.568552401141758,2.1018850803375244,ukiyo_e,36.29977254190674,1.3324113334532317,abstain
+10,A bicycle standing beside a wooden fence,777,romanticism,Fusion C,8.017603954046855,2.679220199584961,ukiyo_e,49.92095401013242,24.213762091785913,abstain
+11,A car stopped at a crossroads in a village,777,ukiyo_e,Original,12.178215921256138,0.0,pointillism,54.17019284818234,27.87133775351847,pointillism
+11,A car stopped at a crossroads in a village,777,ukiyo_e,Prefix Only,99.41198605325626,5.295118808746338,ukiyo_e,99.41198605325626,99.06614962977214,ukiyo_e
+11,A car stopped at a crossroads in a village,777,ukiyo_e,QiKi 0.4,99.27778238235932,5.161463260650635,ukiyo_e,99.27778238235932,98.82259990394083,ukiyo_e
+11,A car stopped at a crossroads in a village,777,ukiyo_e,Fusion A,12.01267898325367,1.7536636590957642,pointillism,40.957797760181904,13.77871510602236,abstain
+11,A car stopped at a crossroads in a village,777,ukiyo_e,Fusion B,72.5047019954333,4.307570457458496,ukiyo_e,72.5047019954333,57.886100772505756,ukiyo_e
+11,A car stopped at a crossroads in a village,777,ukiyo_e,Fusion C,99.47023458858627,4.77016544342041,ukiyo_e,99.47023458858627,99.20599846813812,ukiyo_e
+11,A car stopped at a crossroads in a village,777,pointillism,Original,54.17019284818234,0.0,pointillism,54.17019284818234,27.87133775351847,pointillism
+11,A car stopped at a crossroads in a village,777,pointillism,Prefix Only,91.63417820402415,4.023857593536377,pointillism,91.63417820402415,84.41035926877528,pointillism
+11,A car stopped at a crossroads in a village,777,pointillism,QiKi 0.4,81.22075529009045,2.3661177158355713,pointillism,81.22075529009045,65.73727009397452,pointillism
+11,A car stopped at a crossroads in a village,777,pointillism,Fusion A,61.305064842707345,2.641666889190674,pointillism,61.305064842707345,41.79005816056327,pointillism
+11,A car stopped at a crossroads in a village,777,pointillism,Fusion B,88.08829788520075,3.681274890899658,pointillism,88.08829788520075,81.47284843296593,pointillism
+11,A car stopped at a crossroads in a village,777,pointillism,Fusion C,80.2676662585651,5.128966808319092,pointillism,80.2676662585651,64.99018513688283,pointillism
+11,A car stopped at a crossroads in a village,777,art_nouveau,Original,7.352736135897661,0.0,pointillism,54.17019284818234,27.87133775351847,pointillism
+11,A car stopped at a crossroads in a village,777,art_nouveau,Prefix Only,30.40340913900271,6.635798454284668,art_nouveau,30.40340913900271,0.9897092338625624,abstain
+11,A car stopped at a crossroads in a village,777,art_nouveau,QiKi 0.4,68.2556369893949,2.6362876892089844,art_nouveau,68.2556369893949,48.4743946933201,art_nouveau
+11,A car stopped at a crossroads in a village,777,art_nouveau,Fusion A,29.007842169464542,2.554468870162964,pointillism,55.09357162785958,26.08572945839504,pointillism
+11,A car stopped at a crossroads in a village,777,art_nouveau,Fusion B,36.951704329159554,3.1333162784576416,art_nouveau,36.951704329159554,0.31054878326686186,abstain
+11,A car stopped at a crossroads in a village,777,art_nouveau,Fusion C,33.1280193210055,4.027435302734375,art_nouveau,33.1280193210055,3.6418186201806533,abstain
+11,A car stopped at a crossroads in a village,777,romanticism,Original,26.29885509466387,0.0,pointillism,54.17019284818234,27.87133775351847,pointillism
+11,A car stopped at a crossroads in a village,777,romanticism,Prefix Only,49.15999901300779,4.966159820556641,romanticism,49.15999901300779,14.934198743252292,abstain
+11,A car stopped at a crossroads in a village,777,romanticism,QiKi 0.4,8.582335499882673,1.9998536109924316,art_nouveau,47.46696196458229,10.913157675376993,abstain
+11,A car stopped at a crossroads in a village,777,romanticism,Fusion A,11.664335489223848,2.659785509109497,pointillism,63.600615497551324,48.51323064343051,pointillism
+11,A car stopped at a crossroads in a village,777,romanticism,Fusion B,32.35839952033636,2.8206353187561035,art_nouveau,39.75176078129799,7.393361260961628,abstain
+11,A car stopped at a crossroads in a village,777,romanticism,Fusion C,54.96233074193591,4.5699782371521,romanticism,54.96233074193591,22.2309894153705,romanticism
+12,A person carrying a basket along a riverside path,777,ukiyo_e,Original,43.61419607593404,0.0,ukiyo_e,43.61419607593404,21.703113671198935,abstain
+12,A person carrying a basket along a riverside path,777,ukiyo_e,Prefix Only,99.78164086421766,10.142377853393555,ukiyo_e,99.78164086421766,99.61334021848542,ukiyo_e
+12,A person carrying a basket along a riverside path,777,ukiyo_e,QiKi 0.4,96.74053193076738,3.8718767166137695,ukiyo_e,96.74053193076738,93.90922999455017,ukiyo_e
+12,A person carrying a basket along a riverside path,777,ukiyo_e,Fusion A,85.29355140545266,1.9093559980392456,ukiyo_e,85.29355140545266,78.09496909176241,ukiyo_e
+12,A person carrying a basket along a riverside path,777,ukiyo_e,Fusion B,99.37962024811968,5.034754753112793,ukiyo_e,99.37962024811968,99.00178052662388,ukiyo_e
+12,A person carrying a basket along a riverside path,777,ukiyo_e,Fusion C,99.38461875295121,7.074301719665527,ukiyo_e,99.38461875295121,98.93711346721832,ukiyo_e
+12,A person carrying a basket along a riverside path,777,pointillism,Original,15.766540435401433,0.0,ukiyo_e,43.61419607593404,21.703113671198935,abstain
+12,A person carrying a basket along a riverside path,777,pointillism,Prefix Only,79.30556924290886,5.111732006072998,pointillism,79.30556924290886,66.53819564677327,pointillism
+12,A person carrying a basket along a riverside path,777,pointillism,QiKi 0.4,24.59091137899268,1.4065566062927246,art_nouveau,34.19980347669516,3.560182397143896,abstain
+12,A person carrying a basket along a riverside path,777,pointillism,Fusion A,13.336483282752734,1.27021324634552,ukiyo_e,42.63590043821706,15.2031801537725,abstain
+12,A person carrying a basket along a riverside path,777,pointillism,Fusion B,51.77777811133725,2.9086856842041016,pointillism,51.77777811133725,25.586667610865355,pointillism
+12,A person carrying a basket along a riverside path,777,pointillism,Fusion C,59.18188641559831,4.175701141357422,pointillism,59.18188641559831,29.795974535014498,pointillism
+12,A person carrying a basket along a riverside path,777,art_nouveau,Original,21.911082404735108,0.0,ukiyo_e,43.61419607593404,21.703113671198935,abstain
+12,A person carrying a basket along a riverside path,777,art_nouveau,Prefix Only,80.70242976531058,7.847684860229492,art_nouveau,80.70242976531058,68.9613138476506,art_nouveau
+12,A person carrying a basket along a riverside path,777,art_nouveau,QiKi 0.4,29.02132958596147,1.3165843486785889,romanticism,60.513035769139336,31.491706183177865,romanticism
+12,A person carrying a basket along a riverside path,777,art_nouveau,Fusion A,26.20565009002686,1.4217944145202637,ukiyo_e,51.68152094085232,25.475870850825462,ukiyo_e
+12,A person carrying a basket along a riverside path,777,art_nouveau,Fusion B,37.695193087945746,2.9554789066314697,art_nouveau,37.695193087945746,7.759937546144341,abstain
+12,A person carrying a basket along a riverside path,777,art_nouveau,Fusion C,36.559799728158886,4.244757652282715,art_nouveau,36.559799728158886,10.168323908789144,abstain
+12,A person carrying a basket along a riverside path,777,romanticism,Original,18.708181083929407,0.0,ukiyo_e,43.61419607593404,21.703113671198935,abstain
+12,A person carrying a basket along a riverside path,777,romanticism,Prefix Only,93.57749973678688,5.4703264236450195,romanticism,93.57749973678688,89.29247372507957,romanticism
+12,A person carrying a basket along a riverside path,777,romanticism,QiKi 0.4,76.91489721458741,1.382588267326355,romanticism,76.91489721458741,59.96260599086547,romanticism
+12,A person carrying a basket along a riverside path,777,romanticism,Fusion A,13.432460624890572,1.5598969459533691,ukiyo_e,43.16134894707643,13.69130194277694,abstain
+12,A person carrying a basket along a riverside path,777,romanticism,Fusion B,88.337967873432,1.671754240989685,romanticism,88.337967873432,83.23713368009649,romanticism
+12,A person carrying a basket along a riverside path,777,romanticism,Fusion C,88.57025336934348,2.318159580230713,romanticism,88.57025336934348,80.81509947388277,romanticism
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,Original,73.45059213177333,0.0,ukiyo_e,73.45059213177333,62.69571189270772,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,Prefix Only,99.36807636525828,12.206820487976074,ukiyo_e,99.36807636525828,98.8187140083923,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,QiKi 0.4,64.15039743298401,1.6700317859649658,ukiyo_e,64.15039743298401,36.97055407916505,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,Fusion A,79.02760243147488,2.232344150543213,ukiyo_e,79.02760243147488,71.75806005032514,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,Fusion B,79.243528968826,3.148963212966919,ukiyo_e,79.243528968826,65.23839765938897,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,ukiyo_e,Fusion C,99.68503278089969,8.641321182250977,ukiyo_e,99.68503278089969,99.46552257308778,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,Original,5.26693935995261,0.0,ukiyo_e,73.45059213177333,62.69571189270772,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,Prefix Only,11.180922259292702,9.821094512939453,ukiyo_e,61.76856362360065,41.14130081371544,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,QiKi 0.4,7.058082902925604,0.9457570314407349,ukiyo_e,55.791201344275386,29.74602208925233,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,Fusion A,4.008901095002325,2.4656620025634766,ukiyo_e,75.43288774271522,61.213618164944414,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,Fusion B,7.743606334700666,2.978905200958252,ukiyo_e,55.496570338866235,36.265274949202905,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,pointillism,Fusion C,6.245897120799974,5.176551818847656,ukiyo_e,58.62129447455765,37.232413366367965,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,Original,10.754880239065615,0.0,ukiyo_e,73.45059213177333,62.69571189270772,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,Prefix Only,69.11493795522227,13.73479175567627,art_nouveau,69.11493795522227,44.69901668678615,art_nouveau
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,QiKi 0.4,19.94677434303574,0.8325099945068359,ukiyo_e,65.52186938511326,45.57509504207752,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,Fusion A,6.710390194484209,2.390094518661499,ukiyo_e,76.5087783829076,64.4409483857132,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,Fusion B,26.4629118726529,3.9374611377716064,ukiyo_e,52.569841387681336,26.106929515028437,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,art_nouveau,Fusion C,37.23231924752895,10.39227294921875,ukiyo_e,47.25865185037931,10.026332602850358,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,Original,10.52758826920846,0.0,ukiyo_e,73.45059213177333,62.69571189270772,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,Prefix Only,56.36482813516119,14.910512924194336,romanticism,56.36482813516119,36.06113415331807,romanticism
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,QiKi 0.4,10.192121052899122,0.593845546245575,ukiyo_e,71.68524467972584,59.44890173935213,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,Fusion A,14.640654084208348,2.9833924770355225,ukiyo_e,73.40496437890415,58.76431029469581,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,Fusion B,16.009165912178748,3.4628078937530518,ukiyo_e,66.77127044990306,50.762104537724305,ukiyo_e
+13,A cat and a dog sitting on opposite sides of a doorway,777,romanticism,Fusion C,56.329594089166704,18.621898651123047,romanticism,56.329594089166704,35.64162657715529,romanticism
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,Original,65.85518738711335,0.0,ukiyo_e,65.85518738711335,50.93406432313493,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,Prefix Only,46.92217695032328,11.00643539428711,art_nouveau,49.67235648281733,2.750179532494046,abstain
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,QiKi 0.4,62.6014145019674,3.5361647605895996,ukiyo_e,62.6014145019674,46.17361631152379,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,Fusion A,82.97570619952779,1.7789008617401123,ukiyo_e,82.97570619952779,75.66417488738493,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,Fusion B,46.22510546745032,2.6782474517822266,ukiyo_e,46.22510546745032,20.46150205617553,abstain
+14,A person pushing a bicycle along a tree-lined road,777,ukiyo_e,Fusion C,54.51573764951034,4.559601783752441,ukiyo_e,54.51573764951034,29.33272496544297,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,Original,14.921123063978417,0.0,ukiyo_e,65.85518738711335,50.93406432313493,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,Prefix Only,81.13555916525442,6.619030952453613,pointillism,81.13555916525442,72.74814973301812,pointillism
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,QiKi 0.4,87.24109115369829,2.5353024005889893,pointillism,87.24109115369829,79.21520737478765,pointillism
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,Fusion A,13.83354910364267,1.6107244491577148,ukiyo_e,69.52021418728962,55.68666508364694,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,Fusion B,70.3639087473585,2.3050763607025146,pointillism,70.3639087473585,51.55327726314807,pointillism
+14,A person pushing a bicycle along a tree-lined road,777,pointillism,Fusion C,75.16493899546829,2.6646175384521484,pointillism,75.16493899546829,59.72544067269753,pointillism
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,Original,6.437286840488121,0.0,ukiyo_e,65.85518738711335,50.93406432313493,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,Prefix Only,61.63262246222041,7.562148571014404,art_nouveau,61.63262246222041,34.147212538567864,art_nouveau
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,QiKi 0.4,38.21471519362154,2.265242099761963,art_nouveau,38.21471519362154,6.789914380699686,abstain
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,Fusion A,7.254683421543811,1.3407381772994995,ukiyo_e,69.04558366423166,53.44150127140892,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,Fusion B,20.089685097487088,1.664936900138855,ukiyo_e,47.69808928827718,27.608404190790093,abstain
+14,A person pushing a bicycle along a tree-lined road,777,art_nouveau,Fusion C,29.542677686138525,2.866982936859131,pointillism,30.209668611563423,0.6669909254248985,abstain
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,Original,12.786402708420109,0.0,ukiyo_e,65.85518738711335,50.93406432313493,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,Prefix Only,18.521520634911205,5.135869026184082,ukiyo_e,54.48242044705782,35.96089981214662,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,QiKi 0.4,15.905115788724395,1.1004573106765747,ukiyo_e,65.40148079058744,49.49636500186305,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,Fusion A,16.293260462359157,1.3184555768966675,ukiyo_e,56.92093469953849,38.466028210708025,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,Fusion B,20.15858612983107,1.1404920816421509,ukiyo_e,55.096770550615496,34.938184420784424,ukiyo_e
+14,A person pushing a bicycle along a tree-lined road,777,romanticism,Fusion C,29.82725739374607,2.3448867797851562,ukiyo_e,44.54350096375987,14.716243570013798,abstain
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,Original,48.95076067870653,0.0,ukiyo_e,48.95076067870653,26.354509637057145,abstain
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,Prefix Only,99.81583919876117,11.466196060180664,ukiyo_e,99.81583919876117,99.70655210702259,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,QiKi 0.4,92.07286870833813,2.770925521850586,ukiyo_e,92.07286870833813,84.73173921762978,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,Fusion A,36.91427753349533,2.0687243938446045,art_nouveau,45.952299075261756,9.038021541766428,abstain
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,Fusion B,69.76781264311165,2.9501378536224365,ukiyo_e,69.76781264311165,47.69898092109985,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,777,ukiyo_e,Fusion C,98.55300211156533,4.710947513580322,ukiyo_e,98.55300211156533,97.33729327517258,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,Original,6.297765158988818,0.0,ukiyo_e,48.95076067870653,26.354509637057145,abstain
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,Prefix Only,36.88375308673417,6.682589054107666,pointillism,36.88375308673417,11.07132069854327,abstain
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,QiKi 0.4,29.09218998685465,1.372668981552124,ukiyo_e,37.00573714492968,7.618661492656825,abstain
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,Fusion A,12.786946538373547,2.0995705127716064,ukiyo_e,36.09873651260097,9.54375268794671,abstain
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,Fusion B,27.046481624051943,2.110800266265869,art_nouveau,34.69339513529072,5.453444809402325,abstain
+15,A person sitting on a bench with a dog lying beside it,777,pointillism,Fusion C,77.63348051101809,2.620082139968872,pointillism,77.63348051101809,68.4705111118432,pointillism
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,Original,22.59625104164938,0.0,ukiyo_e,48.95076067870653,26.354509637057145,abstain
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,Prefix Only,92.59779757422547,11.47649097442627,art_nouveau,92.59779757422547,86.23187860545313,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,QiKi 0.4,56.320561089662235,2.1059024333953857,art_nouveau,56.320561089662235,35.48105344726059,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,Fusion A,36.24196714821333,1.9481595754623413,ukiyo_e,39.12179696093346,2.8798298127201303,abstain
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,Fusion B,60.91901039090997,2.4937655925750732,art_nouveau,60.91901039090997,44.222162316361185,art_nouveau
+15,A person sitting on a bench with a dog lying beside it,777,art_nouveau,Fusion C,41.76687893294987,4.329808235168457,romanticism,47.785970024851245,6.019091091901379,abstain
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,Original,22.15522312065528,0.0,ukiyo_e,48.95076067870653,26.354509637057145,abstain
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,Prefix Only,32.333894806908035,9.150296211242676,ukiyo_e,48.97516798607446,16.641273179166426,abstain
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,QiKi 0.4,26.62444172199,0.9877371788024902,ukiyo_e,51.079021132268984,24.45457941027899,ukiyo_e
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,Fusion A,23.40366726744883,1.4649474620819092,ukiyo_e,38.999655211076416,6.649417476553721,abstain
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,Fusion B,21.847472586822274,1.5668904781341553,ukiyo_e,41.45879121074522,12.78301224514467,abstain
+15,A person sitting on a bench with a dog lying beside it,777,romanticism,Fusion C,12.90943151590627,1.7306225299835205,ukiyo_e,58.79229097086368,35.330109610979456,ukiyo_e

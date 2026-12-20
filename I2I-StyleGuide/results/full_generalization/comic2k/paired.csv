@@ -1,0 +1,7 @@
+style,method,baseline,n,style_score_diff,dino_error_diff,style_wins,dino_wins,both_wins
+comic2k,Fusion A,Prefix Only,45,-20.661035233178726,-5.060222521093157,5,45,5
+comic2k,Fusion A,QiKi 0.4,45,-10.203335287692784,0.2954729053709242,10,21,5
+comic2k,Fusion B,Prefix Only,45,-14.297600767076649,-4.563602285914951,8,43,8
+comic2k,Fusion B,QiKi 0.4,45,-3.8399008215907076,0.7920931405491299,16,9,3
+comic2k,Fusion C,Prefix Only,45,-5.620965230279735,-3.9526350842581857,15,44,15
+comic2k,Fusion C,QiKi 0.4,45,4.836734715206206,1.4030603422058954,28,4,2

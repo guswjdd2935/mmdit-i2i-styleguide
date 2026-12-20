@@ -1,0 +1,19 @@
+style,method,baseline,n,reference_cosine_diff,dino_error_diff,reference_wins,dino_wins,both_wins
+amateur_drawings,Fusion A,Prefix Only,3,-0.0904676119486491,-3.841576099395752,0,3,0
+amateur_drawings,Fusion A,QiKi 0.4,3,-0.07902828852335612,-1.0923412640889485,0,3,0
+amateur_drawings,Fusion B,Prefix Only,3,-0.0459141731262207,-3.4549814065297446,0,3,0
+amateur_drawings,Fusion B,QiKi 0.4,3,-0.034474849700927734,-0.705746571222941,0,3,0
+amateur_drawings,Fusion C,Prefix Only,3,-0.031777640183766685,-2.4809900919596353,1,3,1
+amateur_drawings,Fusion C,QiKi 0.4,3,-0.020338316758473713,0.26824474334716797,0,1,0
+domainnet_sketch,Fusion A,Prefix Only,3,-0.014658113320668539,-2.745305061340332,1,3,1
+domainnet_sketch,Fusion A,QiKi 0.4,3,0.0025295217831929526,-1.588445822397868,2,3,2
+domainnet_sketch,Fusion B,Prefix Only,3,-0.006794532140096028,-2.0293898582458496,2,3,2
+domainnet_sketch,Fusion B,QiKi 0.4,3,0.010393102963765463,-0.8725306193033854,2,3,2
+domainnet_sketch,Fusion C,Prefix Only,3,0.012761394182840982,-1.1132133801778157,2,3,2
+domainnet_sketch,Fusion C,QiKi 0.4,3,0.029949029286702473,0.04364585876464844,3,2,2
+watercolor2k,Fusion A,Prefix Only,3,-0.05148760477701823,-6.161665201187134,0,3,0
+watercolor2k,Fusion A,QiKi 0.4,3,-0.043294290701548256,-2.109793742497762,0,3,0
+watercolor2k,Fusion B,Prefix Only,3,0.0017287532488505046,-4.03800614674886,1,3,1
+watercolor2k,Fusion B,QiKi 0.4,3,0.009922067324320475,0.013865311940511068,3,1,1
+watercolor2k,Fusion C,Prefix Only,3,-0.0028106371561686196,-2.56613826751709,1,3,1
+watercolor2k,Fusion C,QiKi 0.4,3,0.005382676919301351,1.485733191172282,2,1,1

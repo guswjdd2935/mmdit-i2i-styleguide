@@ -1,0 +1,37 @@
+{
+  "comic2k": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 20.0
+  },
+  "other": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 20.0
+  },
+  "accuracy": 1.0,
+  "macro avg": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 40.0
+  },
+  "weighted avg": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 40.0
+  },
+  "abstention": {
+    "min_confidence": 0.5,
+    "min_margin": 0.1,
+    "total": 40,
+    "accepted": 40,
+    "abstained": 0,
+    "correct_accepted": 40,
+    "coverage": 1.0,
+    "accepted_accuracy": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+style,method,baseline,n,style_score_diff,dino_error_diff,style_wins,dino_wins,both_wins
+domainnet_sketch,Fusion A,Prefix Only,45,-1.2955338355031094,-5.512701132562426,20,44,20
+domainnet_sketch,Fusion A,QiKi 0.4,45,-0.4387730362050871,0.19097487131754556,21,21,8
+domainnet_sketch,Fusion B,Prefix Only,45,-3.9697121614701354,-4.164171743392944,16,40,15
+domainnet_sketch,Fusion B,QiKi 0.4,45,-3.1129513621721134,1.5395042604870266,19,9,4
+domainnet_sketch,Fusion C,Prefix Only,45,-1.4136597003008975,-3.2712954574161106,19,39,17
+domainnet_sketch,Fusion C,QiKi 0.4,45,-0.5568989010028751,2.4323805464638606,26,1,0

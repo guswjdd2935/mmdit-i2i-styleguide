@@ -1,0 +1,271 @@
+prompt_number,content,seed,style,method,style_score,dino_error,top_style,top_score,score_margin,decision
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,Original,66.98738561527004,0.0,watercolor2k,66.98738561527004,33.97477123054009,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,Prefix Only,98.17716953376244,7.126900672912598,watercolor2k,98.17716953376244,96.35433906752489,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,QiKi 0.4,95.14431980306107,2.2659378051757812,watercolor2k,95.14431980306107,90.28863960612212,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,Fusion A,91.82196735665245,1.227403998374939,watercolor2k,91.82196735665245,83.64393471330489,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,Fusion B,88.9733700827901,2.4466514587402344,watercolor2k,88.9733700827901,77.94674016558021,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,42,watercolor2k,Fusion C,99.31954474708036,3.310906410217285,watercolor2k,99.31954474708036,98.63908949416071,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,Original,84.94440410651528,0.0,watercolor2k,84.94440410651528,69.88880821303056,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,Prefix Only,99.7839112289057,8.830492973327637,watercolor2k,99.7839112289057,99.56782245781139,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,QiKi 0.4,99.79165288702914,2.5140392780303955,watercolor2k,99.79165288702914,99.58330577405829,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,Fusion A,99.04182176935169,2.576298713684082,watercolor2k,99.04182176935169,98.08364353870336,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,Fusion B,99.74012487042371,3.320216417312622,watercolor2k,99.74012487042371,99.48024974084741,watercolor2k
+2,A dog standing beside an open gate,42,watercolor2k,Fusion C,99.71383641542153,4.654380798339844,watercolor2k,99.71383641542153,99.42767283084306,watercolor2k
+3,A bird perched on a branch above a pond,42,watercolor2k,Original,54.83713648156176,0.0,watercolor2k,54.83713648156176,9.67427296312351,abstain
+3,A bird perched on a branch above a pond,42,watercolor2k,Prefix Only,98.25399458087219,9.507112503051758,watercolor2k,98.25399458087219,96.50798916174439,watercolor2k
+3,A bird perched on a branch above a pond,42,watercolor2k,QiKi 0.4,78.00038854961974,3.8192827701568604,watercolor2k,78.00038854961974,56.00077709923947,watercolor2k
+3,A bird perched on a branch above a pond,42,watercolor2k,Fusion A,36.540432353632255,5.009541988372803,other,63.459567646367745,26.919135292735486,other
+3,A bird perched on a branch above a pond,42,watercolor2k,Fusion B,82.18396688876265,7.0465779304504395,watercolor2k,82.18396688876265,64.36793377752532,watercolor2k
+3,A bird perched on a branch above a pond,42,watercolor2k,Fusion C,99.61200400140608,6.8578972816467285,watercolor2k,99.61200400140608,99.22400800281214,watercolor2k
+4,A bicycle leaning against a brick wall,42,watercolor2k,Original,10.869817437332774,0.0,other,89.13018256266723,78.26036512533446,other
+4,A bicycle leaning against a brick wall,42,watercolor2k,Prefix Only,73.78807366850785,6.442444801330566,watercolor2k,73.78807366850785,47.5761473370157,watercolor2k
+4,A bicycle leaning against a brick wall,42,watercolor2k,QiKi 0.4,69.96140175633563,2.1682896614074707,watercolor2k,69.96140175633563,39.92280351267128,watercolor2k
+4,A bicycle leaning against a brick wall,42,watercolor2k,Fusion A,33.10600930192608,1.0968422889709473,other,66.8939906980739,33.787981396147835,other
+4,A bicycle leaning against a brick wall,42,watercolor2k,Fusion B,71.01675021154284,2.0132272243499756,watercolor2k,71.01675021154284,42.03350042308569,watercolor2k
+4,A bicycle leaning against a brick wall,42,watercolor2k,Fusion C,84.68775281038052,2.1238961219787598,watercolor2k,84.68775281038052,69.37550562076102,watercolor2k
+5,A car parked beside a low stone wall,42,watercolor2k,Original,69.14962690672378,0.0,watercolor2k,69.14962690672378,38.299253813447564,watercolor2k
+5,A car parked beside a low stone wall,42,watercolor2k,Prefix Only,96.25370047885674,9.845428466796875,watercolor2k,96.25370047885674,92.50740095771349,watercolor2k
+5,A car parked beside a low stone wall,42,watercolor2k,QiKi 0.4,99.74729188729926,1.4043642282485962,watercolor2k,99.74729188729926,99.49458377459852,watercolor2k
+5,A car parked beside a low stone wall,42,watercolor2k,Fusion A,48.21899216277974,4.644007682800293,other,51.78100783722026,3.5620156744405165,abstain
+5,A car parked beside a low stone wall,42,watercolor2k,Fusion B,99.1658545967618,3.360276699066162,watercolor2k,99.1658545967618,98.33170919352361,watercolor2k
+5,A car parked beside a low stone wall,42,watercolor2k,Fusion C,99.45014498133365,2.301900863647461,watercolor2k,99.45014498133365,98.90028996266732,watercolor2k
+6,A person standing on a footbridge over a stream,42,watercolor2k,Original,39.406839662085176,0.0,other,60.59316033791482,21.186320675829645,other
+6,A person standing on a footbridge over a stream,42,watercolor2k,Prefix Only,98.18405519662988,8.352581024169922,watercolor2k,98.18405519662988,96.36811039325977,watercolor2k
+6,A person standing on a footbridge over a stream,42,watercolor2k,QiKi 0.4,94.22004460513341,3.9677369594573975,watercolor2k,94.22004460513341,88.44008921026682,watercolor2k
+6,A person standing on a footbridge over a stream,42,watercolor2k,Fusion A,53.05653131418201,2.2590019702911377,watercolor2k,53.05653131418201,6.113062628364019,abstain
+6,A person standing on a footbridge over a stream,42,watercolor2k,Fusion B,93.91123334703757,3.8470187187194824,watercolor2k,93.91123334703757,87.82246669407512,watercolor2k
+6,A person standing on a footbridge over a stream,42,watercolor2k,Fusion C,93.99460831183684,5.232407093048096,watercolor2k,93.99460831183684,87.98921662367367,watercolor2k
+7,A cat resting on a chair beside a table,42,watercolor2k,Original,54.75291019338646,0.0,watercolor2k,54.75291019338646,9.505820386772923,abstain
+7,A cat resting on a chair beside a table,42,watercolor2k,Prefix Only,96.60379014047577,8.700305938720703,watercolor2k,96.60379014047577,93.20758028095153,watercolor2k
+7,A cat resting on a chair beside a table,42,watercolor2k,QiKi 0.4,98.71965793292745,2.952216863632202,watercolor2k,98.71965793292745,97.43931586585491,watercolor2k
+7,A cat resting on a chair beside a table,42,watercolor2k,Fusion A,85.59801604374313,2.3290724754333496,watercolor2k,85.59801604374313,71.19603208748626,watercolor2k
+7,A cat resting on a chair beside a table,42,watercolor2k,Fusion B,91.18775532325115,3.525709390640259,watercolor2k,91.18775532325115,82.3755106465023,watercolor2k
+7,A cat resting on a chair beside a table,42,watercolor2k,Fusion C,99.51715711771787,5.300310134887695,watercolor2k,99.51715711771787,99.03431423543574,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,Original,91.7385512363443,0.0,watercolor2k,91.7385512363443,83.47710247268863,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,Prefix Only,99.63207393089645,7.681281089782715,watercolor2k,99.63207393089645,99.26414786179289,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,QiKi 0.4,99.71351658097649,3.3346407413482666,watercolor2k,99.71351658097649,99.42703316195298,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,Fusion A,95.75254483451796,2.3254005908966064,watercolor2k,95.75254483451796,91.50508966903593,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,Fusion B,99.19189491673342,3.203775405883789,watercolor2k,99.19189491673342,98.38378983346684,watercolor2k
+8,A dog walking along a path through a garden,42,watercolor2k,Fusion C,99.45570613755416,4.158380031585693,watercolor2k,99.45570613755416,98.91141227510832,watercolor2k
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,Original,35.45574082322342,0.0,other,64.54425917677658,29.088518353553148,other
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,Prefix Only,99.50263502058532,15.93367862701416,watercolor2k,99.50263502058532,99.00527004117063,watercolor2k
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,QiKi 0.4,96.11068066689533,1.7730122804641724,watercolor2k,96.11068066689533,92.22136133379067,watercolor2k
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,Fusion A,35.77793537109124,0.8793638944625854,other,64.22206462890875,28.44412925781752,other
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,Fusion B,87.78641800852094,1.9931833744049072,watercolor2k,87.78641800852094,75.57283601704188,watercolor2k
+9,A bird standing on a rock at the water’s edge,42,watercolor2k,Fusion C,97.53366501156991,3.384937047958374,watercolor2k,97.53366501156991,95.0673300231398,watercolor2k
+10,A bicycle standing beside a wooden fence,42,watercolor2k,Original,18.85316230179702,0.0,other,81.14683769820297,62.29367539640596,other
+10,A bicycle standing beside a wooden fence,42,watercolor2k,Prefix Only,90.64816969404279,10.90355110168457,watercolor2k,90.64816969404279,81.29633938808558,watercolor2k
+10,A bicycle standing beside a wooden fence,42,watercolor2k,QiKi 0.4,97.16238072777298,2.6571803092956543,watercolor2k,97.16238072777298,94.32476145554595,watercolor2k
+10,A bicycle standing beside a wooden fence,42,watercolor2k,Fusion A,37.14386078741594,2.939488649368286,other,62.85613921258406,25.712278425168122,other
+10,A bicycle standing beside a wooden fence,42,watercolor2k,Fusion B,89.18992347533144,3.7129502296447754,watercolor2k,89.18992347533144,78.37984695066287,watercolor2k
+10,A bicycle standing beside a wooden fence,42,watercolor2k,Fusion C,92.61670309004299,3.600600004196167,watercolor2k,92.61670309004299,85.23340618008599,watercolor2k
+11,A car stopped at a crossroads in a village,42,watercolor2k,Original,54.19385944907324,0.0,watercolor2k,54.19385944907324,8.387718898146467,abstain
+11,A car stopped at a crossroads in a village,42,watercolor2k,Prefix Only,97.19500193230596,5.616244792938232,watercolor2k,97.19500193230596,94.39000386461191,watercolor2k
+11,A car stopped at a crossroads in a village,42,watercolor2k,QiKi 0.4,97.94903110086611,2.7386951446533203,watercolor2k,97.94903110086611,95.8980622017322,watercolor2k
+11,A car stopped at a crossroads in a village,42,watercolor2k,Fusion A,93.98021922647575,3.2306301593780518,watercolor2k,93.98021922647575,87.9604384529515,watercolor2k
+11,A car stopped at a crossroads in a village,42,watercolor2k,Fusion B,93.40226382044727,3.258657932281494,watercolor2k,93.40226382044727,86.80452764089455,watercolor2k
+11,A car stopped at a crossroads in a village,42,watercolor2k,Fusion C,99.02595906224457,4.414393424987793,watercolor2k,99.02595906224457,98.05191812448915,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,Original,84.67870097591108,0.0,watercolor2k,84.67870097591108,69.35740195182217,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,Prefix Only,98.02530258942423,6.103610038757324,watercolor2k,98.02530258942423,96.05060517884847,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,QiKi 0.4,98.46768613195876,2.305586814880371,watercolor2k,98.46768613195876,96.93537226391751,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,Fusion A,93.6872283982488,1.3268429040908813,watercolor2k,93.6872283982488,87.3744567964976,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,Fusion B,98.91787154925974,2.1934385299682617,watercolor2k,98.91787154925974,97.83574309851947,watercolor2k
+12,A person carrying a basket along a riverside path,42,watercolor2k,Fusion C,98.09634860626547,2.5351402759552,watercolor2k,98.09634860626547,96.19269721253094,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,Original,62.56248402604706,0.0,watercolor2k,62.56248402604706,25.124968052094122,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,Prefix Only,96.87497024780038,12.221220970153809,watercolor2k,96.87497024780038,93.74994049560075,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,QiKi 0.4,92.6697583763569,1.3717924356460571,watercolor2k,92.6697583763569,85.33951675271379,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,Fusion A,54.60522238176837,1.2809901237487793,watercolor2k,54.60522238176837,9.21044476353674,abstain
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,Fusion B,91.41948925648835,2.781503200531006,watercolor2k,91.41948925648835,82.8389785129767,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,watercolor2k,Fusion C,98.55620417762533,4.007663249969482,watercolor2k,98.55620417762533,97.11240835525065,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,Original,78.68873174690721,0.0,watercolor2k,78.68873174690721,57.37746349381443,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,Prefix Only,98.20037294770478,8.61467170715332,watercolor2k,98.20037294770478,96.40074589540957,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,QiKi 0.4,95.55840999061009,1.9358028173446655,watercolor2k,95.55840999061009,91.11681998122016,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,Fusion A,89.81246652453748,0.7306149005889893,watercolor2k,89.81246652453748,79.62493304907497,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,Fusion B,93.33269522246393,3.5072553157806396,watercolor2k,93.33269522246393,86.66539044492785,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,42,watercolor2k,Fusion C,99.39340660913643,5.303905487060547,watercolor2k,99.39340660913643,98.78681321827287,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,Original,35.067438582558204,0.0,other,64.93256141744179,29.86512283488359,other
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,Prefix Only,99.0407672576765,20.188411712646484,watercolor2k,99.0407672576765,98.08153451535301,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,QiKi 0.4,98.0064256045548,2.741173028945923,watercolor2k,98.0064256045548,96.01285120910961,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,Fusion A,44.111209490912096,2.9134912490844727,other,55.888790509087904,11.777581018175809,other
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,Fusion B,80.84677868826773,3.1813888549804688,watercolor2k,80.84677868826773,61.69355737653546,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,42,watercolor2k,Fusion C,98.92850025251404,6.725481986999512,watercolor2k,98.92850025251404,97.85700050502808,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,Original,48.06824802141141,0.0,other,51.93175197858859,3.8635039571771834,abstain
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,Prefix Only,99.66304854023859,7.73613166809082,watercolor2k,99.66304854023859,99.32609708047717,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,QiKi 0.4,98.37198452575907,2.4744365215301514,watercolor2k,98.37198452575907,96.74396905151816,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,Fusion A,59.42823326589409,8.062071800231934,watercolor2k,59.42823326589409,18.856466531788186,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,Fusion B,86.83348568768487,4.308862209320068,watercolor2k,86.83348568768487,73.66697137536973,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,123,watercolor2k,Fusion C,91.60218835161982,4.101226329803467,watercolor2k,91.60218835161982,83.20437670323963,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,Original,57.657210113287015,0.0,watercolor2k,57.657210113287015,15.314420226574033,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,Prefix Only,99.24933155041505,10.891336441040039,watercolor2k,99.24933155041505,98.49866310083011,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,QiKi 0.4,97.30122153888736,2.7607510089874268,watercolor2k,97.30122153888736,94.60244307777472,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,Fusion A,91.43621872217031,2.84945011138916,watercolor2k,91.43621872217031,82.87243744434063,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,Fusion B,98.43297313917768,3.648322820663452,watercolor2k,98.43297313917768,96.86594627835534,watercolor2k
+2,A dog standing beside an open gate,123,watercolor2k,Fusion C,98.90990222904902,4.950472354888916,watercolor2k,98.90990222904902,97.81980445809806,watercolor2k
+3,A bird perched on a branch above a pond,123,watercolor2k,Original,45.764278084340845,0.0,other,54.235721915659155,8.47144383131831,abstain
+3,A bird perched on a branch above a pond,123,watercolor2k,Prefix Only,98.98413356452764,8.971846580505371,watercolor2k,98.98413356452764,97.96826712905526,watercolor2k
+3,A bird perched on a branch above a pond,123,watercolor2k,QiKi 0.4,94.65205903966249,4.539439678192139,watercolor2k,94.65205903966249,89.304118079325,watercolor2k
+3,A bird perched on a branch above a pond,123,watercolor2k,Fusion A,32.9305536497019,3.335259199142456,other,67.06944635029811,34.1388927005962,other
+3,A bird perched on a branch above a pond,123,watercolor2k,Fusion B,93.08734432870547,4.596742153167725,watercolor2k,93.08734432870547,86.17468865741094,watercolor2k
+3,A bird perched on a branch above a pond,123,watercolor2k,Fusion C,99.51946618487878,7.264562606811523,watercolor2k,99.51946618487878,99.03893236975756,watercolor2k
+4,A bicycle leaning against a brick wall,123,watercolor2k,Original,3.5754652180917224,0.0,other,96.42453478190828,92.84906956381656,other
+4,A bicycle leaning against a brick wall,123,watercolor2k,Prefix Only,95.23442309615737,15.437314987182617,watercolor2k,95.23442309615737,90.46884619231474,watercolor2k
+4,A bicycle leaning against a brick wall,123,watercolor2k,QiKi 0.4,63.14312609433188,1.9749425649642944,watercolor2k,63.14312609433188,26.28625218866376,watercolor2k
+4,A bicycle leaning against a brick wall,123,watercolor2k,Fusion A,23.120695142582605,1.7037315368652344,other,76.8793048574174,53.75860971483479,other
+4,A bicycle leaning against a brick wall,123,watercolor2k,Fusion B,64.17330882985529,2.2298765182495117,watercolor2k,64.17330882985529,28.34661765971058,watercolor2k
+4,A bicycle leaning against a brick wall,123,watercolor2k,Fusion C,76.97782210774889,2.7405717372894287,watercolor2k,76.97782210774889,53.95564421549779,watercolor2k
+5,A car parked beside a low stone wall,123,watercolor2k,Original,70.95792224756804,0.0,watercolor2k,70.95792224756804,41.91584449513606,watercolor2k
+5,A car parked beside a low stone wall,123,watercolor2k,Prefix Only,99.59212564411379,18.571449279785156,watercolor2k,99.59212564411379,99.18425128822759,watercolor2k
+5,A car parked beside a low stone wall,123,watercolor2k,QiKi 0.4,98.83335417765738,2.2267465591430664,watercolor2k,98.83335417765738,97.66670835531477,watercolor2k
+5,A car parked beside a low stone wall,123,watercolor2k,Fusion A,46.93431365600165,7.863067626953125,other,53.06568634399835,6.131372687996706,abstain
+5,A car parked beside a low stone wall,123,watercolor2k,Fusion B,98.98997657007963,2.3577945232391357,watercolor2k,98.98997657007963,97.97995314015925,watercolor2k
+5,A car parked beside a low stone wall,123,watercolor2k,Fusion C,99.13700877692547,4.6649932861328125,watercolor2k,99.13700877692547,98.27401755385094,watercolor2k
+6,A person standing on a footbridge over a stream,123,watercolor2k,Original,36.896553566616085,0.0,other,63.103446433383915,26.206892866767827,other
+6,A person standing on a footbridge over a stream,123,watercolor2k,Prefix Only,98.46934339323734,5.518590927124023,watercolor2k,98.46934339323734,96.93868678647468,watercolor2k
+6,A person standing on a footbridge over a stream,123,watercolor2k,QiKi 0.4,99.18732245145682,2.507747173309326,watercolor2k,99.18732245145682,98.37464490291363,watercolor2k
+6,A person standing on a footbridge over a stream,123,watercolor2k,Fusion A,73.40187098587808,2.377570629119873,watercolor2k,73.40187098587808,46.80374197175616,watercolor2k
+6,A person standing on a footbridge over a stream,123,watercolor2k,Fusion B,94.55904702723261,3.263265371322632,watercolor2k,94.55904702723261,89.11809405446522,watercolor2k
+6,A person standing on a footbridge over a stream,123,watercolor2k,Fusion C,97.81262209369585,4.517977237701416,watercolor2k,97.81262209369585,95.62524418739169,watercolor2k
+7,A cat resting on a chair beside a table,123,watercolor2k,Original,54.41810819887105,0.0,watercolor2k,54.41810819887105,8.836216397742103,abstain
+7,A cat resting on a chair beside a table,123,watercolor2k,Prefix Only,97.25749079880728,9.150887489318848,watercolor2k,97.25749079880728,94.51498159761455,watercolor2k
+7,A cat resting on a chair beside a table,123,watercolor2k,QiKi 0.4,90.7268602574652,2.8535335063934326,watercolor2k,90.7268602574652,81.45372051493041,watercolor2k
+7,A cat resting on a chair beside a table,123,watercolor2k,Fusion A,72.06979125209989,5.2950286865234375,watercolor2k,72.06979125209989,44.13958250419978,watercolor2k
+7,A cat resting on a chair beside a table,123,watercolor2k,Fusion B,98.40033966529337,5.986395835876465,watercolor2k,98.40033966529337,96.80067933058673,watercolor2k
+7,A cat resting on a chair beside a table,123,watercolor2k,Fusion C,99.48061338061098,7.073358535766602,watercolor2k,99.48061338061098,98.96122676122194,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,Original,89.33139287660985,0.0,watercolor2k,89.33139287660985,78.6627857532197,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,Prefix Only,99.73792826723621,6.521584987640381,watercolor2k,99.73792826723621,99.47585653447244,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,QiKi 0.4,99.69181006399778,3.0799100399017334,watercolor2k,99.69181006399778,99.38362012799556,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,Fusion A,93.07444806148364,2.577036142349243,watercolor2k,93.07444806148364,86.14889612296727,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,Fusion B,99.27059437086206,4.637975215911865,watercolor2k,99.27059437086206,98.54118874172411,watercolor2k
+8,A dog walking along a path through a garden,123,watercolor2k,Fusion C,99.78513272099822,4.31681489944458,watercolor2k,99.78513272099822,99.57026544199643,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,Original,64.66795063574138,0.0,watercolor2k,64.66795063574138,29.335901271482754,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,Prefix Only,98.89812824572647,10.281704902648926,watercolor2k,98.89812824572647,97.79625649145294,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,QiKi 0.4,99.38769478658755,1.8861336708068848,watercolor2k,99.38769478658755,98.77538957317509,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,Fusion A,69.12518986342366,1.1625845432281494,watercolor2k,69.12518986342366,38.25037972684731,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,Fusion B,70.25747569797561,2.666264057159424,watercolor2k,70.25747569797561,40.51495139595123,watercolor2k
+9,A bird standing on a rock at the water’s edge,123,watercolor2k,Fusion C,96.92327418784356,3.2090566158294678,watercolor2k,96.92327418784356,93.8465483756871,watercolor2k
+10,A bicycle standing beside a wooden fence,123,watercolor2k,Original,49.73172228898312,0.0,other,50.26827771101687,0.5365554220337521,abstain
+10,A bicycle standing beside a wooden fence,123,watercolor2k,Prefix Only,96.08601598120632,20.071474075317383,watercolor2k,96.08601598120632,92.17203196241263,watercolor2k
+10,A bicycle standing beside a wooden fence,123,watercolor2k,QiKi 0.4,94.30108317500206,4.3216986656188965,watercolor2k,94.30108317500206,88.60216635000413,watercolor2k
+10,A bicycle standing beside a wooden fence,123,watercolor2k,Fusion A,82.00725710381934,1.7591546773910522,watercolor2k,82.00725710381934,64.01451420763868,watercolor2k
+10,A bicycle standing beside a wooden fence,123,watercolor2k,Fusion B,62.484974514779246,2.9043920040130615,watercolor2k,62.484974514779246,24.969949029558492,watercolor2k
+10,A bicycle standing beside a wooden fence,123,watercolor2k,Fusion C,94.82235387646587,2.958834409713745,watercolor2k,94.82235387646587,89.64470775293174,watercolor2k
+11,A car stopped at a crossroads in a village,123,watercolor2k,Original,37.36578141241893,0.0,other,62.63421858758107,25.268437175162134,other
+11,A car stopped at a crossroads in a village,123,watercolor2k,Prefix Only,98.74992960962543,7.892568588256836,watercolor2k,98.74992960962543,97.49985921925087,watercolor2k
+11,A car stopped at a crossroads in a village,123,watercolor2k,QiKi 0.4,95.07378751328004,3.781352996826172,watercolor2k,95.07378751328004,90.14757502656008,watercolor2k
+11,A car stopped at a crossroads in a village,123,watercolor2k,Fusion A,65.67703280617614,3.1273536682128906,watercolor2k,65.67703280617614,31.3540656123523,watercolor2k
+11,A car stopped at a crossroads in a village,123,watercolor2k,Fusion B,98.0745439156508,4.014179706573486,watercolor2k,98.0745439156508,96.1490878313016,watercolor2k
+11,A car stopped at a crossroads in a village,123,watercolor2k,Fusion C,98.73143561595234,4.977395057678223,watercolor2k,98.73143561595234,97.46287123190467,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,Original,66.83002621033226,0.0,watercolor2k,66.83002621033226,33.66005242066452,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,Prefix Only,97.02104002224364,5.101703643798828,watercolor2k,97.02104002224364,94.04208004448729,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,QiKi 0.4,92.53660250309072,2.240415573120117,watercolor2k,92.53660250309072,85.07320500618145,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,Fusion A,86.62189467318547,1.5816869735717773,watercolor2k,86.62189467318547,73.24378934637093,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,Fusion B,96.36594516644364,2.868588447570801,watercolor2k,96.36594516644364,92.73189033288728,watercolor2k
+12,A person carrying a basket along a riverside path,123,watercolor2k,Fusion C,97.35875860727205,3.332180976867676,watercolor2k,97.35875860727205,94.71751721454409,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,Original,61.78533444423954,0.0,watercolor2k,61.78533444423954,23.570668888479073,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,Prefix Only,98.04089346010916,6.474003791809082,watercolor2k,98.04089346010916,96.08178692021832,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,QiKi 0.4,96.89961369916365,1.6372873783111572,watercolor2k,96.89961369916365,93.79922739832732,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,Fusion A,80.12772726020985,1.6591627597808838,watercolor2k,80.12772726020985,60.25545452041969,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,Fusion B,95.46635736970386,2.5782084465026855,watercolor2k,95.46635736970386,90.93271473940771,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,watercolor2k,Fusion C,98.21818837166435,3.5867371559143066,watercolor2k,98.21818837166435,96.4363767433287,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,Original,71.92299315889804,0.0,watercolor2k,71.92299315889804,43.84598631779608,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,Prefix Only,98.92899911964751,10.11682415008545,watercolor2k,98.92899911964751,97.85799823929504,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,QiKi 0.4,99.52364967972649,2.656803846359253,watercolor2k,99.52364967972649,99.04729935945298,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,Fusion A,84.46984901758157,1.5167547464370728,watercolor2k,84.46984901758157,68.93969803516313,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,Fusion B,99.53427150730305,2.5850722789764404,watercolor2k,99.53427150730305,99.06854301460608,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,123,watercolor2k,Fusion C,99.50065663131895,5.49671745300293,watercolor2k,99.50065663131895,99.00131326263788,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,Original,65.7887088383822,0.0,watercolor2k,65.7887088383822,31.57741767676441,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,Prefix Only,93.37105083306764,17.552505493164062,watercolor2k,93.37105083306764,86.74210166613527,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,QiKi 0.4,95.61423461300829,2.1124520301818848,watercolor2k,95.61423461300829,91.2284692260166,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,Fusion A,72.60507635506545,1.896667242050171,watercolor2k,72.60507635506545,45.21015271013091,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,Fusion B,93.10816360161691,2.7311389446258545,watercolor2k,93.10816360161691,86.21632720323382,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,123,watercolor2k,Fusion C,94.58957298446985,17.729402542114258,watercolor2k,94.58957298446985,89.1791459689397,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,Original,72.64839446812937,0.0,watercolor2k,72.64839446812937,45.29678893625872,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,Prefix Only,97.57554261473011,5.896880149841309,watercolor2k,97.57554261473011,95.15108522946024,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,QiKi 0.4,97.88279754293718,1.4231791496276855,watercolor2k,97.88279754293718,95.76559508587437,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,Fusion A,91.43719119126392,2.7333478927612305,watercolor2k,91.43719119126392,82.87438238252784,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,Fusion B,97.40605622375355,2.683518171310425,watercolor2k,97.40605622375355,94.81211244750709,watercolor2k
+1,A cat sitting on a windowsill next to a potted plant,777,watercolor2k,Fusion C,99.09578035781338,3.7416982650756836,watercolor2k,99.09578035781338,98.19156071562676,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,Original,93.7077979807314,0.0,watercolor2k,93.7077979807314,87.4155959614628,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,Prefix Only,99.79660720966874,8.353952407836914,watercolor2k,99.79660720966874,99.59321441933746,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,QiKi 0.4,99.33920862254723,2.5437660217285156,watercolor2k,99.33920862254723,98.67841724509448,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,Fusion A,99.35009420468889,2.7041914463043213,watercolor2k,99.35009420468889,98.70018840937777,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,Fusion B,98.92439217340167,3.029172658920288,watercolor2k,98.92439217340167,97.84878434680333,watercolor2k
+2,A dog standing beside an open gate,777,watercolor2k,Fusion C,99.85212512212644,7.982561111450195,watercolor2k,99.85212512212644,99.70425024425289,watercolor2k
+3,A bird perched on a branch above a pond,777,watercolor2k,Original,74.3704487636098,0.0,watercolor2k,74.3704487636098,48.740897527219595,watercolor2k
+3,A bird perched on a branch above a pond,777,watercolor2k,Prefix Only,99.6194758758464,8.704708099365234,watercolor2k,99.6194758758464,99.23895175169281,watercolor2k
+3,A bird perched on a branch above a pond,777,watercolor2k,QiKi 0.4,86.5352180762004,3.6310064792633057,watercolor2k,86.5352180762004,73.07043615240079,watercolor2k
+3,A bird perched on a branch above a pond,777,watercolor2k,Fusion A,29.044799813212457,3.509584426879883,other,70.95520018678754,41.91040037357508,other
+3,A bird perched on a branch above a pond,777,watercolor2k,Fusion B,97.16372196023222,4.324915409088135,watercolor2k,97.16372196023222,94.32744392046443,watercolor2k
+3,A bird perched on a branch above a pond,777,watercolor2k,Fusion C,95.17672342236153,6.201322078704834,watercolor2k,95.17672342236153,90.35344684472307,watercolor2k
+4,A bicycle leaning against a brick wall,777,watercolor2k,Original,16.51932490554335,0.0,other,83.48067509445664,66.96135018891329,other
+4,A bicycle leaning against a brick wall,777,watercolor2k,Prefix Only,86.34800468124702,8.712035179138184,watercolor2k,86.34800468124702,72.69600936249402,watercolor2k
+4,A bicycle leaning against a brick wall,777,watercolor2k,QiKi 0.4,94.28744303315226,2.305067777633667,watercolor2k,94.28744303315226,88.57488606630453,watercolor2k
+4,A bicycle leaning against a brick wall,777,watercolor2k,Fusion A,55.9776269785772,3.162288188934326,watercolor2k,55.9776269785772,11.9552539571544,watercolor2k
+4,A bicycle leaning against a brick wall,777,watercolor2k,Fusion B,76.67284972704857,2.885709762573242,watercolor2k,76.67284972704857,53.34569945409715,watercolor2k
+4,A bicycle leaning against a brick wall,777,watercolor2k,Fusion C,89.43069527254626,4.120260238647461,watercolor2k,89.43069527254626,78.86139054509252,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,Original,74.26911921444191,0.0,watercolor2k,74.26911921444191,48.53823842888383,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,Prefix Only,99.46567392146378,6.7169084548950195,watercolor2k,99.46567392146378,98.93134784292756,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,QiKi 0.4,80.0681421940443,1.6409920454025269,watercolor2k,80.0681421940443,60.1362843880886,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,Fusion A,70.64367810569829,4.474412441253662,watercolor2k,70.64367810569829,41.28735621139656,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,Fusion B,88.70450698248762,2.2705421447753906,watercolor2k,88.70450698248762,77.40901396497523,watercolor2k
+5,A car parked beside a low stone wall,777,watercolor2k,Fusion C,96.48390071245375,3.4276790618896484,watercolor2k,96.48390071245375,92.9678014249075,watercolor2k
+6,A person standing on a footbridge over a stream,777,watercolor2k,Original,60.42669825740601,0.0,watercolor2k,60.42669825740601,20.85339651481202,watercolor2k
+6,A person standing on a footbridge over a stream,777,watercolor2k,Prefix Only,97.41621075315135,10.380535125732422,watercolor2k,97.41621075315135,94.8324215063027,watercolor2k
+6,A person standing on a footbridge over a stream,777,watercolor2k,QiKi 0.4,97.13941695353128,3.533201217651367,watercolor2k,97.13941695353128,94.27883390706255,watercolor2k
+6,A person standing on a footbridge over a stream,777,watercolor2k,Fusion A,52.472864121284566,2.272826910018921,watercolor2k,52.472864121284566,4.945728242569136,abstain
+6,A person standing on a footbridge over a stream,777,watercolor2k,Fusion B,95.95227809411892,2.650657892227173,watercolor2k,95.95227809411892,91.90455618823785,watercolor2k
+6,A person standing on a footbridge over a stream,777,watercolor2k,Fusion C,96.88380021747456,4.061117649078369,watercolor2k,96.88380021747456,93.76760043494912,watercolor2k
+7,A cat resting on a chair beside a table,777,watercolor2k,Original,50.64635266143621,0.0,watercolor2k,50.64635266143621,1.2927053228724228,abstain
+7,A cat resting on a chair beside a table,777,watercolor2k,Prefix Only,95.94117418533322,11.720492362976074,watercolor2k,95.94117418533322,91.88234837066645,watercolor2k
+7,A cat resting on a chair beside a table,777,watercolor2k,QiKi 0.4,98.13204296255846,1.7826869487762451,watercolor2k,98.13204296255846,96.2640859251169,watercolor2k
+7,A cat resting on a chair beside a table,777,watercolor2k,Fusion A,49.57563686167277,5.539037704467773,other,50.42436313832723,0.8487262766544601,abstain
+7,A cat resting on a chair beside a table,777,watercolor2k,Fusion B,79.8196123779071,5.713230609893799,watercolor2k,79.8196123779071,59.639224755814205,watercolor2k
+7,A cat resting on a chair beside a table,777,watercolor2k,Fusion C,97.2342988421147,7.0197649002075195,watercolor2k,97.2342988421147,94.4685976842294,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,Original,85.10550536317523,0.0,watercolor2k,85.10550536317523,70.21101072635045,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,Prefix Only,99.73139772814243,7.920278072357178,watercolor2k,99.73139772814243,99.46279545628485,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,QiKi 0.4,98.38570003108586,2.1452157497406006,watercolor2k,98.38570003108586,96.77140006217171,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,Fusion A,91.52019070043569,2.458336591720581,watercolor2k,91.52019070043569,83.04038140087138,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,Fusion B,98.84146016766364,3.4033219814300537,watercolor2k,98.84146016766364,97.68292033532728,watercolor2k
+8,A dog walking along a path through a garden,777,watercolor2k,Fusion C,98.87976853003191,4.047697067260742,watercolor2k,98.87976853003191,97.75953706006382,watercolor2k
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,Original,44.936102791089446,0.0,other,55.063897208910554,10.1277944178211,other
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,Prefix Only,98.29033694785775,2.9194998741149902,watercolor2k,98.29033694785775,96.58067389571552,watercolor2k
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,QiKi 0.4,97.81801751452804,1.7581462860107422,watercolor2k,97.81801751452804,95.63603502905609,watercolor2k
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,Fusion A,60.86855196555203,1.35366952419281,watercolor2k,60.86855196555203,21.737103931104063,watercolor2k
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,Fusion B,74.05216668336604,1.4417039155960083,watercolor2k,74.05216668336604,48.10433336673208,watercolor2k
+9,A bird standing on a rock at the water’s edge,777,watercolor2k,Fusion C,98.9041581249049,2.230738639831543,watercolor2k,98.9041581249049,97.80831624980979,watercolor2k
+10,A bicycle standing beside a wooden fence,777,watercolor2k,Original,47.19516473307009,0.0,other,52.80483526692991,5.609670533859834,abstain
+10,A bicycle standing beside a wooden fence,777,watercolor2k,Prefix Only,97.84000160940303,11.21500015258789,watercolor2k,97.84000160940303,95.68000321880608,watercolor2k
+10,A bicycle standing beside a wooden fence,777,watercolor2k,QiKi 0.4,96.92520520070424,2.7984871864318848,watercolor2k,96.92520520070424,93.85041040140847,watercolor2k
+10,A bicycle standing beside a wooden fence,777,watercolor2k,Fusion A,77.73081373769925,1.9425432682037354,watercolor2k,77.73081373769925,55.461627475398515,watercolor2k
+10,A bicycle standing beside a wooden fence,777,watercolor2k,Fusion B,93.80118517442234,2.696589946746826,watercolor2k,93.80118517442234,87.60237034884469,watercolor2k
+10,A bicycle standing beside a wooden fence,777,watercolor2k,Fusion C,97.60001074337151,4.642086982727051,watercolor2k,97.60001074337151,95.20002148674303,watercolor2k
+11,A car stopped at a crossroads in a village,777,watercolor2k,Original,39.4214576385312,0.0,other,60.5785423614688,21.157084722937604,other
+11,A car stopped at a crossroads in a village,777,watercolor2k,Prefix Only,98.53475063371107,5.448192596435547,watercolor2k,98.53475063371107,97.06950126742213,watercolor2k
+11,A car stopped at a crossroads in a village,777,watercolor2k,QiKi 0.4,98.29390232717002,2.4252943992614746,watercolor2k,98.29390232717002,96.58780465434003,watercolor2k
+11,A car stopped at a crossroads in a village,777,watercolor2k,Fusion A,58.31940282378335,1.730028748512268,watercolor2k,58.31940282378335,16.638805647566702,watercolor2k
+11,A car stopped at a crossroads in a village,777,watercolor2k,Fusion B,96.99335910683729,2.8820183277130127,watercolor2k,96.99335910683729,93.98671821367456,watercolor2k
+11,A car stopped at a crossroads in a village,777,watercolor2k,Fusion C,98.65249125054228,4.963242053985596,watercolor2k,98.65249125054228,97.30498250108457,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,Original,76.42988336466277,0.0,watercolor2k,76.42988336466277,52.85976672932553,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,Prefix Only,99.22286770433847,8.01331615447998,watercolor2k,99.22286770433847,98.44573540867694,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,QiKi 0.4,99.06410389189364,2.132730484008789,watercolor2k,99.06410389189364,98.12820778378727,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,Fusion A,90.9881242711886,1.4221879243850708,watercolor2k,90.9881242711886,81.97624854237719,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,Fusion B,98.13832756909954,2.5178892612457275,watercolor2k,98.13832756909954,96.27665513819909,watercolor2k
+12,A person carrying a basket along a riverside path,777,watercolor2k,Fusion C,98.9459987471602,3.776099920272827,watercolor2k,98.9459987471602,97.8919974943204,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,Original,75.27088701507344,0.0,watercolor2k,75.27088701507344,50.54177403014688,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,Prefix Only,98.444431977234,8.520236015319824,watercolor2k,98.444431977234,96.88886395446801,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,QiKi 0.4,91.63144781705988,1.1552289724349976,watercolor2k,91.63144781705988,83.26289563411977,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,Fusion A,86.15010763972879,2.080472946166992,watercolor2k,86.15010763972879,72.30021527945757,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,Fusion B,99.01139299988466,5.328558444976807,watercolor2k,99.01139299988466,98.02278599976933,watercolor2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,watercolor2k,Fusion C,97.49536953038532,9.191195487976074,watercolor2k,97.49536953038532,94.99073906077065,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,Original,86.49129393967156,0.0,watercolor2k,86.49129393967156,72.98258787934313,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,Prefix Only,98.94056010976084,7.506051063537598,watercolor2k,98.94056010976084,97.88112021952169,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,QiKi 0.4,92.85925622342745,2.868500232696533,watercolor2k,92.85925622342745,85.71851244685489,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,Fusion A,89.74952920587607,1.54417085647583,watercolor2k,89.74952920587607,79.49905841175213,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,Fusion B,90.46916559637636,2.1786720752716064,watercolor2k,90.46916559637636,80.93833119275271,watercolor2k
+14,A person pushing a bicycle along a tree-lined road,777,watercolor2k,Fusion C,99.14346147859423,5.47178840637207,watercolor2k,99.14346147859423,98.28692295718847,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,Original,22.16178515480128,0.0,other,77.83821484519873,55.676429690397455,other
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,Prefix Only,98.47522475901104,20.206073760986328,watercolor2k,98.47522475901104,96.9504495180221,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,QiKi 0.4,92.33771913621867,2.1251039505004883,watercolor2k,92.33771913621867,84.67543827243733,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,Fusion A,50.397725678477954,1.7224788665771484,watercolor2k,50.397725678477954,0.7954513569559118,abstain
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,Fusion B,90.17329280173986,2.5486652851104736,watercolor2k,90.17329280173986,80.34658560347974,watercolor2k
+15,A person sitting on a bench with a dog lying beside it,777,watercolor2k,Fusion C,98.5420471830016,10.891122817993164,watercolor2k,98.5420471830016,97.0840943660032,watercolor2k

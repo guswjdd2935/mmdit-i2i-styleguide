@@ -1,0 +1,141 @@
+style,filename,split,source,object_class,id
+domainnet_sketch,train__cat__sketch_065_000118.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000118.jpg
+domainnet_sketch,train__cat__sketch_065_000022.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000022.jpg
+domainnet_sketch,train__cat__sketch_065_000007.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000007.jpg
+domainnet_sketch,train__cat__sketch_065_000053.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000053.jpg
+domainnet_sketch,train__cat__sketch_065_000049.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000049.jpg
+domainnet_sketch,train__cat__sketch_065_000039.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000039.jpg
+domainnet_sketch,train__cat__sketch_065_000025.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000025.jpg
+domainnet_sketch,train__cat__sketch_065_000020.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000020.jpg
+domainnet_sketch,train__cat__sketch_065_000124.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000124.jpg
+domainnet_sketch,train__cat__sketch_065_000101.jpg,train,DomainNet Sketch,cat,sketch/cat/sketch_065_000101.jpg
+domainnet_sketch,train__dog__sketch_092_000037.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000037.jpg
+domainnet_sketch,train__dog__sketch_092_000221.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000221.jpg
+domainnet_sketch,train__dog__sketch_092_000163.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000163.jpg
+domainnet_sketch,train__dog__sketch_092_000017.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000017.jpg
+domainnet_sketch,train__dog__sketch_092_000016.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000016.jpg
+domainnet_sketch,train__dog__sketch_092_000038.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000038.jpg
+domainnet_sketch,train__dog__sketch_092_000089.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000089.jpg
+domainnet_sketch,train__dog__sketch_092_000094.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000094.jpg
+domainnet_sketch,train__dog__sketch_092_000191.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000191.jpg
+domainnet_sketch,train__dog__sketch_092_000224.jpg,train,DomainNet Sketch,dog,sketch/dog/sketch_092_000224.jpg
+domainnet_sketch,train__bird__sketch_032_000011.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000011.jpg
+domainnet_sketch,train__bird__sketch_032_000205.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000205.jpg
+domainnet_sketch,train__bird__sketch_032_000069.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000069.jpg
+domainnet_sketch,train__bird__sketch_032_000263.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000263.jpg
+domainnet_sketch,train__bird__sketch_032_000238.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000238.jpg
+domainnet_sketch,train__bird__sketch_032_000257.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000257.jpg
+domainnet_sketch,train__bird__sketch_032_000200.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000200.jpg
+domainnet_sketch,train__bird__sketch_032_000150.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000150.jpg
+domainnet_sketch,train__bird__sketch_032_000076.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000076.jpg
+domainnet_sketch,train__bird__sketch_032_000157.jpg,train,DomainNet Sketch,bird,sketch/bird/sketch_032_000157.jpg
+domainnet_sketch,train__bicycle__sketch_030_000222.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000222.jpg
+domainnet_sketch,train__bicycle__sketch_030_000110.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000110.jpg
+domainnet_sketch,train__bicycle__sketch_030_000299.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000299.jpg
+domainnet_sketch,train__bicycle__sketch_030_000321.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000321.jpg
+domainnet_sketch,train__bicycle__sketch_030_000004.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000004.jpg
+domainnet_sketch,train__bicycle__sketch_030_000280.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000280.jpg
+domainnet_sketch,train__bicycle__sketch_030_000296.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000296.jpg
+domainnet_sketch,train__bicycle__sketch_030_000065.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000065.jpg
+domainnet_sketch,train__bicycle__sketch_030_000258.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000258.jpg
+domainnet_sketch,train__bicycle__sketch_030_000161.jpg,train,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000161.jpg
+domainnet_sketch,train__yoga__sketch_343_000128.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000128.jpg
+domainnet_sketch,train__yoga__sketch_343_000106.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000106.jpg
+domainnet_sketch,train__yoga__sketch_343_000065.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000065.jpg
+domainnet_sketch,train__yoga__sketch_343_000083.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000083.jpg
+domainnet_sketch,train__yoga__sketch_343_000127.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000127.jpg
+domainnet_sketch,train__yoga__sketch_343_000040.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000040.jpg
+domainnet_sketch,train__yoga__sketch_343_000035.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000035.jpg
+domainnet_sketch,train__yoga__sketch_343_000144.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000144.jpg
+domainnet_sketch,train__yoga__sketch_343_000038.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000038.jpg
+domainnet_sketch,train__yoga__sketch_343_000136.jpg,train,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000136.jpg
+domainnet_sketch,test__cat__sketch_065_000033.jpg,test,DomainNet Sketch,cat,sketch/cat/sketch_065_000033.jpg
+domainnet_sketch,test__cat__sketch_065_000002.jpg,test,DomainNet Sketch,cat,sketch/cat/sketch_065_000002.jpg
+domainnet_sketch,test__cat__sketch_065_000055.jpg,test,DomainNet Sketch,cat,sketch/cat/sketch_065_000055.jpg
+domainnet_sketch,test__cat__sketch_065_000046.jpg,test,DomainNet Sketch,cat,sketch/cat/sketch_065_000046.jpg
+domainnet_sketch,test__dog__sketch_092_000067.jpg,test,DomainNet Sketch,dog,sketch/dog/sketch_092_000067.jpg
+domainnet_sketch,test__dog__sketch_092_000044.jpg,test,DomainNet Sketch,dog,sketch/dog/sketch_092_000044.jpg
+domainnet_sketch,test__dog__sketch_092_000036.jpg,test,DomainNet Sketch,dog,sketch/dog/sketch_092_000036.jpg
+domainnet_sketch,test__dog__sketch_092_000290.jpg,test,DomainNet Sketch,dog,sketch/dog/sketch_092_000290.jpg
+domainnet_sketch,test__bird__sketch_032_000230.jpg,test,DomainNet Sketch,bird,sketch/bird/sketch_032_000230.jpg
+domainnet_sketch,test__bird__sketch_032_000030.jpg,test,DomainNet Sketch,bird,sketch/bird/sketch_032_000030.jpg
+domainnet_sketch,test__bird__sketch_032_000251.jpg,test,DomainNet Sketch,bird,sketch/bird/sketch_032_000251.jpg
+domainnet_sketch,test__bird__sketch_032_000184.jpg,test,DomainNet Sketch,bird,sketch/bird/sketch_032_000184.jpg
+domainnet_sketch,test__bicycle__sketch_030_000014.jpg,test,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000014.jpg
+domainnet_sketch,test__bicycle__sketch_030_000013.jpg,test,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000013.jpg
+domainnet_sketch,test__bicycle__sketch_030_000035.jpg,test,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000035.jpg
+domainnet_sketch,test__bicycle__sketch_030_000077.jpg,test,DomainNet Sketch,bicycle,sketch/bicycle/sketch_030_000077.jpg
+domainnet_sketch,test__yoga__sketch_343_000095.jpg,test,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000095.jpg
+domainnet_sketch,test__yoga__sketch_343_000219.jpg,test,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000219.jpg
+domainnet_sketch,test__yoga__sketch_343_000004.jpg,test,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000004.jpg
+domainnet_sketch,test__yoga__sketch_343_000241.jpg,test,DomainNet Sketch,yoga,sketch/yoga/sketch_343_000241.jpg
+other,art_nouveau__test__georges-lemmen_exhibition-poster-for-la-libre-esth-tique-1910.jpg,test,art_nouveau,,georges-lemmen_exhibition-poster-for-la-libre-esth-tique-1910.jpg
+other,art_nouveau__test__jose-de-almada-negreiros_revista-contempor-nea-1922.jpg,test,art_nouveau,,jose-de-almada-negreiros_revista-contempor-nea-1922.jpg
+other,art_nouveau__train__anders-zorn_lisen-lamm.jpg,train,art_nouveau,,anders-zorn_lisen-lamm.jpg
+other,art_nouveau__train__franklin-carmichael_grace-lake-1934.jpg,train,art_nouveau,,franklin-carmichael_grace-lake-1934.jpg
+other,art_nouveau__train__jules-cheret_yvette-guilbert-1891.jpg,train,art_nouveau,,jules-cheret_yvette-guilbert-1891.jpg
+other,art_nouveau__train__kay-nielsen_a-snowdrift-carried-them-away.jpg,train,art_nouveau,,kay-nielsen_a-snowdrift-carried-them-away.jpg
+other,art_nouveau__train__mikhail-vrubel_a-man-in-a-russian-old-style-costume-1886.jpg,train,art_nouveau,,mikhail-vrubel_a-man-in-a-russian-old-style-costume-1886.jpg
+other,comic2k__test__111409553.jpg,test,comic2k,,111409553.jpg
+other,comic2k__test__120309911.jpg,test,comic2k,,120309911.jpg
+other,comic2k__test__139191935.jpg,test,comic2k,,139191935.jpg
+other,comic2k__test__168211073.jpg,test,comic2k,,168211073.jpg
+other,comic2k__test__187853387.jpg,test,comic2k,,187853387.jpg
+other,comic2k__test__198049365.jpg,test,comic2k,,198049365.jpg
+other,comic2k__test__27399223.jpg,test,comic2k,,27399223.jpg
+other,comic2k__test__44634969.jpg,test,comic2k,,44634969.jpg
+other,comic2k__test__51993083.jpg,test,comic2k,,51993083.jpg
+other,comic2k__test__78016417.jpg,test,comic2k,,78016417.jpg
+other,comic2k__train__113662619.jpg,train,comic2k,,113662619.jpg
+other,comic2k__train__127066687.jpg,train,comic2k,,127066687.jpg
+other,comic2k__train__134019569.jpg,train,comic2k,,134019569.jpg
+other,comic2k__train__136913451.jpg,train,comic2k,,136913451.jpg
+other,comic2k__train__138599829.jpg,train,comic2k,,138599829.jpg
+other,comic2k__train__169294771.jpg,train,comic2k,,169294771.jpg
+other,comic2k__train__17682342.jpg,train,comic2k,,17682342.jpg
+other,comic2k__train__188871445.jpg,train,comic2k,,188871445.jpg
+other,comic2k__train__190755439.jpg,train,comic2k,,190755439.jpg
+other,comic2k__train__197548749.jpg,train,comic2k,,197548749.jpg
+other,comic2k__train__197706225.jpg,train,comic2k,,197706225.jpg
+other,comic2k__train__200278863.jpg,train,comic2k,,200278863.jpg
+other,comic2k__train__201715861.jpg,train,comic2k,,201715861.jpg
+other,comic2k__train__204617815.jpg,train,comic2k,,204617815.jpg
+other,comic2k__train__209582401.jpg,train,comic2k,,209582401.jpg
+other,comic2k__train__217243931.jpg,train,comic2k,,217243931.jpg
+other,comic2k__train__235330795.jpg,train,comic2k,,235330795.jpg
+other,comic2k__train__39974045.jpg,train,comic2k,,39974045.jpg
+other,comic2k__train__50662331.jpg,train,comic2k,,50662331.jpg
+other,comic2k__train__52020469.jpg,train,comic2k,,52020469.jpg
+other,comic2k__train__56070193.jpg,train,comic2k,,56070193.jpg
+other,comic2k__train__56298305.jpg,train,comic2k,,56298305.jpg
+other,comic2k__train__79393637.jpg,train,comic2k,,79393637.jpg
+other,comic2k__train__84342353.jpg,train,comic2k,,84342353.jpg
+other,comic2k__train__84368057.jpg,train,comic2k,,84368057.jpg
+other,pointillism__test__jean-metzinger_landscape-couch-e-de-soleil-no-1-1906.jpg,test,pointillism,,jean-metzinger_landscape-couch-e-de-soleil-no-1-1906.jpg
+other,pointillism__test__kazimir-malevich_landscape-with-yellow-house-1907.jpg,test,pointillism,,kazimir-malevich_landscape-with-yellow-house-1907.jpg
+other,pointillism__train__camille-pissarro_ile-lacruix-rouen-effect-of-fog-1888.jpg,train,pointillism,,camille-pissarro_ile-lacruix-rouen-effect-of-fog-1888.jpg
+other,pointillism__train__edouard-vuillard_portrait-of-marie-vuillard.jpg,train,pointillism,,edouard-vuillard_portrait-of-marie-vuillard.jpg
+other,pointillism__train__gerardo-dottori_gli-amanti-1907.jpg,train,pointillism,,gerardo-dottori_gli-amanti-1907.jpg
+other,pointillism__train__pablo-picasso_woman-with-spanish-dress-1917.jpg,train,pointillism,,pablo-picasso_woman-with-spanish-dress-1917.jpg
+other,pointillism__train__salvador-dali_bathers-of-llane.jpg,train,pointillism,,salvador-dali_bathers-of-llane.jpg
+other,rococo__test__antoine-pesne_pygmalion-und-galatea-1747.jpg,test,rococo,,antoine-pesne_pygmalion-und-galatea-1747.jpg
+other,rococo__test__claude-lorrain_pastoral-landscape-1647.jpg,test,rococo,,claude-lorrain_pastoral-landscape-1647.jpg
+other,rococo__train__george-morland_woman-child-and-dog-on-a-road.jpg,train,rococo,,george-morland_woman-child-and-dog-on-a-road.jpg
+other,rococo__train__giovanni-battista-tiepolo_the-madonna-of-carmel-and-the-souls-of-the-purgatory.jpg,train,rococo,,giovanni-battista-tiepolo_the-madonna-of-carmel-and-the-souls-of-the-purgatory.jpg
+other,rococo__train__giovanni-domenico-tiepolo_building-of-the-troyan-horse-1760.jpg,train,rococo,,giovanni-domenico-tiepolo_building-of-the-troyan-horse-1760.jpg
+other,rococo__train__jean-baptiste-simeon-chardin_frau-geschirr-scheuernd.jpg,train,rococo,,jean-baptiste-simeon-chardin_frau-geschirr-scheuernd.jpg
+other,rococo__train__vieira-portuense_s-plica-de-in-s-de-castro.jpg,train,rococo,,vieira-portuense_s-plica-de-in-s-de-castro.jpg
+other,romanticism__test__cornelis-springer_a-view-of-franeker-with-the-zakkend-ragerschuisje-1872.jpg,test,romanticism,,cornelis-springer_a-view-of-franeker-with-the-zakkend-ragerschuisje-1872.jpg
+other,romanticism__test__mykola-pymonenko_easter-vigil-1.jpg,test,romanticism,,mykola-pymonenko_easter-vigil-1.jpg
+other,romanticism__train__caspar-david-friedrich_wc-coffin-and-grave-by-caspar-david-friedrich.jpg,train,romanticism,,caspar-david-friedrich_wc-coffin-and-grave-by-caspar-david-friedrich.jpg
+other,romanticism__train__frederic-edwin-church_cotopaxi-seen-from-ambato-ecuador-1853.jpg,train,romanticism,,frederic-edwin-church_cotopaxi-seen-from-ambato-ecuador-1853.jpg
+other,romanticism__train__gustave-moreau_horseman.jpg,train,romanticism,,gustave-moreau_horseman.jpg
+other,romanticism__train__jean-leon-gerome_the-conspirators-presented-at-the-salon.jpg,train,romanticism,,jean-leon-gerome_the-conspirators-presented-at-the-salon.jpg
+other,romanticism__train__william-holman-hunt_cornfield-at-ewell.jpg,train,romanticism,,william-holman-hunt_cornfield-at-ewell.jpg
+other,ukiyo_e__test__utagawa-toyokuni-ii_grey-carp-in-water.jpg,test,ukiyo_e,,utagawa-toyokuni-ii_grey-carp-in-water.jpg
+other,ukiyo_e__test__utagawa-toyokuni-ii_matsumoto-kinsho-aka-matsumoto-koshiro-v.jpg,test,ukiyo_e,,utagawa-toyokuni-ii_matsumoto-kinsho-aka-matsumoto-koshiro-v.jpg
+other,ukiyo_e__train__ito-jakuchu_rousho-hakkeizu.jpg,train,ukiyo_e,,ito-jakuchu_rousho-hakkeizu.jpg
+other,ukiyo_e__train__ito-shinsui_before-the-storm-1920.jpg,train,ukiyo_e,,ito-shinsui_before-the-storm-1920.jpg
+other,ukiyo_e__train__keisai-eisen_yabai-with-two-women-1840.jpg,train,ukiyo_e,,keisai-eisen_yabai-with-two-women-1840.jpg
+other,ukiyo_e__train__utagawa-kunisada_the-actor-1.jpg,train,ukiyo_e,,utagawa-kunisada_the-actor-1.jpg
+other,ukiyo_e__train__utagawa-kuniyoshi_night-rain-at-narumi.jpg,train,ukiyo_e,,utagawa-kuniyoshi_night-rain-at-narumi.jpg

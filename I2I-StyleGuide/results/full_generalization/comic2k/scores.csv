@@ -1,0 +1,271 @@
+prompt_number,content,seed,style,method,style_score,dino_error,top_style,top_score,score_margin,decision
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,Original,36.16242776081437,0.0,other,63.83757223918563,27.675144478371273,other
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,Prefix Only,58.656898211312395,4.7459588050842285,comic2k,58.656898211312395,17.31379642262479,comic2k
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,QiKi 0.4,38.47083975258986,2.33426570892334,other,61.52916024741014,23.058320494820283,other
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,Fusion A,32.19868978098512,1.3261418342590332,other,67.80131021901488,35.60262043802975,other
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,Fusion B,37.19342617135687,2.2536938190460205,other,62.80657382864313,25.613147657286262,other
+1,A cat sitting on a windowsill next to a potted plant,42,comic2k,Fusion C,51.4507736674052,3.0470283031463623,comic2k,51.4507736674052,2.9015473348104006,abstain
+2,A dog standing beside an open gate,42,comic2k,Original,60.16329841152475,0.0,comic2k,60.16329841152475,20.326596823049485,comic2k
+2,A dog standing beside an open gate,42,comic2k,Prefix Only,75.81294076706651,8.272965431213379,comic2k,75.81294076706651,51.625881534133015,comic2k
+2,A dog standing beside an open gate,42,comic2k,QiKi 0.4,47.974770306710745,2.4909350872039795,other,52.025229693289255,4.050459386578509,abstain
+2,A dog standing beside an open gate,42,comic2k,Fusion A,46.513776744226455,3.460251808166504,other,53.486223255773545,6.972446511547092,abstain
+2,A dog standing beside an open gate,42,comic2k,Fusion B,42.232486961406515,4.382840156555176,other,57.767513038593485,15.535026077186975,other
+2,A dog standing beside an open gate,42,comic2k,Fusion C,56.541659423341486,4.5136895179748535,comic2k,56.541659423341486,13.083318846682973,comic2k
+3,A bird perched on a branch above a pond,42,comic2k,Original,17.97451345358374,0.0,other,82.02548654641626,64.05097309283252,other
+3,A bird perched on a branch above a pond,42,comic2k,Prefix Only,29.222253505410734,10.743138313293457,other,70.77774649458927,41.55549298917853,other
+3,A bird perched on a branch above a pond,42,comic2k,QiKi 0.4,19.15439904495535,3.770589828491211,other,80.84560095504465,61.6912019100893,other
+3,A bird perched on a branch above a pond,42,comic2k,Fusion A,16.3667476235126,4.587491035461426,other,83.6332523764874,67.2665047529748,other
+3,A bird perched on a branch above a pond,42,comic2k,Fusion B,14.974140432003736,4.423437595367432,other,85.02585956799626,70.05171913599253,other
+3,A bird perched on a branch above a pond,42,comic2k,Fusion C,9.170439335776937,5.788956642150879,other,90.82956066422307,81.65912132844613,other
+4,A bicycle leaning against a brick wall,42,comic2k,Original,81.73780193750581,0.0,comic2k,81.73780193750581,63.47560387501161,comic2k
+4,A bicycle leaning against a brick wall,42,comic2k,Prefix Only,77.6469871952778,3.6108639240264893,comic2k,77.6469871952778,55.29397439055561,comic2k
+4,A bicycle leaning against a brick wall,42,comic2k,QiKi 0.4,70.60520848925675,1.6619582176208496,comic2k,70.60520848925675,41.21041697851351,comic2k
+4,A bicycle leaning against a brick wall,42,comic2k,Fusion A,71.30842056333726,1.5096460580825806,comic2k,71.30842056333726,42.616841126674515,comic2k
+4,A bicycle leaning against a brick wall,42,comic2k,Fusion B,67.24235094837523,1.813806414604187,comic2k,67.24235094837523,34.484701896750465,comic2k
+4,A bicycle leaning against a brick wall,42,comic2k,Fusion C,71.13468436186852,2.2099339962005615,comic2k,71.13468436186852,42.26936872373705,comic2k
+5,A car parked beside a low stone wall,42,comic2k,Original,38.62798618811607,0.0,other,61.37201381188393,22.74402762376786,other
+5,A car parked beside a low stone wall,42,comic2k,Prefix Only,84.65957091238026,6.303996562957764,comic2k,84.65957091238026,69.31914182476051,comic2k
+5,A car parked beside a low stone wall,42,comic2k,QiKi 0.4,83.82151246644845,2.38301682472229,comic2k,83.82151246644845,67.6430249328969,comic2k
+5,A car parked beside a low stone wall,42,comic2k,Fusion A,59.77069954512888,5.478922367095947,comic2k,59.77069954512888,19.541399090257755,comic2k
+5,A car parked beside a low stone wall,42,comic2k,Fusion B,74.66314087302419,4.040904521942139,comic2k,74.66314087302419,49.32628174604839,comic2k
+5,A car parked beside a low stone wall,42,comic2k,Fusion C,89.5194113271476,3.898871660232544,comic2k,89.5194113271476,79.03882265429519,comic2k
+6,A person standing on a footbridge over a stream,42,comic2k,Original,60.842346048245574,0.0,comic2k,60.842346048245574,21.684692096491155,comic2k
+6,A person standing on a footbridge over a stream,42,comic2k,Prefix Only,65.81540094249286,7.113463401794434,comic2k,65.81540094249286,31.630801884985697,comic2k
+6,A person standing on a footbridge over a stream,42,comic2k,QiKi 0.4,79.24553835191962,2.9413206577301025,comic2k,79.24553835191962,58.49107670383924,comic2k
+6,A person standing on a footbridge over a stream,42,comic2k,Fusion A,56.58085807072473,2.167550563812256,comic2k,56.58085807072473,13.161716141449448,comic2k
+6,A person standing on a footbridge over a stream,42,comic2k,Fusion B,52.05448736616548,3.4142355918884277,comic2k,52.05448736616548,4.108974732330961,abstain
+6,A person standing on a footbridge over a stream,42,comic2k,Fusion C,64.48268388865895,4.047079086303711,comic2k,64.48268388865895,28.96536777731791,comic2k
+7,A cat resting on a chair beside a table,42,comic2k,Original,58.04350203715778,0.0,comic2k,58.04350203715778,16.08700407431555,comic2k
+7,A cat resting on a chair beside a table,42,comic2k,Prefix Only,76.73573703493234,7.078124523162842,comic2k,76.73573703493234,53.471474069864676,comic2k
+7,A cat resting on a chair beside a table,42,comic2k,QiKi 0.4,64.64087908257075,2.57558274269104,comic2k,64.64087908257075,29.281758165141486,comic2k
+7,A cat resting on a chair beside a table,42,comic2k,Fusion A,45.5707244668338,2.497143030166626,other,54.4292755331662,8.8585510663324,abstain
+7,A cat resting on a chair beside a table,42,comic2k,Fusion B,67.72141428111657,2.9061367511749268,comic2k,67.72141428111657,35.44282856223313,comic2k
+7,A cat resting on a chair beside a table,42,comic2k,Fusion C,75.15816625042827,4.34221076965332,comic2k,75.15816625042827,50.31633250085652,comic2k
+8,A dog walking along a path through a garden,42,comic2k,Original,28.65262059520236,0.0,other,71.34737940479764,42.69475880959528,other
+8,A dog walking along a path through a garden,42,comic2k,Prefix Only,18.82350333963465,4.018865585327148,other,81.17649666036534,62.3529933207307,other
+8,A dog walking along a path through a garden,42,comic2k,QiKi 0.4,40.33623312190182,3.20664119720459,other,59.66376687809818,19.32753375619636,other
+8,A dog walking along a path through a garden,42,comic2k,Fusion A,21.270312459015273,2.7568891048431396,other,78.72968754098473,57.459375081969455,other
+8,A dog walking along a path through a garden,42,comic2k,Fusion B,11.560912704863602,3.1258299350738525,other,88.4390872951364,76.87817459027279,other
+8,A dog walking along a path through a garden,42,comic2k,Fusion C,39.62968319640504,3.7927210330963135,other,60.37031680359496,20.740633607189917,other
+9,A bird standing on a rock at the water’s edge,42,comic2k,Original,24.367334107411377,0.0,other,75.63266589258862,51.265331785177246,other
+9,A bird standing on a rock at the water’s edge,42,comic2k,Prefix Only,66.70238962006249,16.697385787963867,comic2k,66.70238962006249,33.404779240124974,comic2k
+9,A bird standing on a rock at the water’s edge,42,comic2k,QiKi 0.4,15.803734223003252,1.8791910409927368,other,84.19626577699675,68.39253155399349,other
+9,A bird standing on a rock at the water’s edge,42,comic2k,Fusion A,24.102424763202855,1.1770391464233398,other,75.89757523679714,51.79515047359429,other
+9,A bird standing on a rock at the water’s edge,42,comic2k,Fusion B,17.01599455240067,1.792639136314392,other,82.98400544759933,65.96801089519866,other
+9,A bird standing on a rock at the water’s edge,42,comic2k,Fusion C,14.908115994985904,2.518103837966919,other,85.0918840050141,70.18376801002819,other
+10,A bicycle standing beside a wooden fence,42,comic2k,Original,72.6093035277151,0.0,comic2k,72.6093035277151,45.21860705543019,comic2k
+10,A bicycle standing beside a wooden fence,42,comic2k,Prefix Only,74.19661065213808,8.3486328125,comic2k,74.19661065213808,48.39322130427614,comic2k
+10,A bicycle standing beside a wooden fence,42,comic2k,QiKi 0.4,49.13449313118306,1.4565292596817017,other,50.86550686881694,1.7310137376338686,abstain
+10,A bicycle standing beside a wooden fence,42,comic2k,Fusion A,64.72852322848999,2.2448906898498535,comic2k,64.72852322848999,29.457046456979974,comic2k
+10,A bicycle standing beside a wooden fence,42,comic2k,Fusion B,69.63016567738177,2.896336793899536,comic2k,69.63016567738177,39.260331354763544,comic2k
+10,A bicycle standing beside a wooden fence,42,comic2k,Fusion C,74.25412137974526,3.0852551460266113,comic2k,74.25412137974526,48.50824275949053,comic2k
+11,A car stopped at a crossroads in a village,42,comic2k,Original,27.771224849573173,0.0,other,72.22877515042683,44.457550300853654,other
+11,A car stopped at a crossroads in a village,42,comic2k,Prefix Only,78.11272278168266,8.074899673461914,comic2k,78.11272278168266,56.22544556336533,comic2k
+11,A car stopped at a crossroads in a village,42,comic2k,QiKi 0.4,78.50884886095692,2.6698124408721924,comic2k,78.50884886095692,57.01769772191383,comic2k
+11,A car stopped at a crossroads in a village,42,comic2k,Fusion A,46.33477016683769,4.818037509918213,other,53.66522983316231,7.330459666324618,abstain
+11,A car stopped at a crossroads in a village,42,comic2k,Fusion B,71.90822450292917,5.17594575881958,comic2k,71.90822450292917,43.816449005858345,comic2k
+11,A car stopped at a crossroads in a village,42,comic2k,Fusion C,68.65877864958988,5.931753635406494,comic2k,68.65877864958988,37.31755729917976,comic2k
+12,A person carrying a basket along a riverside path,42,comic2k,Original,19.472817684727104,0.0,other,80.5271823152729,61.05436463054579,other
+12,A person carrying a basket along a riverside path,42,comic2k,Prefix Only,57.53246463281813,3.3290534019470215,comic2k,57.53246463281813,15.064929265636268,comic2k
+12,A person carrying a basket along a riverside path,42,comic2k,QiKi 0.4,27.120157819323442,1.4168941974639893,other,72.87984218067656,45.759684361353116,other
+12,A person carrying a basket along a riverside path,42,comic2k,Fusion A,28.981146798271297,1.780102252960205,other,71.0188532017287,42.037706403457406,other
+12,A person carrying a basket along a riverside path,42,comic2k,Fusion B,18.951478365334072,2.3293209075927734,other,81.04852163466593,62.097043269331856,other
+12,A person carrying a basket along a riverside path,42,comic2k,Fusion C,44.78747663260305,2.3011672496795654,other,55.21252336739695,10.425046734793897,other
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,Original,59.02591940747458,0.0,comic2k,59.02591940747458,18.05183881494916,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,Prefix Only,91.6895279387775,6.929068088531494,comic2k,91.6895279387775,83.379055877555,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,QiKi 0.4,79.77535050337781,1.6047120094299316,comic2k,79.77535050337781,59.55070100675562,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,Fusion A,64.05928087586477,1.210112452507019,comic2k,64.05928087586477,28.118561751729555,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,Fusion B,79.21438155461547,1.7072117328643799,comic2k,79.21438155461547,58.42876310923093,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,42,comic2k,Fusion C,84.6420602514345,1.8861483335494995,comic2k,84.6420602514345,69.284120502869,comic2k
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,Original,47.70666022672956,0.0,other,52.29333977327044,4.586679546540884,abstain
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,Prefix Only,41.976507808091846,5.678893566131592,other,58.023492191908154,16.04698438381631,other
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,QiKi 0.4,52.03416321735481,1.520435094833374,comic2k,52.03416321735481,4.068326434709618,abstain
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,Fusion A,43.75701970728859,1.0798189640045166,other,56.24298029271141,12.485960585422816,other
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,Fusion B,65.55254182833016,1.9618686437606812,comic2k,65.55254182833016,31.10508365666033,comic2k
+14,A person pushing a bicycle along a tree-lined road,42,comic2k,Fusion C,61.22340921592727,2.1249098777770996,comic2k,61.22340921592727,22.446818431854542,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,Original,64.97753916394772,0.0,comic2k,64.97753916394772,29.955078327895464,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,Prefix Only,78.33438218425664,7.124491214752197,comic2k,78.33438218425664,56.668764368513266,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,QiKi 0.4,68.96120167728918,2.3933558464050293,comic2k,68.96120167728918,37.92240335457838,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,Fusion A,62.58138939637592,2.405327796936035,comic2k,62.58138939637592,25.162778792751837,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,Fusion B,73.15307577189326,3.123227596282959,comic2k,73.15307577189326,46.30615154378652,comic2k
+15,A person sitting on a bench with a dog lying beside it,42,comic2k,Fusion C,77.89064930449115,4.372982501983643,comic2k,77.89064930449115,55.78129860898229,comic2k
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,Original,42.44110521253609,0.0,other,57.55889478746391,15.11778957492782,other
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,Prefix Only,74.3279986562133,8.792418479919434,comic2k,74.3279986562133,48.6559973124266,comic2k
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,QiKi 0.4,51.371437823651824,2.4738895893096924,comic2k,51.371437823651824,2.742875647303644,abstain
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,Fusion A,21.434304271401196,7.305148124694824,other,78.56569572859881,57.13139145719761,other
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,Fusion B,33.53971369856137,3.766239881515503,other,66.46028630143863,32.920572602877265,other
+1,A cat sitting on a windowsill next to a potted plant,123,comic2k,Fusion C,38.728262912587795,6.006636142730713,other,61.271737087412205,22.543474174824407,other
+2,A dog standing beside an open gate,123,comic2k,Original,46.932446481677694,0.0,other,53.067553518322306,6.135107036644616,abstain
+2,A dog standing beside an open gate,123,comic2k,Prefix Only,77.09552430959104,12.109679222106934,comic2k,77.09552430959104,54.19104861918209,comic2k
+2,A dog standing beside an open gate,123,comic2k,QiKi 0.4,75.57284494807917,2.1156821250915527,comic2k,75.57284494807917,51.14568989615833,comic2k
+2,A dog standing beside an open gate,123,comic2k,Fusion A,57.18370309759189,3.4821181297302246,comic2k,57.18370309759189,14.36740619518378,comic2k
+2,A dog standing beside an open gate,123,comic2k,Fusion B,67.11746925860359,4.225277423858643,comic2k,67.11746925860359,34.23493851720718,comic2k
+2,A dog standing beside an open gate,123,comic2k,Fusion C,66.99518293831721,4.186679840087891,comic2k,66.99518293831721,33.99036587663442,comic2k
+3,A bird perched on a branch above a pond,123,comic2k,Original,23.75097777623907,0.0,other,76.24902222376093,52.49804444752186,other
+3,A bird perched on a branch above a pond,123,comic2k,Prefix Only,25.815538486884915,9.67875862121582,other,74.18446151311508,48.36892302623017,other
+3,A bird perched on a branch above a pond,123,comic2k,QiKi 0.4,21.212144006163914,4.905381202697754,other,78.78785599383609,57.57571198767217,other
+3,A bird perched on a branch above a pond,123,comic2k,Fusion A,23.348535339360332,4.356372833251953,other,76.65146466063966,53.302929321279336,other
+3,A bird perched on a branch above a pond,123,comic2k,Fusion B,19.831294691319812,5.678896427154541,other,80.16870530868019,60.337410617360376,other
+3,A bird perched on a branch above a pond,123,comic2k,Fusion C,33.5014041569737,6.600523948669434,other,66.4985958430263,32.997191686052595,other
+4,A bicycle leaning against a brick wall,123,comic2k,Original,86.23734926656721,0.0,comic2k,86.23734926656721,72.47469853313441,comic2k
+4,A bicycle leaning against a brick wall,123,comic2k,Prefix Only,82.203591816067,6.780735492706299,comic2k,82.203591816067,64.40718363213401,comic2k
+4,A bicycle leaning against a brick wall,123,comic2k,QiKi 0.4,70.78146462038255,2.901618242263794,comic2k,70.78146462038255,41.562929240765094,comic2k
+4,A bicycle leaning against a brick wall,123,comic2k,Fusion A,75.6429231846211,3.156310796737671,comic2k,75.6429231846211,51.28584636924218,comic2k
+4,A bicycle leaning against a brick wall,123,comic2k,Fusion B,82.57797534294734,4.065090179443359,comic2k,82.57797534294734,65.15595068589468,comic2k
+4,A bicycle leaning against a brick wall,123,comic2k,Fusion C,83.27762130172141,4.844080448150635,comic2k,83.27762130172141,66.5552426034428,comic2k
+5,A car parked beside a low stone wall,123,comic2k,Original,46.9392336440704,0.0,other,53.0607663559296,6.121532711859201,abstain
+5,A car parked beside a low stone wall,123,comic2k,Prefix Only,90.62940897595799,10.458481788635254,comic2k,90.62940897595799,81.25881795191596,comic2k
+5,A car parked beside a low stone wall,123,comic2k,QiKi 0.4,82.14709845564548,3.9334986209869385,comic2k,82.14709845564548,64.29419691129095,comic2k
+5,A car parked beside a low stone wall,123,comic2k,Fusion A,67.75861923400346,2.3554389476776123,comic2k,67.75861923400346,35.51723846800691,comic2k
+5,A car parked beside a low stone wall,123,comic2k,Fusion B,66.72446672061379,2.1301722526550293,comic2k,66.72446672061379,33.44893344122756,comic2k
+5,A car parked beside a low stone wall,123,comic2k,Fusion C,79.4256368057578,3.7962279319763184,comic2k,79.4256368057578,58.85127361151561,comic2k
+6,A person standing on a footbridge over a stream,123,comic2k,Original,43.524245988777764,0.0,other,56.475754011222236,12.951508022444468,other
+6,A person standing on a footbridge over a stream,123,comic2k,Prefix Only,65.19396084997138,2.870725631713867,comic2k,65.19396084997138,30.387921699942762,comic2k
+6,A person standing on a footbridge over a stream,123,comic2k,QiKi 0.4,40.67558796782244,2.285431146621704,other,59.32441203217756,18.64882406435513,other
+6,A person standing on a footbridge over a stream,123,comic2k,Fusion A,39.11140323672237,1.5440735816955566,other,60.88859676327763,21.777193526555273,other
+6,A person standing on a footbridge over a stream,123,comic2k,Fusion B,32.939761739634996,2.0160419940948486,other,67.060238260365,34.12047652073,other
+6,A person standing on a footbridge over a stream,123,comic2k,Fusion C,47.11738064560287,2.2379379272460938,other,52.88261935439713,5.7652387087942625,abstain
+7,A cat resting on a chair beside a table,123,comic2k,Original,59.44312968468204,0.0,comic2k,59.44312968468204,18.886259369364083,comic2k
+7,A cat resting on a chair beside a table,123,comic2k,Prefix Only,66.8672748841392,6.547638893127441,comic2k,66.8672748841392,33.73454976827841,comic2k
+7,A cat resting on a chair beside a table,123,comic2k,QiKi 0.4,66.2672770088273,3.7605795860290527,comic2k,66.2672770088273,32.53455401765461,comic2k
+7,A cat resting on a chair beside a table,123,comic2k,Fusion A,51.376147165094665,3.620340347290039,comic2k,51.376147165094665,2.7522943301893257,abstain
+7,A cat resting on a chair beside a table,123,comic2k,Fusion B,28.02860030412184,3.81288743019104,other,71.97139969587816,43.94279939175632,other
+7,A cat resting on a chair beside a table,123,comic2k,Fusion C,43.50616792720323,3.601686716079712,other,56.49383207279677,12.987664145593536,other
+8,A dog walking along a path through a garden,123,comic2k,Original,23.91034164114747,0.0,other,76.08965835885253,52.17931671770506,other
+8,A dog walking along a path through a garden,123,comic2k,Prefix Only,44.722777933845705,5.972656726837158,other,55.277222066154295,10.554444132308593,other
+8,A dog walking along a path through a garden,123,comic2k,QiKi 0.4,45.60997308646787,2.592188835144043,other,54.39002691353213,8.780053827064261,abstain
+8,A dog walking along a path through a garden,123,comic2k,Fusion A,21.74534534529692,2.7517142295837402,other,78.25465465470309,56.50930930940616,other
+8,A dog walking along a path through a garden,123,comic2k,Fusion B,19.15568144388865,3.7342560291290283,other,80.84431855611135,61.6886371122227,other
+8,A dog walking along a path through a garden,123,comic2k,Fusion C,43.32991217960055,4.681987762451172,other,56.67008782039945,13.3401756407989,other
+9,A bird standing on a rock at the water’s edge,123,comic2k,Original,20.531169566550954,0.0,other,79.46883043344904,58.93766086689809,other
+9,A bird standing on a rock at the water’s edge,123,comic2k,Prefix Only,60.325503329522604,16.67250633239746,comic2k,60.325503329522604,20.6510066590452,comic2k
+9,A bird standing on a rock at the water’s edge,123,comic2k,QiKi 0.4,21.747738403350837,1.663981556892395,other,78.25226159664916,56.504523193298326,other
+9,A bird standing on a rock at the water’s edge,123,comic2k,Fusion A,27.63710818103321,1.704001784324646,other,72.36289181896679,44.72578363793358,other
+9,A bird standing on a rock at the water’s edge,123,comic2k,Fusion B,21.84269439730454,2.6834099292755127,other,78.15730560269546,56.31461120539092,other
+9,A bird standing on a rock at the water’s edge,123,comic2k,Fusion C,32.74165484239487,5.768627166748047,other,67.25834515760512,34.516690315210255,other
+10,A bicycle standing beside a wooden fence,123,comic2k,Original,57.41461504898546,0.0,comic2k,57.41461504898546,14.82923009797093,comic2k
+10,A bicycle standing beside a wooden fence,123,comic2k,Prefix Only,75.99788209573468,10.110547065734863,comic2k,75.99788209573468,51.99576419146936,comic2k
+10,A bicycle standing beside a wooden fence,123,comic2k,QiKi 0.4,71.53900560965675,2.421722650527954,comic2k,71.53900560965675,43.07801121931352,comic2k
+10,A bicycle standing beside a wooden fence,123,comic2k,Fusion A,57.05319778092921,2.7269797325134277,comic2k,57.05319778092921,14.10639556185842,comic2k
+10,A bicycle standing beside a wooden fence,123,comic2k,Fusion B,72.57939186086774,2.965820550918579,comic2k,72.57939186086774,45.158783721735496,comic2k
+10,A bicycle standing beside a wooden fence,123,comic2k,Fusion C,79.34572650081932,2.3907291889190674,comic2k,79.34572650081932,58.69145300163865,comic2k
+11,A car stopped at a crossroads in a village,123,comic2k,Original,58.606589252468225,0.0,comic2k,58.606589252468225,17.21317850493645,comic2k
+11,A car stopped at a crossroads in a village,123,comic2k,Prefix Only,69.90274449169488,6.810960292816162,comic2k,69.90274449169488,39.80548898338973,comic2k
+11,A car stopped at a crossroads in a village,123,comic2k,QiKi 0.4,67.74172121993477,3.1365110874176025,comic2k,67.74172121993477,35.48344243986954,comic2k
+11,A car stopped at a crossroads in a village,123,comic2k,Fusion A,40.05323288785878,4.444184303283691,other,59.94676711214122,19.89353422428244,other
+11,A car stopped at a crossroads in a village,123,comic2k,Fusion B,86.06706519064254,5.674644470214844,comic2k,86.06706519064254,72.13413038128509,comic2k
+11,A car stopped at a crossroads in a village,123,comic2k,Fusion C,84.98424272114369,5.298612117767334,comic2k,84.98424272114369,69.96848544228737,comic2k
+12,A person carrying a basket along a riverside path,123,comic2k,Original,31.90923195775476,0.0,other,68.09076804224524,36.18153608449048,other
+12,A person carrying a basket along a riverside path,123,comic2k,Prefix Only,43.20930864614228,2.835491180419922,other,56.79069135385772,13.581382707715427,other
+12,A person carrying a basket along a riverside path,123,comic2k,QiKi 0.4,29.660838643380504,0.8962889313697815,other,70.3391613566195,40.67832271323899,other
+12,A person carrying a basket along a riverside path,123,comic2k,Fusion A,27.744418427219042,2.064366579055786,other,72.25558157278095,44.511163145561916,other
+12,A person carrying a basket along a riverside path,123,comic2k,Fusion B,23.539949941281325,2.0745480060577393,other,76.46005005871868,52.92010011743735,other
+12,A person carrying a basket along a riverside path,123,comic2k,Fusion C,42.4052765446763,1.6327226161956787,other,57.5947234553237,15.189446910647408,other
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,Original,62.66383527261681,0.0,comic2k,62.66383527261681,25.327670545233623,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,Prefix Only,85.50882927927795,6.147714138031006,comic2k,85.50882927927795,71.01765855855591,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,QiKi 0.4,85.97256968183451,1.8511675596237183,comic2k,85.97256968183451,71.94513936366901,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,Fusion A,83.78193520275804,1.8903794288635254,comic2k,83.78193520275804,67.56387040551606,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,Fusion B,81.472970700231,1.8423964977264404,comic2k,81.472970700231,62.94594140046199,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,123,comic2k,Fusion C,85.63124125565997,2.1247589588165283,comic2k,85.63124125565997,71.26248251131994,comic2k
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,Original,48.60600019541194,0.0,other,51.39399980458806,2.7879996091761283,abstain
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,Prefix Only,65.75721401956436,5.900938987731934,comic2k,65.75721401956436,31.514428039128717,comic2k
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,QiKi 0.4,53.945699755113516,2.3212592601776123,comic2k,53.945699755113516,7.891399510227037,abstain
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,Fusion A,45.316111935107465,1.5807677507400513,other,54.683888064892535,9.367776129785078,abstain
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,Fusion B,40.8318080987698,2.1580138206481934,other,59.1681919012302,18.33638380246041,other
+14,A person pushing a bicycle along a tree-lined road,123,comic2k,Fusion C,75.16050393695973,3.518550395965576,comic2k,75.16050393695973,50.32100787391944,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,Original,57.964825763092165,0.0,comic2k,57.964825763092165,15.929651526184335,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,Prefix Only,74.51379800942976,9.210806846618652,comic2k,74.51379800942976,49.02759601885954,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,QiKi 0.4,87.62749917757681,2.453071117401123,comic2k,87.62749917757681,75.25499835515362,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,Fusion A,73.81752671541985,2.650686264038086,comic2k,73.81752671541985,47.63505343083969,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,Fusion B,87.86170721629975,2.7238500118255615,comic2k,87.86170721629975,75.72341443259951,comic2k
+15,A person sitting on a bench with a dog lying beside it,123,comic2k,Fusion C,87.72728003324987,2.8652186393737793,comic2k,87.72728003324987,75.45456006649974,comic2k
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,Original,43.634153315909906,0.0,other,56.365846684090094,12.731693368180185,other
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,Prefix Only,54.178286324184086,4.37150764465332,comic2k,54.178286324184086,8.356572648368182,abstain
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,QiKi 0.4,39.81186575247614,1.9310991764068604,other,60.18813424752386,20.37626849504772,other
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,Fusion A,32.727847896296716,2.391875982284546,other,67.27215210370329,34.544304207406576,other
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,Fusion B,36.735229851097614,2.744039297103882,other,63.264770148902386,26.529540297804765,other
+1,A cat sitting on a windowsill next to a potted plant,777,comic2k,Fusion C,46.73986988677042,3.264350175857544,other,53.26013011322958,6.520260226459151,abstain
+2,A dog standing beside an open gate,777,comic2k,Original,25.551521578588765,0.0,other,74.44847842141124,48.89695684282247,other
+2,A dog standing beside an open gate,777,comic2k,Prefix Only,80.73044712596817,13.83057689666748,comic2k,80.73044712596817,61.46089425193635,comic2k
+2,A dog standing beside an open gate,777,comic2k,QiKi 0.4,37.975053108095835,2.2590718269348145,other,62.024946891904165,24.04989378380833,other
+2,A dog standing beside an open gate,777,comic2k,Fusion A,20.430032315433877,2.9509999752044678,other,79.56996768456612,59.139935369132246,other
+2,A dog standing beside an open gate,777,comic2k,Fusion B,26.119581402518556,2.953329563140869,other,73.88041859748145,47.76083719496289,other
+2,A dog standing beside an open gate,777,comic2k,Fusion C,36.902512546236764,3.4234297275543213,other,63.097487453763236,26.19497490752647,other
+3,A bird perched on a branch above a pond,777,comic2k,Original,16.485490320894634,0.0,other,83.51450967910536,67.02901935821073,other
+3,A bird perched on a branch above a pond,777,comic2k,Prefix Only,18.96611528559754,8.885879516601562,other,81.03388471440246,62.06776942880492,other
+3,A bird perched on a branch above a pond,777,comic2k,QiKi 0.4,11.792505399025865,4.0175275802612305,other,88.20749460097413,76.41498920194827,other
+3,A bird perched on a branch above a pond,777,comic2k,Fusion A,25.918608703839897,5.902767658233643,other,74.0813912961601,48.162782592320205,other
+3,A bird perched on a branch above a pond,777,comic2k,Fusion B,15.357596257860584,6.2869086265563965,other,84.64240374213942,69.28480748427883,other
+3,A bird perched on a branch above a pond,777,comic2k,Fusion C,8.60487209990033,6.731959342956543,other,91.39512790009967,82.79025580019935,other
+4,A bicycle leaning against a brick wall,777,comic2k,Original,80.10525912922398,0.0,comic2k,80.10525912922398,60.21051825844796,comic2k
+4,A bicycle leaning against a brick wall,777,comic2k,Prefix Only,62.73012941592944,7.244019985198975,comic2k,62.73012941592944,25.460258831858873,comic2k
+4,A bicycle leaning against a brick wall,777,comic2k,QiKi 0.4,89.61990364975424,2.292511463165283,comic2k,89.61990364975424,79.23980729950846,comic2k
+4,A bicycle leaning against a brick wall,777,comic2k,Fusion A,72.29578728335845,3.3674542903900146,comic2k,72.29578728335845,44.59157456671689,comic2k
+4,A bicycle leaning against a brick wall,777,comic2k,Fusion B,74.9177904302028,2.6223623752593994,comic2k,74.9177904302028,49.83558086040561,comic2k
+4,A bicycle leaning against a brick wall,777,comic2k,Fusion C,76.20513897499987,4.443865776062012,comic2k,76.20513897499987,52.41027794999973,comic2k
+5,A car parked beside a low stone wall,777,comic2k,Original,46.59750417037942,0.0,other,53.40249582962058,6.804991659241155,abstain
+5,A car parked beside a low stone wall,777,comic2k,Prefix Only,84.61173390191314,4.1834306716918945,comic2k,84.61173390191314,69.22346780382628,comic2k
+5,A car parked beside a low stone wall,777,comic2k,QiKi 0.4,36.67906337042225,1.7734417915344238,other,63.32093662957775,26.641873259155503,other
+5,A car parked beside a low stone wall,777,comic2k,Fusion A,29.46585431900739,3.4195632934570312,other,70.53414568099261,41.06829136198522,other
+5,A car parked beside a low stone wall,777,comic2k,Fusion B,74.58848002441955,4.795778751373291,comic2k,74.58848002441955,49.17696004883911,comic2k
+5,A car parked beside a low stone wall,777,comic2k,Fusion C,82.14214808994599,4.094214916229248,comic2k,82.14214808994599,64.28429617989198,comic2k
+6,A person standing on a footbridge over a stream,777,comic2k,Original,42.014725318142375,0.0,other,57.985274681857625,15.970549363715246,other
+6,A person standing on a footbridge over a stream,777,comic2k,Prefix Only,41.51560376759108,8.155146598815918,other,58.48439623240892,16.968792464817838,other
+6,A person standing on a footbridge over a stream,777,comic2k,QiKi 0.4,52.91951071361306,2.513801097869873,comic2k,52.91951071361306,5.839021427226121,abstain
+6,A person standing on a footbridge over a stream,777,comic2k,Fusion A,45.780317885251,1.8378005027770996,other,54.219682114749,8.439364229498004,abstain
+6,A person standing on a footbridge over a stream,777,comic2k,Fusion B,47.91204184601079,3.132477045059204,other,52.08795815398921,4.175916307978422,abstain
+6,A person standing on a footbridge over a stream,777,comic2k,Fusion C,44.32435536054986,2.8882291316986084,other,55.67564463945014,11.351289278900278,other
+7,A cat resting on a chair beside a table,777,comic2k,Original,60.42617533653216,0.0,comic2k,60.42617533653216,20.85235067306433,comic2k
+7,A cat resting on a chair beside a table,777,comic2k,Prefix Only,84.0701472705658,7.15053653717041,comic2k,84.0701472705658,68.1402945411316,comic2k
+7,A cat resting on a chair beside a table,777,comic2k,QiKi 0.4,71.63993285023297,2.7797720432281494,comic2k,71.63993285023297,43.27986570046593,comic2k
+7,A cat resting on a chair beside a table,777,comic2k,Fusion A,48.42723225445056,2.323343276977539,other,51.57276774554944,3.145535491098883,abstain
+7,A cat resting on a chair beside a table,777,comic2k,Fusion B,52.20216516226785,4.910693168640137,comic2k,52.20216516226785,4.404330324535705,abstain
+7,A cat resting on a chair beside a table,777,comic2k,Fusion C,77.22687695168942,6.142543315887451,comic2k,77.22687695168942,54.45375390337883,comic2k
+8,A dog walking along a path through a garden,777,comic2k,Original,33.69648635119701,0.0,other,66.30351364880299,32.60702729760598,other
+8,A dog walking along a path through a garden,777,comic2k,Prefix Only,37.4027598245035,5.390252590179443,other,62.5972401754965,25.19448035099301,other
+8,A dog walking along a path through a garden,777,comic2k,QiKi 0.4,29.581029199471487,2.5172927379608154,other,70.41897080052851,40.837941601057025,other
+8,A dog walking along a path through a garden,777,comic2k,Fusion A,33.49202965328809,1.889984130859375,other,66.50797034671191,33.015940693423815,other
+8,A dog walking along a path through a garden,777,comic2k,Fusion B,22.584421600224392,3.5521230697631836,other,77.41557839977561,54.831156799551216,other
+8,A dog walking along a path through a garden,777,comic2k,Fusion C,41.01263237341458,3.6172218322753906,other,58.98736762658542,17.974735253170838,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,Original,24.25349483215643,0.0,other,75.74650516784357,51.49301033568714,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,Prefix Only,41.68124595363436,19.64947509765625,other,58.31875404636564,16.63750809273128,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,QiKi 0.4,16.500523787635778,1.4796326160430908,other,83.49947621236421,66.99895242472844,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,Fusion A,17.570174844048935,0.8125830292701721,other,82.42982515595106,64.85965031190213,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,Fusion B,11.418845572375602,1.707345962524414,other,88.5811544276244,77.1623088552488,other
+9,A bird standing on a rock at the water’s edge,777,comic2k,Fusion C,14.334620785488294,2.332345485687256,other,85.6653792145117,71.3307584290234,other
+10,A bicycle standing beside a wooden fence,777,comic2k,Original,70.15959456184058,0.0,comic2k,70.15959456184058,40.31918912368116,comic2k
+10,A bicycle standing beside a wooden fence,777,comic2k,Prefix Only,77.6035421070918,7.758913040161133,comic2k,77.6035421070918,55.20708421418359,comic2k
+10,A bicycle standing beside a wooden fence,777,comic2k,QiKi 0.4,75.98731622887045,2.1504101753234863,comic2k,75.98731622887045,51.974632457740896,comic2k
+10,A bicycle standing beside a wooden fence,777,comic2k,Fusion A,58.07504989758251,1.6623997688293457,comic2k,58.07504989758251,16.15009979516502,comic2k
+10,A bicycle standing beside a wooden fence,777,comic2k,Fusion B,84.32365948163223,2.1331746578216553,comic2k,84.32365948163223,68.64731896326448,comic2k
+10,A bicycle standing beside a wooden fence,777,comic2k,Fusion C,73.29283168861873,3.601408004760742,comic2k,73.29283168861873,46.58566337723746,comic2k
+11,A car stopped at a crossroads in a village,777,comic2k,Original,47.785708187485824,0.0,other,52.214291812514176,4.4285836250283594,abstain
+11,A car stopped at a crossroads in a village,777,comic2k,Prefix Only,77.75018740108217,3.948115587234497,comic2k,77.75018740108217,55.500374802164345,comic2k
+11,A car stopped at a crossroads in a village,777,comic2k,QiKi 0.4,71.24700108168001,3.8606975078582764,comic2k,71.24700108168001,42.49400216336004,comic2k
+11,A car stopped at a crossroads in a village,777,comic2k,Fusion A,26.49095517634773,2.990011215209961,other,73.50904482365227,47.01808964730454,other
+11,A car stopped at a crossroads in a village,777,comic2k,Fusion B,64.26879815445704,4.095785140991211,comic2k,64.26879815445704,28.537596308914097,comic2k
+11,A car stopped at a crossroads in a village,777,comic2k,Fusion C,72.3528730829299,4.365320682525635,comic2k,72.3528730829299,44.7057461658598,comic2k
+12,A person carrying a basket along a riverside path,777,comic2k,Original,25.608800419790313,0.0,other,74.39119958020969,48.782399160419374,other
+12,A person carrying a basket along a riverside path,777,comic2k,Prefix Only,25.102838103327773,5.289343357086182,other,74.89716189667223,49.794323793344454,other
+12,A person carrying a basket along a riverside path,777,comic2k,QiKi 0.4,41.83299251776077,1.7167965173721313,other,58.16700748223923,16.33401496447846,other
+12,A person carrying a basket along a riverside path,777,comic2k,Fusion A,21.24372680068589,1.5139811038970947,other,78.75627319931411,57.51254639862822,other
+12,A person carrying a basket along a riverside path,777,comic2k,Fusion B,54.24204958232212,3.159080743789673,comic2k,54.24204958232212,8.484099164644231,abstain
+12,A person carrying a basket along a riverside path,777,comic2k,Fusion C,61.960638189471936,3.8671393394470215,comic2k,61.960638189471936,23.92127637894388,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,Original,64.09719992503445,0.0,comic2k,64.09719992503445,28.19439985006888,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,Prefix Only,87.22016917512695,8.429654121398926,comic2k,87.22016917512695,74.4403383502539,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,QiKi 0.4,75.43882768071926,1.4760079383850098,comic2k,75.43882768071926,50.877655361438514,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,Fusion A,56.44222758434658,2.9880714416503906,comic2k,56.44222758434658,12.88445516869317,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,Fusion B,63.15339963856711,2.7223575115203857,comic2k,63.15339963856711,26.306799277134218,comic2k
+13,A cat and a dog sitting on opposite sides of a doorway,777,comic2k,Fusion C,85.86465950512098,4.324678421020508,comic2k,85.86465950512098,71.72931901024198,comic2k
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,Original,35.38016461713831,0.0,other,64.6198353828617,29.239670765723382,other
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,Prefix Only,80.57452706080987,6.046834945678711,comic2k,80.57452706080987,61.14905412161975,comic2k
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,QiKi 0.4,39.73211260919246,2.2161591053009033,other,60.26788739080754,20.53577478161508,other
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,Fusion A,39.38208327304277,1.6388473510742188,other,60.61791672695723,21.235833453914466,other
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,Fusion B,41.550535915812524,2.205202579498291,other,58.449464084187476,16.89892816837495,other
+14,A person pushing a bicycle along a tree-lined road,777,comic2k,Fusion C,55.20626378395412,2.353060483932495,comic2k,55.20626378395412,10.412527567908253,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,Original,60.370716502664564,0.0,comic2k,60.370716502664564,20.741433005329135,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,Prefix Only,89.97210181526675,10.097365379333496,comic2k,89.97210181526675,79.94420363053352,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,QiKi 0.4,73.28472189041636,1.3928853273391724,comic2k,73.28472189041636,46.56944378083272,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,Fusion A,67.48127826842855,1.8689688444137573,comic2k,67.48127826842855,34.96255653685711,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,Fusion B,82.15368580846155,2.119171142578125,comic2k,82.15368580846155,64.30737161692308,comic2k
+15,A person sitting on a bench with a dog lying beside it,777,comic2k,Fusion C,85.65575157880775,2.666775941848755,comic2k,85.65575157880775,71.31150315761552,comic2k
